@@ -25,3 +25,6 @@ pnpm-debug.log*
 
 # Office lock files
 ~$*
+
+# Claude Code local settings
+.claude/
