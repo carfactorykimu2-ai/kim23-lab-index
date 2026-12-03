@@ -1,5 +1,5 @@
 ---
-title: "エッセ KF-VE LINKECU フルコン化 STEP7 エンジン設定 点火 燃料"
+title: "LINKECUの基本エンジン設定（点火・燃料）｜【エッセ KF-VE STEP7】"
 date: 2026-09-01
 summary: "エッセをLINKECUでフルコン化していきます。"
 magazine:
@@ -15,6 +15,7 @@ tags:
   - "フルコン化"
   - "Step7"
   - "エンジン設定"
+  - "初期設定"
 category: "STEP本編（フルコン化手順）"
 step: "STEP7"
 car_model: "エッセ(ESSE)/ソニカ(SONICA)"
@@ -38,5 +39,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [エッセ KF-VE LINKECU フルコン化 STEP7 エンジン設定 点火 燃料（note.com）](https://note.com/labratory_ktech/n/n536763ecda5a)
+→ [LINKECUの基本エンジン設定（点火・燃料）｜【エッセ KF-VE STEP7】（note.com）](https://note.com/labratory_ktech/n/n536763ecda5a)
 

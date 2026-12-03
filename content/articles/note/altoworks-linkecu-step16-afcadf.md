@@ -1,5 +1,5 @@
 ---
-title: "HA22S LINKECU フルコン化 STEP16 デジタルインプット ブレーキスイッチ 信号入力"
+title: "ブレーキスイッチ信号のデジタル入力設定｜LINKECU【HA22S STEP16】"
 date: 2025-06-11
 summary: "振り返り前回STEP15ではイグニッションKey ONの信号を入力しECU HOLDパワー制御の準備が進みました。"
 magazine:
@@ -17,6 +17,7 @@ tags:
   - "LINKセッティング"
   - "ブレーキスイッチ"
   - "ECU設定"
+  - "デジタル入力"
 category: "STEP本編（フルコン化手順）"
 step: "STEP16"
 car_model: "アルトワークス(HA22S/HA23S)"
@@ -39,5 +40,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [HA22S LINKECU フルコン化 STEP16 デジタルインプット ブレーキスイッチ 信号入力（note.com）](https://note.com/labratory_ktech/n/n117100afcadf)
+→ [ブレーキスイッチ信号のデジタル入力設定｜LINKECU【HA22S STEP16】（note.com）](https://note.com/labratory_ktech/n/n117100afcadf)
 

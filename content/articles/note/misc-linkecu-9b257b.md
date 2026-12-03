@@ -1,5 +1,5 @@
 ---
-title: "計測器 8CH オシロスコープ HANTECH 1008C"
+title: "車の診断に使える8chオシロスコープ Hantek 1008C レビュー｜点火・センサー波形の測定"
 date: 2025-04-11
 summary: "データ計測分析にはまずは、計測が必要です。"
 magazine:
@@ -16,6 +16,8 @@ tags:
   - "ecuセッティング"
   - "MaxxECU"
   - "電圧波形"
+  - "Hantek"
+  - "Hantek1008C"
 category: "センサ・計測データ"
 car_model: "（共通・車種特定なし）"
 ecu:
@@ -36,5 +38,5 @@ related: []
 
 本文は note.com 側でご覧いただけます。
 
-→ [計測器 8CH オシロスコープ HANTECH 1008C（note.com）](https://note.com/labratory_ktech/n/n9eda7c9b257b)
+→ [車の診断に使える8chオシロスコープ Hantek 1008C レビュー｜点火・センサー波形の測定（note.com）](https://note.com/labratory_ktech/n/n9eda7c9b257b)
 

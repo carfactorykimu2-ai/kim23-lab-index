@@ -1,5 +1,5 @@
 ---
-title: "ソニカ KF-DET インタークーラー 交換"
+title: "ソニカ KF-DET インタークーラー交換記録"
 date: 2026-04-23
 summary: "ブーストトラブルの1つの要因はインタークーラーでした。"
 magazine:
@@ -30,5 +30,5 @@ related: []
 
 本文は note.com 側でご覧いただけます。
 
-→ [ソニカ KF-DET インタークーラー 交換（note.com）](https://note.com/labratory_ktech/n/n25d647598c04)
+→ [ソニカ KF-DET インタークーラー交換記録（note.com）](https://note.com/labratory_ktech/n/n25d647598c04)
 

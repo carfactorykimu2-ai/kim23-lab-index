@@ -1,5 +1,5 @@
 ---
-title: "エッセ Esse LINKECU フルコン化 STEP10 車速入力 デジタルインプット"
+title: "車速信号のデジタル入力設定｜LINKECU【エッセ STEP10】"
 date: 2026-01-08
 summary: "エッセをLINKECUでフルコン化していきます。"
 magazine:
@@ -15,6 +15,8 @@ tags:
   - "車速信号"
   - "STEP10"
   - "車速入力"
+  - "車速センサー"
+  - "デジタル入力"
 category: "STEP本編（フルコン化手順）"
 step: "STEP10"
 car_model: "エッセ(ESSE)"
@@ -37,5 +39,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [エッセ Esse LINKECU フルコン化 STEP10 車速入力 デジタルインプット（note.com）](https://note.com/labratory_ktech/n/n4cbffc9dca2b)
+→ [車速信号のデジタル入力設定｜LINKECU【エッセ STEP10】（note.com）](https://note.com/labratory_ktech/n/n4cbffc9dca2b)
 

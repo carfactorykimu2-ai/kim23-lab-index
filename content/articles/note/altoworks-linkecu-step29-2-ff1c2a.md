@@ -1,11 +1,14 @@
 ---
-title: "HA22S LINKECU フルコン化 STEP29-2  インジェクター特性設定 無効噴射時間 Short time Pulse adder"
+title: "インジェクター無効噴射時間とShort Pulse Adderの設定｜LINKECU【HA22S STEP29-2】"
 date: 2025-12-03
 summary: "振り返りMaster Fuelの設定をして、MAPの中央が50あたりになるようにしました。"
 magazine:
   - "アルトワークス フルコン化 HA22S事例"
   - "燃料、インジェクター関連 無効噴射時間"
-tags: []
+tags:
+  - "無効噴射時間"
+  - "インジェクター"
+  - "ShortPulseAdder"
 category: "STEP本編（フルコン化手順）"
 step: "STEP29-2"
 car_model: "アルトワークス(HA22S/HA23S)"
@@ -28,5 +31,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [HA22S LINKECU フルコン化 STEP29-2  インジェクター特性設定 無効噴射時間 Short time Pulse adder（note.com）](https://note.com/labratory_ktech/n/n74e88cff1c2a)
+→ [インジェクター無効噴射時間とShort Pulse Adderの設定｜LINKECU【HA22S STEP29-2】（note.com）](https://note.com/labratory_ktech/n/n74e88cff1c2a)
 

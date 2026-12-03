@@ -1,5 +1,5 @@
 ---
-title: "HA22S アルトワークス LINKECU フルコン化 STEP26 イグニッションコントロール 点火制御"
+title: "LINKECU 点火制御の設定方法｜イグニッションコントロール【HA22S STEP26】"
 date: 2025-08-05
 summary: "振り返りSTEP25以降で、ノック信号をLINKECUに入力しました。"
 magazine:
@@ -36,5 +36,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [HA22S アルトワークス LINKECU フルコン化 STEP26 イグニッションコントロール 点火制御（note.com）](https://note.com/labratory_ktech/n/ncb16b565541a)
+→ [LINKECU 点火制御の設定方法｜イグニッションコントロール【HA22S STEP26】（note.com）](https://note.com/labratory_ktech/n/ncb16b565541a)
 

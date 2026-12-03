@@ -1,5 +1,5 @@
 ---
-title: "Esse エッセ KF-VET ソニカ KF-DET LINKECU フルコン化  　STEP26-3 点火制御 イオン電流検出 配線撤去"
+title: "イオン電流検出の配線撤去｜点火制御【エッセ・ソニカ STEP26-3】"
 date: 2026-02-22
 summary: "ソニカ を LINKECUでフルコン化していきます。"
 magazine:
@@ -14,6 +14,7 @@ tags:
   - "配線撤去"
   - "点火制御"
   - "イオン電流検出"
+  - "イオン電流"
 category: "STEP本編（フルコン化手順）"
 step: "STEP26-3"
 car_model: "エッセ(ESSE)/ソニカ(SONICA)"
@@ -36,5 +37,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [Esse エッセ KF-VET ソニカ KF-DET LINKECU フルコン化  　STEP26-3 点火制御 イオン電流検出 配線撤去（note.com）](https://note.com/labratory_ktech/n/ncc3132c5882b)
+→ [イオン電流検出の配線撤去｜点火制御【エッセ・ソニカ STEP26-3】（note.com）](https://note.com/labratory_ktech/n/ncc3132c5882b)
 

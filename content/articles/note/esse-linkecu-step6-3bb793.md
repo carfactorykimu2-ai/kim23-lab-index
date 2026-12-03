@@ -1,11 +1,15 @@
 ---
-title: "KF-VE エッセ Esse LINKECU フルコン化への道 STEP6 回転数トリガ設定 STEP9 点火基準設定"
+title: "回転数トリガ設定と点火基準合わせ｜LINKECU【エッセ KF-VE STEP6・STEP9】"
 date: 2026-01-12
 summary: "エッセをLINKECUでフルコン化していきます。"
 magazine:
   - "エッセ ESSE LINKECU フルコン化 への道"
   - "エッセ ESSE MaaxxECUフルコン化への道"
-tags: []
+tags:
+  - "エッセ"
+  - "クランク角センサー"
+  - "点火時期"
+  - "トリガー設定"
 category: "STEP本編（フルコン化手順）"
 step: "STEP6"
 car_model: "エッセ(ESSE)"
@@ -28,5 +32,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [KF-VE エッセ Esse LINKECU フルコン化への道 STEP6 回転数トリガ設定 STEP9 点火基準設定（note.com）](https://note.com/labratory_ktech/n/n113e123bb793)
+→ [回転数トリガ設定と点火基準合わせ｜LINKECU【エッセ KF-VE STEP6・STEP9】（note.com）](https://note.com/labratory_ktech/n/n113e123bb793)
 

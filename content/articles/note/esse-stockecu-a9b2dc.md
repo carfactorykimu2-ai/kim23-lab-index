@@ -1,12 +1,16 @@
 ---
-title: "エッセ ESSE KF-VE 温度センサー 温度-抵抗特性 と 純正ECU温度プルアップ抵抗確認結果"
+title: "エッセ KF-VE 温度センサーの特性測定｜温度-抵抗特性と純正ECUのプルアップ抵抗"
 date: 2025-12-21
 summary: "温度センサの特性を測定する方法を紹介しました。"
 magazine:
   - "ソニカ KF-DET フルコン化"
   - "エッセ ESSE LINKECU フルコン化 への道"
   - "温度センサ関連"
-tags: []
+tags:
+  - "エッセ"
+  - "温度センサー"
+  - "プルアップ抵抗"
+  - "KFVE"
 category: "センサ・計測データ"
 car_model: "エッセ(ESSE)/ソニカ(SONICA)"
 ecu:
@@ -26,5 +30,5 @@ related: []
 
 本文は note.com 側でご覧いただけます。
 
-→ [エッセ ESSE KF-VE 温度センサー 温度-抵抗特性 と 純正ECU温度プルアップ抵抗確認結果（note.com）](https://note.com/labratory_ktech/n/nd51711a9b2dc)
+→ [エッセ KF-VE 温度センサーの特性測定｜温度-抵抗特性と純正ECUのプルアップ抵抗（note.com）](https://note.com/labratory_ktech/n/nd51711a9b2dc)
 

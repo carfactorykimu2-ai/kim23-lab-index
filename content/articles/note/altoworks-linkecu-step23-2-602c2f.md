@@ -1,10 +1,13 @@
 ---
-title: "HA22S LINKECU フルコン化 STEP23-2  ブースト制御 WGアクチュエーター開弁圧調査"
+title: "ウェイストゲートアクチュエーターの開弁圧を調査｜ブースト制御【HA22S STEP23-2】"
 date: 2025-06-24
 summary: "振り返り前回STEP23-1ではWGソレノイドバルブの配線と動作確認の説明をしました。"
 magazine:
   - "（未分類）"
-tags: []
+tags:
+  - "ウェイストゲート"
+  - "ブースト制御"
+  - "アクチュエーター"
 category: "STEP本編（フルコン化手順）"
 step: "STEP23-2"
 car_model: "アルトワークス(HA22S/HA23S)"
@@ -27,5 +30,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [HA22S LINKECU フルコン化 STEP23-2  ブースト制御 WGアクチュエーター開弁圧調査（note.com）](https://note.com/labratory_ktech/n/n3a97ce602c2f)
+→ [ウェイストゲートアクチュエーターの開弁圧を調査｜ブースト制御【HA22S STEP23-2】（note.com）](https://note.com/labratory_ktech/n/n3a97ce602c2f)
 

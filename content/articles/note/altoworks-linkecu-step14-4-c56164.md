@@ -1,5 +1,5 @@
 ---
-title: "HA22S LINKECU フルコン化 STEP14-4 エアコンクラッチON時のアイドルアップ設定　"
+title: "エアコンON時のアイドルアップ設定｜LINKECU【HA22S STEP14-4】"
 date: 2025-11-06
 summary: "振り返りエアコンクラッチ出力の動作確認を行いました。"
 magazine:
@@ -15,6 +15,7 @@ tags:
   - "アイドル制御"
   - "アイドルアップ"
   - "ＥＣＵセッティング"
+  - "エアコン制御"
 category: "STEP本編（フルコン化手順）"
 step: "STEP14-4"
 car_model: "アルトワークス(HA22S/HA23S)"
@@ -37,5 +38,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [HA22S LINKECU フルコン化 STEP14-4 エアコンクラッチON時のアイドルアップ設定　（note.com）](https://note.com/labratory_ktech/n/nf71dafc56164)
+→ [エアコンON時のアイドルアップ設定｜LINKECU【HA22S STEP14-4】（note.com）](https://note.com/labratory_ktech/n/nf71dafc56164)
 

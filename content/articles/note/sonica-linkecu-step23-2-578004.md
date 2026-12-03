@@ -1,10 +1,13 @@
 ---
-title: "KF-DET ソニカ LINKECU フルコン化への道 STEP23-2 ブースト制御 WGアクチュエーター動作圧調査"
+title: "ウェイストゲートアクチュエーターの作動圧を調査｜ブースト制御【ソニカ KF-DET STEP23-2】"
 date: 2025-11-09
 summary: "エッセターボ化に向けて、KE-DET理解のため、ソニカをフルコン化していきます。"
 magazine:
   - "ソニカ KF-DET フルコン化"
-tags: []
+tags:
+  - "ソニカ"
+  - "ウェイストゲート"
+  - "ブースト制御"
 category: "STEP本編（フルコン化手順）"
 step: "STEP23-2"
 car_model: "ソニカ(SONICA)"
@@ -27,5 +30,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [KF-DET ソニカ LINKECU フルコン化への道 STEP23-2 ブースト制御 WGアクチュエーター動作圧調査（note.com）](https://note.com/labratory_ktech/n/n35f370578004)
+→ [ウェイストゲートアクチュエーターの作動圧を調査｜ブースト制御【ソニカ KF-DET STEP23-2】（note.com）](https://note.com/labratory_ktech/n/n35f370578004)
 

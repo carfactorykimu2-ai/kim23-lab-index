@@ -1,5 +1,5 @@
 ---
-title: "エッセ ESSE LINKECU フルコン化 STEP14 デジタルインプット エアコンリクエスト信号入力"
+title: "エアコンリクエスト信号のデジタル入力設定｜LINKECU【エッセ STEP14】"
 date: 2026-04-22
 summary: "エッセをLINKECUを使ってフルコン化していきます。"
 magazine:
@@ -14,6 +14,8 @@ tags:
   - "デジタルインプット"
   - "Step14"
   - "エアコンリクエスト信号入力"
+  - "エアコンリクエスト"
+  - "エアコン制御"
 category: "STEP本編（フルコン化手順）"
 step: "STEP14"
 car_model: "エッセ(ESSE)"
@@ -36,5 +38,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [エッセ ESSE LINKECU フルコン化 STEP14 デジタルインプット エアコンリクエスト信号入力（note.com）](https://note.com/labratory_ktech/n/na8d8d4a8c410)
+→ [エアコンリクエスト信号のデジタル入力設定｜LINKECU【エッセ STEP14】（note.com）](https://note.com/labratory_ktech/n/na8d8d4a8c410)
 

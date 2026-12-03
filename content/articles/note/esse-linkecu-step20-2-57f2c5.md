@@ -1,11 +1,15 @@
 ---
-title: "エッセ KF-VE ソニカ KF-DET LINKECU フルコン化 STEP20-2ワイドバンド空燃比入力 Intenal Lambda制御編（Fury）"
+title: "ワイドバンド空燃比をLINKECU内蔵Lambdaで制御｜Fury【エッセ・ソニカ STEP20-2】"
 date: 2026-03-17
 summary: "振り返り燃料の置き換えが終わっている前提です。"
 magazine:
   - "ソニカ KF-DET フルコン化"
   - "エッセ ESSE LINKECU フルコン化 への道"
-tags: []
+tags:
+  - "エッセ"
+  - "ワイドバンド"
+  - "空燃比"
+  - "InternalLambda"
 category: "STEP本編（フルコン化手順）"
 step: "STEP20-2"
 car_model: "エッセ(ESSE)/ソニカ(SONICA)"
@@ -28,5 +32,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [エッセ KF-VE ソニカ KF-DET LINKECU フルコン化 STEP20-2ワイドバンド空燃比入力 Intenal Lambda制御編（Fury）（note.com）](https://note.com/labratory_ktech/n/n45482e57f2c5)
+→ [ワイドバンド空燃比をLINKECU内蔵Lambdaで制御｜Fury【エッセ・ソニカ STEP20-2】（note.com）](https://note.com/labratory_ktech/n/n45482e57f2c5)
 

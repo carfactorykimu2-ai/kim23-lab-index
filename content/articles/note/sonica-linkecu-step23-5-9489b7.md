@@ -1,5 +1,5 @@
 ---
-title: "ソニカ KF-DET  LINKECU化 STEP23-5 WG ソレノイド制御 2ポートから 3ポートソレノイド化"
+title: "WGソレノイドを2ポートから3ポートに変更｜ブースト制御【ソニカ KF-DET STEP23-5】"
 date: 2026-06-03
 summary: "ソニカの純正ECUでブーストアップをすると、ブースト0.9キロ程度でブーストカットが掛かりました(´；ω；`) その後燃料制御をLINKEC…"
 magazine:
@@ -15,6 +15,8 @@ tags:
   - "ソレノイド制御"
   - "2ポートから"
   - "3ポートソレノイド化"
+  - "WGソレノイド"
+  - "3ポートソレノイド"
 category: "STEP本編（フルコン化手順）"
 step: "STEP23-5"
 car_model: "ソニカ(SONICA)"
@@ -37,5 +39,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [ソニカ KF-DET  LINKECU化 STEP23-5 WG ソレノイド制御 2ポートから 3ポートソレノイド化（note.com）](https://note.com/labratory_ktech/n/neb7fec9489b7)
+→ [WGソレノイドを2ポートから3ポートに変更｜ブースト制御【ソニカ KF-DET STEP23-5】（note.com）](https://note.com/labratory_ktech/n/neb7fec9489b7)
 

@@ -1,5 +1,5 @@
 ---
-title: "HA22S LINKECU フルコン化 STEP2 電源供給"
+title: "LINKECUの電源供給配線｜ビギーバック接続【HA22S STEP2】"
 date: 2025-03-09
 summary: "HA22Sの車両とECU間にビギーバックハーネスがある前提で進めます。"
 magazine:
@@ -13,6 +13,8 @@ tags:
   - "HA22S"
   - "K6A"
   - "ビギーバック"
+  - "電源供給"
+  - "LINKECU配線"
 category: "STEP本編（フルコン化手順）"
 step: "STEP2"
 car_model: "アルトワークス(HA22S/HA23S)"
@@ -35,5 +37,5 @@ HA22Sの車両とECU間にビギーバックハーネスがある前提で進め
 
 本文は note.com 側でご覧いただけます。
 
-→ [HA22S LINKECU フルコン化 STEP2 電源供給（note.com）](https://note.com/labratory_ktech/n/n3bb503e48ff8)
+→ [LINKECUの電源供給配線｜ビギーバック接続【HA22S STEP2】（note.com）](https://note.com/labratory_ktech/n/n3bb503e48ff8)
 

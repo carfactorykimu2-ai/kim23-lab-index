@@ -1,5 +1,5 @@
 ---
-title: "HA22Sフルコン化 STEP0 ECUピンアサイン"
+title: "アルトワークス HA22S 純正ECUピンアサイン｜フルコン化の準備【STEP0】"
 date: 2025-03-08
 summary: "純正ECUをフルコン化する際に、まずはじめに純正のピンアサインを把握する必要があります。"
 magazine:
@@ -12,6 +12,9 @@ tags:
   - "Step0"
   - "ECUピンアサイン"
   - "HA22Sフルコン化"
+  - "ピンアサイン"
+  - "純正ECU"
+  - "アルトワークス"
 category: "STEP本編（フルコン化手順）"
 step: "STEP0"
 car_model: "アルトワークス(HA22S/HA23S)"
@@ -32,5 +35,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [HA22Sフルコン化 STEP0 ECUピンアサイン（note.com）](https://note.com/labratory_ktech/n/na152494670ac)
+→ [アルトワークス HA22S 純正ECUピンアサイン｜フルコン化の準備【STEP0】（note.com）](https://note.com/labratory_ktech/n/na152494670ac)
 

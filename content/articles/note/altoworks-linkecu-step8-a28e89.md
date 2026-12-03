@@ -1,5 +1,5 @@
 ---
-title: "HA22S フルコン化 STEP8 点火テスト"
+title: "フルコンの点火テストのやり方｜始動前に点火出力を確認【HA22S STEP8】"
 date: 2025-04-22
 summary: "エンジンの回転TRIGGERの設定をしました。"
 magazine:
@@ -11,6 +11,7 @@ tags:
   - "点火"
   - "LINKECU"
   - "ecuセッティング"
+  - "点火コイル"
   - "点火信号"
   - "点火基準"
   - "点火テスト"
@@ -37,5 +38,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [HA22S フルコン化 STEP8 点火テスト（note.com）](https://note.com/labratory_ktech/n/n2c4e23a28e89)
+→ [フルコンの点火テストのやり方｜始動前に点火出力を確認【HA22S STEP8】（note.com）](https://note.com/labratory_ktech/n/n2c4e23a28e89)
 

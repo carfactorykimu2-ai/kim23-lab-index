@@ -1,5 +1,5 @@
 ---
-title: "HA22S LINKECU フルコン化 STEP15 デジタルインプット イグニッションKeyON 信号入力 ECU Holdパワーの準備"
+title: "イグニッションON信号の入力とECUホールドパワーの準備｜LINKECU【HA22S STEP15】"
 date: 2025-06-10
 summary: "振り返り前回STEP14ではエアコンリクエストのスイッチの入力してエアコン制御の準備が進みました。"
 magazine:
@@ -19,6 +19,8 @@ tags:
   - "イグニッションスイッチ"
   - "ECUホールドパワー"
   - "ステッピングモータアイドル制御"
+  - "イグニッション信号"
+  - "デジタル入力"
 category: "STEP本編（フルコン化手順）"
 step: "STEP15"
 car_model: "アルトワークス(HA22S/HA23S)"
@@ -41,5 +43,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [HA22S LINKECU フルコン化 STEP15 デジタルインプット イグニッションKeyON 信号入力 ECU Holdパワーの準備（note.com）](https://note.com/labratory_ktech/n/nda6c7b7877b4)
+→ [イグニッションON信号の入力とECUホールドパワーの準備｜LINKECU【HA22S STEP15】（note.com）](https://note.com/labratory_ktech/n/nda6c7b7877b4)
 

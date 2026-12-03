@@ -1,10 +1,13 @@
 ---
-title: "HA22S LINKECU フルコン化 STEP26-2 点火レジスター分圧計算とレジスター取り外し"
+title: "点火レジスターの分圧計算と取り外し｜LINKECU点火制御【HA22S STEP26-2】"
 date: 2025-11-13
 summary: "振り返りSTEP26で、点火信号をLINKECUに置き換えました。"
 magazine:
   - "アルトワークス フルコン化 HA22S事例"
-tags: []
+tags:
+  - "点火レジスター"
+  - "点火制御"
+  - "分圧計算"
 category: "STEP本編（フルコン化手順）"
 step: "STEP26-2"
 car_model: "アルトワークス(HA22S/HA23S)"
@@ -27,5 +30,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [HA22S LINKECU フルコン化 STEP26-2 点火レジスター分圧計算とレジスター取り外し（note.com）](https://note.com/labratory_ktech/n/n2258c9a7f7a2)
+→ [点火レジスターの分圧計算と取り外し｜LINKECU点火制御【HA22S STEP26-2】（note.com）](https://note.com/labratory_ktech/n/n2258c9a7f7a2)
 

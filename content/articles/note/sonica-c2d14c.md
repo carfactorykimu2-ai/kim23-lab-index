@@ -1,5 +1,5 @@
 ---
-title: "ソニカ KF-DET 純正燃料ポンプ 流量 を実測してみた　ブーストアップ時 の ボトルネックを把握する"
+title: "ソニカ KF-DET 純正燃料ポンプの流量を実測｜ブーストアップ時のボトルネックを把握"
 date: 2026-10-16
 summary: "ソニカ KF-DET の純正燃料ポンプの流量を実測し、ブーストアップ時に純正ポンプで支えられる馬力を計算します。"
 magazine:
@@ -14,6 +14,7 @@ tags:
   - "ソニカ"
   - "実測結果"
   - "純正燃料ポンプ"
+  - "ブーストアップ"
 category: "部品選定・レビュー"
 car_model: "ソニカ(SONICA)"
 ecu: []
@@ -35,5 +36,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [ソニカ KF-DET 純正燃料ポンプ 流量 を実測してみた　ブーストアップ時 の ボトルネックを把握する（note.com）](https://note.com/labratory_ktech/n/n0513dbc2d14c)
+→ [ソニカ KF-DET 純正燃料ポンプの流量を実測｜ブーストアップ時のボトルネックを把握（note.com）](https://note.com/labratory_ktech/n/n0513dbc2d14c)
 

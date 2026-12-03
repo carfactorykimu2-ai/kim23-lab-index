@@ -1,11 +1,14 @@
 ---
-title: "KF-VE エッセ Esse ソニカ KE-DET LINKECU フルコン化への道 STEP32 スタータONシグナル デジタルインプット INPUT"
+title: "スターターON信号のデジタル入力設定｜LINKECU【エッセ・ソニカ STEP32】"
 date: 2026-02-03
 summary: "エッセやソニカをLINKECUでフルコン化していきます。"
 magazine:
   - "ソニカ KF-DET フルコン化"
   - "エッセ ESSE LINKECU フルコン化 への道"
-tags: []
+tags:
+  - "エッセ"
+  - "スターター信号"
+  - "デジタル入力"
 category: "STEP本編（フルコン化手順）"
 step: "STEP32"
 car_model: "エッセ(ESSE)/ソニカ(SONICA)"
@@ -28,5 +31,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [KF-VE エッセ Esse ソニカ KE-DET LINKECU フルコン化への道 STEP32 スタータONシグナル デジタルインプット INPUT（note.com）](https://note.com/labratory_ktech/n/n5beafa2f9d44)
+→ [スターターON信号のデジタル入力設定｜LINKECU【エッセ・ソニカ STEP32】（note.com）](https://note.com/labratory_ktech/n/n5beafa2f9d44)
 

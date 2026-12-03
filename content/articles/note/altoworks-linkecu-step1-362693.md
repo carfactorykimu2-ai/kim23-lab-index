@@ -1,5 +1,5 @@
 ---
-title: "HA22S K6A フルコン化 STEP1 ビギーバックハーネス"
+title: "ビギーバックハーネスとは？作り方と配線｜フルコン化【HA22S STEP1】"
 date: 2025-03-08
 summary: "ビギーバックハーネスとは？ビギーバックハーネスは何か？使用をお勧めする理由を、以下の記事で記載しています。"
 magazine:
@@ -13,6 +13,8 @@ tags:
   - "K6A"
   - "ビギーバックハーネス"
   - "ECU延長ハーネス"
+  - "ビギーバック"
+  - "ハーネス製作"
 category: "STEP本編（フルコン化手順）"
 step: "STEP1"
 car_model: "アルトワークス(HA22S/HA23S)"
@@ -35,5 +37,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [HA22S K6A フルコン化 STEP1 ビギーバックハーネス（note.com）](https://note.com/labratory_ktech/n/ne2f733362693)
+→ [ビギーバックハーネスとは？作り方と配線｜フルコン化【HA22S STEP1】（note.com）](https://note.com/labratory_ktech/n/ne2f733362693)
 

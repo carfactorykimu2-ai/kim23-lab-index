@@ -1,19 +1,25 @@
 ---
-title: "HA22S フルコン化 STEP4 吸気圧力信号入力 と センサCaliblation設定の観点"
+title: "MAPセンサーの接続とキャリブレーション設定｜LINKECU【HA22S STEP4】"
 date: 2025-03-16
 summary: "おさらいSTEP3ではスロットルポジションセンサの動作を確認しました。"
 magazine:
   - "アルトワークス フルコン化 HA22S事例"
   - "ECUフルコン化への道"
 tags:
+  - "設定"
+  - "入力"
+  - "配線"
+  - "センサ"
+  - "キャリブレーション"
   - "LINKECU"
   - "フルコン化"
   - "HA22S"
-  - "K6A"
   - "LINKECUセッティング"
+  - "K6A"
   - "圧力センサ"
   - "MAPセンサ"
   - "吸気圧力センサ"
+  - "MAPセンサー"
 category: "STEP本編（フルコン化手順）"
 step: "STEP4"
 car_model: "アルトワークス(HA22S/HA23S)"
@@ -36,5 +42,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [HA22S フルコン化 STEP4 吸気圧力信号入力 と センサCaliblation設定の観点（note.com）](https://note.com/labratory_ktech/n/nb5f07fceb9fa)
+→ [MAPセンサーの接続とキャリブレーション設定｜LINKECU【HA22S STEP4】（note.com）](https://note.com/labratory_ktech/n/nb5f07fceb9fa)
 

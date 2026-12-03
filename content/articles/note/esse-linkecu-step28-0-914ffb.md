@@ -1,5 +1,5 @@
 ---
-title: "エッセ LINKECU化への道 STEP28-0 VVT制御 ソレノイド PWM周波数 調査結果"
+title: "VVTソレノイドのPWM周波数を調査｜LINKECU VVT制御【エッセ STEP28-0】"
 date: 2026-09-26
 summary: "エッセの純正ECUがVVTソレノイドを駆動しているPWM周波数を実測し、LINKECU化時の初期設定値の目安を紹介します。"
 magazine:
@@ -11,6 +11,8 @@ tags:
   - "PWM周波数"
   - "LINKECU化への道"
   - "VVT制御"
+  - "VVT"
+  - "PWM制御"
 category: "STEP本編（フルコン化手順）"
 step: "STEP28-0"
 car_model: "エッセ(ESSE)"
@@ -33,5 +35,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [エッセ LINKECU化への道 STEP28-0 VVT制御 ソレノイド PWM周波数 調査結果（note.com）](https://note.com/labratory_ktech/n/n77f803914ffb)
+→ [VVTソレノイドのPWM周波数を調査｜LINKECU VVT制御【エッセ STEP28-0】（note.com）](https://note.com/labratory_ktech/n/n77f803914ffb)
 

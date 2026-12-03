@@ -1,5 +1,5 @@
 ---
-title: "エッセ KF-VE LINKECU フルコン化 STEP18 Aux出力 タコメータ制御"
+title: "タコメーター制御の設定方法｜LINKECU Aux出力【エッセ KF-VE STEP18】"
 date: 2026-08-29
 summary: "エッセをＬＩＮＫＥＣＵでフルコン化していきます。"
 magazine:
@@ -11,6 +11,7 @@ tags:
   - "Step18"
   - "Aux出力"
   - "タコメータ制御"
+  - "タコメーター"
 category: "STEP本編（フルコン化手順）"
 step: "STEP18"
 car_model: "エッセ(ESSE)"
@@ -33,5 +34,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [エッセ KF-VE LINKECU フルコン化 STEP18 Aux出力 タコメータ制御（note.com）](https://note.com/labratory_ktech/n/nd81e3901a1e8)
+→ [タコメーター制御の設定方法｜LINKECU Aux出力【エッセ KF-VE STEP18】（note.com）](https://note.com/labratory_ktech/n/nd81e3901a1e8)
 

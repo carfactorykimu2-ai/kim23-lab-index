@@ -1,5 +1,5 @@
 ---
-title: "HA22S LINKECU フルコン化 STEP27-4　 Stepper アイドル制御 電動ファンON時のアイドルアップ設定"
+title: "電動ファンON時のアイドルアップ設定｜LINKECU【HA22S STEP27-4】"
 date: 2025-10-29
 summary: "振り返りSTEP27-1 27-2で、Stepper TYPE ISCVの配線と動作確認を行いました。"
 magazine:
@@ -37,5 +37,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [HA22S LINKECU フルコン化 STEP27-4　 Stepper アイドル制御 電動ファンON時のアイドルアップ設定（note.com）](https://note.com/labratory_ktech/n/n786990bc2634)
+→ [電動ファンON時のアイドルアップ設定｜LINKECU【HA22S STEP27-4】（note.com）](https://note.com/labratory_ktech/n/n786990bc2634)
 

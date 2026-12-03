@@ -1,5 +1,5 @@
 ---
-title: "HA22S LINKECU フルコン化 STEP23-3  ブースト制御 OPENLOOP スロットル開度に応じたブースト制御"
+title: "ブースト制御 オープンループの設定｜スロットル開度連動ブースト【LINKECU HA22S STEP23-3】"
 date: 2025-07-01
 summary: "振り返り前回STEP23-2ではWGアクチュエーターの開弁圧を測定してブースト制御開始点の設定が終わっています。"
 magazine:
@@ -10,8 +10,9 @@ tags:
   - "アクセル"
   - "ブースト"
   - "HA22S"
-  - "K6A"
   - "ワークス"
+  - "K6A"
+  - "オープンループ"
   - "ブースト制御"
   - "ブーストコントロール"
   - "WGDuty"
@@ -38,5 +39,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [HA22S LINKECU フルコン化 STEP23-3  ブースト制御 OPENLOOP スロットル開度に応じたブースト制御（note.com）](https://note.com/labratory_ktech/n/n699e4b14b5b1)
+→ [ブースト制御 オープンループの設定｜スロットル開度連動ブースト【LINKECU HA22S STEP23-3】（note.com）](https://note.com/labratory_ktech/n/n699e4b14b5b1)
 

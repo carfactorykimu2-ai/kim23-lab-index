@@ -1,5 +1,5 @@
 ---
-title: "エッセ KF-VE ソニカ KF-DET LINKECU フルコン化 STEP15 デジタルインプット イグニッションKeyON 信号入力 ECU Holdパワーの準備"
+title: "イグニッションON信号の入力とECUホールドパワーの準備｜LINKECU【エッセ・ソニカ STEP15】"
 date: 2026-08-12
 summary: "エッセ、ソニカをLINKECUでフルコン化していきます。"
 magazine:
@@ -16,6 +16,8 @@ tags:
   - "Step15"
   - "イグニッションKeyON"
   - "Holdパワーの準備"
+  - "イグニッション信号"
+  - "ECUホールドパワー"
 category: "STEP本編（フルコン化手順）"
 step: "STEP15"
 car_model: "エッセ(ESSE)/ソニカ(SONICA)"
@@ -39,5 +41,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [エッセ KF-VE ソニカ KF-DET LINKECU フルコン化 STEP15 デジタルインプット イグニッションKeyON 信号入力 ECU Holdパワーの準備（note.com）](https://note.com/labratory_ktech/n/n776dc1528668)
+→ [イグニッションON信号の入力とECUホールドパワーの準備｜LINKECU【エッセ・ソニカ STEP15】（note.com）](https://note.com/labratory_ktech/n/n776dc1528668)
 

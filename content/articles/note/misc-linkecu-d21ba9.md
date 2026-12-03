@@ -1,5 +1,5 @@
 ---
-title: "吸気圧力センサの応答性についてLINKECU製 圧力センサって応答早いの？"
+title: "MAPセンサーの応答速度を比較｜LINKECU製の吸気圧力センサーは速い？"
 date: 2025-06-25
 summary: "LINKECU製や社外の圧力センサが高速応答で、純正センサなんて使ってられない！との発言しているのをよく聞きます。"
 magazine:
@@ -8,11 +8,15 @@ magazine:
   - "吸気圧力センサ 電圧-圧力特性測定結果"
 tags:
   - "センサ"
+  - "AE86"
   - "LINKECU"
+  - "応答速度"
   - "圧力センサ"
   - "MAPセンサ"
   - "吸気圧力"
   - "圧力電圧特性"
+  - "MAPセンサー"
+  - "吸気圧力センサー"
 category: "センサ・計測データ"
 car_model: "（共通・車種特定なし）"
 ecu:
@@ -32,5 +36,5 @@ LINKECU製や社外の圧力センサが高速応答で、純正センサなん�
 
 本文は note.com 側でご覧いただけます。
 
-→ [吸気圧力センサの応答性についてLINKECU製 圧力センサって応答早いの？（note.com）](https://note.com/labratory_ktech/n/n1868ddd21ba9)
+→ [MAPセンサーの応答速度を比較｜LINKECU製の吸気圧力センサーは速い？（note.com）](https://note.com/labratory_ktech/n/n1868ddd21ba9)
 

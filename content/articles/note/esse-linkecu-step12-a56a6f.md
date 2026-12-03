@@ -1,5 +1,5 @@
 ---
-title: "エッセ ESSE LINKECU フルコン化 STEP12 デジタルインプット 電気負荷信号入力"
+title: "電気負荷信号のデジタル入力設定｜LINKECU【エッセ STEP12】"
 date: 2026-08-12
 summary: "エッセをLINK ECUでフルコン化していきます。"
 magazine:
@@ -12,6 +12,8 @@ tags:
   - "デジタルインプット"
   - "Step12"
   - "電気負荷信号入力"
+  - "電気負荷"
+  - "デジタル入力"
 category: "STEP本編（フルコン化手順）"
 step: "STEP12"
 car_model: "エッセ(ESSE)"
@@ -34,5 +36,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [エッセ ESSE LINKECU フルコン化 STEP12 デジタルインプット 電気負荷信号入力（note.com）](https://note.com/labratory_ktech/n/nc16413a56a6f)
+→ [電気負荷信号のデジタル入力設定｜LINKECU【エッセ STEP12】（note.com）](https://note.com/labratory_ktech/n/nc16413a56a6f)
 

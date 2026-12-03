@@ -1,11 +1,14 @@
 ---
-title: "ソニカ KF-DET エッセ KF-VE LINKECU フルコン化  STEP24 エンジンチェックランプ制御"
+title: "エンジンチェックランプ制御の設定方法｜LINKECU【エッセ・ソニカ STEP24】"
 date: 2026-03-02
 summary: "エッセKF-VE ソニカKF-DET を LINKECUでフルコン化していきます。"
 magazine:
   - "ソニカ KF-DET フルコン化"
   - "エッセ ESSE LINKECU フルコン化 への道"
-tags: []
+tags:
+  - "エッセ"
+  - "エンジンチェックランプ"
+  - "CEライト"
 category: "STEP本編（フルコン化手順）"
 step: "STEP24"
 car_model: "エッセ(ESSE)/ソニカ(SONICA)"
@@ -29,5 +32,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [ソニカ KF-DET エッセ KF-VE LINKECU フルコン化  STEP24 エンジンチェックランプ制御（note.com）](https://note.com/labratory_ktech/n/n5f478e8cef5e)
+→ [エンジンチェックランプ制御の設定方法｜LINKECU【エッセ・ソニカ STEP24】（note.com）](https://note.com/labratory_ktech/n/n5f478e8cef5e)
 

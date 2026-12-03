@@ -1,5 +1,5 @@
 ---
-title: "HA22S LINKECU フルコン化 STEP23-1 AUX OUT WGソレノイド制御 ブースト制御 配線動作確認編"
+title: "ブースト制御 WGソレノイドの配線と動作確認｜LINKECU【HA22S STEP23-1】"
 date: 2025-06-23
 summary: "振り返り前回STEP22ではABVの説明をしました。"
 magazine:
@@ -16,6 +16,7 @@ tags:
   - "WGソレノイド制御"
   - "配線動作確認編"
   - "WG制御"
+  - "WGソレノイド"
 category: "STEP本編（フルコン化手順）"
 step: "STEP23-1"
 car_model: "アルトワークス(HA22S/HA23S)"
@@ -38,5 +39,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [HA22S LINKECU フルコン化 STEP23-1 AUX OUT WGソレノイド制御 ブースト制御 配線動作確認編（note.com）](https://note.com/labratory_ktech/n/nf57d113786a0)
+→ [ブースト制御 WGソレノイドの配線と動作確認｜LINKECU【HA22S STEP23-1】（note.com）](https://note.com/labratory_ktech/n/nf57d113786a0)
 

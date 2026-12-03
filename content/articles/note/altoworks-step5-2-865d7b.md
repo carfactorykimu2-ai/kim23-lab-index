@@ -1,5 +1,5 @@
 ---
-title: "HA22S K6A フルコン化 STEP5-2 吸気温度センサ 高速度応答化の勧め 吸気温度の“遅れ”がパワーを落としているかも？"
+title: "吸気温度センサーの高速応答化のすすめ｜吸気温の遅れがパワーを落とす？【HA22S STEP5-2】"
 date: 2025-12-12
 summary: "ふりかえりSTEP5で、温度センサを設定しています。"
 magazine:
@@ -8,7 +8,10 @@ magazine:
   - "パーツレビュー"
   - "温度センサ関連"
   - "ECUフルコン化への道"
-tags: []
+tags:
+  - "吸気温度センサー"
+  - "吸気温度"
+  - "応答速度"
 category: "STEP本編（フルコン化手順）"
 step: "STEP5-2"
 car_model: "アルトワークス(HA22S/HA23S)"
@@ -30,5 +33,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [HA22S K6A フルコン化 STEP5-2 吸気温度センサ 高速度応答化の勧め 吸気温度の“遅れ”がパワーを落としているかも？（note.com）](https://note.com/labratory_ktech/n/n204b41865d7b)
+→ [吸気温度センサーの高速応答化のすすめ｜吸気温の遅れがパワーを落とす？【HA22S STEP5-2】（note.com）](https://note.com/labratory_ktech/n/n204b41865d7b)
 

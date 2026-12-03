@@ -1,11 +1,14 @@
 ---
-title: "エッセ KF-VE ソニカ KF-DET LINKECU フルコン化 STEP17-3 純正 フロント O2センサ 配線撤去"
+title: "純正フロントO2センサーの配線撤去｜LINKECU【エッセ・ソニカ STEP17-3】"
 date: 2026-03-18
 summary: "エッセ、ソニカの燃料の置き換えが終わっている前提です。"
 magazine:
   - "ソニカ KF-DET フルコン化"
   - "エッセ ESSE LINKECU フルコン化 への道"
-tags: []
+tags:
+  - "エッセ"
+  - "O2センサー"
+  - "スタンドアローン化"
 category: "STEP本編（フルコン化手順）"
 step: "STEP17-3"
 car_model: "エッセ(ESSE)/ソニカ(SONICA)"
@@ -29,5 +32,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [エッセ KF-VE ソニカ KF-DET LINKECU フルコン化 STEP17-3 純正 フロント O2センサ 配線撤去（note.com）](https://note.com/labratory_ktech/n/n24dde607f585)
+→ [純正フロントO2センサーの配線撤去｜LINKECU【エッセ・ソニカ STEP17-3】（note.com）](https://note.com/labratory_ktech/n/n24dde607f585)
 

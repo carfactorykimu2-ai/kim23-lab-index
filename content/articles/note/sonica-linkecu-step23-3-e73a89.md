@@ -1,10 +1,13 @@
 ---
-title: "KF-DET ソニカ LINKECU フルコン化への道 STEP23-3 ブーストUP ブーストカット圧調査"
+title: "ブーストアップ前にブーストカット圧を調査｜LINKECU【ソニカ KF-DET STEP23-3】"
 date: 2025-11-25
 summary: "エッセターボ化に向けて、KE-DET理解のため、ソニカをフルコン化していきます。"
 magazine:
   - "ソニカ KF-DET フルコン化"
-tags: []
+tags:
+  - "ソニカ"
+  - "ブーストアップ"
+  - "ブーストカット"
 category: "STEP本編（フルコン化手順）"
 step: "STEP23-3"
 car_model: "ソニカ(SONICA)"
@@ -27,5 +30,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [KF-DET ソニカ LINKECU フルコン化への道 STEP23-3 ブーストUP ブーストカット圧調査（note.com）](https://note.com/labratory_ktech/n/n0f71aae73a89)
+→ [ブーストアップ前にブーストカット圧を調査｜LINKECU【ソニカ KF-DET STEP23-3】（note.com）](https://note.com/labratory_ktech/n/n0f71aae73a89)
 

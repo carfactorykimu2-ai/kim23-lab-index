@@ -1,5 +1,5 @@
 ---
-title: "Blinkmarine CAN keypad Ecumaster LinkECU 製品の違いについて"
+title: "CANキーパッド比較｜Blink Marine・ECUMASTER・LINKECUの違い"
 date: 2025-08-14
 summary: "ふりかえりPMUのテストボードにEcumaster のCAN Keyboardsを取り付けて、Keyboardsを使って、PMUを制御する課題を設定していました。"
 magazine:
@@ -15,6 +15,7 @@ tags:
   - "keypad"
   - "Blinkmarine"
   - "製品の違いについて"
+  - "CANキーパッド"
 category: "CAN通信・周辺機器連携"
 car_model: "（共通・車種特定なし）"
 ecu:
@@ -37,5 +38,5 @@ related: []
 
 本文は note.com 側でご覧いただけます。
 
-→ [Blinkmarine CAN keypad Ecumaster LinkECU 製品の違いについて（note.com）](https://note.com/labratory_ktech/n/n54f68b974271)
+→ [CANキーパッド比較｜Blink Marine・ECUMASTER・LINKECUの違い（note.com）](https://note.com/labratory_ktech/n/n54f68b974271)
 

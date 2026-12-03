@@ -1,5 +1,5 @@
 ---
-title: "HA22S LINKECU フルコン化 STEP10 車速入力"
+title: "車速センサー信号をフルコンに入力する方法｜LINKECU【HA22S STEP10】"
 date: 2025-05-21
 summary: "ふりかえり点火基準の設定やアナログ信号の入力が終わったので、次はデジタルインプットの設定をしていきます。"
 magazine:
@@ -11,9 +11,11 @@ tags:
   - "LINKECU"
   - "フルコンセッティング"
   - "デジタルインプット"
-  - "車速"
   - "デジタル信号"
+  - "車速"
+  - "デジタル入力"
   - "車速信号"
+  - "車速センサー"
   - "SPEED入力"
   - "SPEEDINPUT"
 category: "STEP本編（フルコン化手順）"
@@ -38,5 +40,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [HA22S LINKECU フルコン化 STEP10 車速入力（note.com）](https://note.com/labratory_ktech/n/na48afe8958ff)
+→ [車速センサー信号をフルコンに入力する方法｜LINKECU【HA22S STEP10】（note.com）](https://note.com/labratory_ktech/n/na48afe8958ff)
 

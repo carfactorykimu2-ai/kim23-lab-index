@@ -1,5 +1,5 @@
 ---
-title: "エッセ KF-VE ソニカ KF-DET LINKECU フルコン化 STEP29-4  インジェクター Injector 出力配線 と 動作テスト フェイルセーフ が掛かるのか？"
+title: "インジェクター出力配線と動作テスト｜フェイルセーフは掛かる？【エッセ・ソニカ STEP29-4】"
 date: 2026-03-09
 summary: "振り返りMaster Fuelの設定をして、 無効噴射やインジェクター噴射タイミングと始動時、アイドリング付近の燃料噴射量の設定ができている前提で進めます。"
 magazine:
@@ -9,6 +9,10 @@ tags:
   - "10"
   - "20"
   - "30"
+  - "エッセ"
+  - "インジェクター"
+  - "フェイルセーフ"
+  - "動作テスト"
 category: "STEP本編（フルコン化手順）"
 step: "STEP29-4"
 car_model: "エッセ(ESSE)/ソニカ(SONICA)"
@@ -32,5 +36,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [エッセ KF-VE ソニカ KF-DET LINKECU フルコン化 STEP29-4  インジェクター Injector 出力配線 と 動作テスト フェイルセーフ が掛かるのか？（note.com）](https://note.com/labratory_ktech/n/nce36e92c3b70)
+→ [インジェクター出力配線と動作テスト｜フェイルセーフは掛かる？【エッセ・ソニカ STEP29-4】（note.com）](https://note.com/labratory_ktech/n/nce36e92c3b70)
 

@@ -1,5 +1,5 @@
 ---
-title: "ソニカ KF-DET 純正ECUの TPS CAN 信号を調べてみた"
+title: "ソニカ KF-DET 純正ECUのTPS CAN信号を調べてみた｜CAN解析"
 date: 2026-07-04
 summary: "エッセにKF-DETを載せてをフルコン化するだけなら、おそらくいらない作業かもしれません。"
 magazine:
@@ -17,6 +17,7 @@ tags:
   - "実験結果"
   - "ソニカ"
   - "純正ECUの"
+  - "CAN解析"
 category: "CAN通信・周辺機器連携"
 car_model: "ソニカ(SONICA)"
 ecu:
@@ -36,5 +37,5 @@ related: []
 
 本文は note.com 側でご覧いただけます。
 
-→ [ソニカ KF-DET 純正ECUの TPS CAN 信号を調べてみた（note.com）](https://note.com/labratory_ktech/n/nf52bb5672260)
+→ [ソニカ KF-DET 純正ECUのTPS CAN信号を調べてみた｜CAN解析（note.com）](https://note.com/labratory_ktech/n/nf52bb5672260)
 

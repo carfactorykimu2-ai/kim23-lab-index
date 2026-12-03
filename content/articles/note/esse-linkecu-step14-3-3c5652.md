@@ -1,5 +1,5 @@
 ---
-title: "エッセ KF-VE ソニカ KF-DET LINKECU フルコン化 STEP14-3 エアコン制御 エバポレーター温度入力 ビギーバック無 スタンドアローン入力編"
+title: "エバポレーター温度センサーのスタンドアローン入力｜エアコン制御【エッセ・ソニカ STEP14-3】"
 date: 2025-10-12
 summary: "振り返り前回STEP14-2 ではソニカのエアコンクラッチ出力を置き換えました。"
 magazine:
@@ -16,6 +16,9 @@ tags:
   - "エバポレーター温度入力"
   - "エアコンクラッチ"
   - "エバポレイター"
+  - "エッセ"
+  - "エバポレーター温度"
+  - "スタンドアローン化"
 category: "STEP本編（フルコン化手順）"
 step: "STEP14-3"
 car_model: "エッセ(ESSE)/ソニカ(SONICA)"
@@ -39,5 +42,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [エッセ KF-VE ソニカ KF-DET LINKECU フルコン化 STEP14-3 エアコン制御 エバポレーター温度入力 ビギーバック無 スタンドアローン入力編（note.com）](https://note.com/labratory_ktech/n/n38e7e13c5652)
+→ [エバポレーター温度センサーのスタンドアローン入力｜エアコン制御【エッセ・ソニカ STEP14-3】（note.com）](https://note.com/labratory_ktech/n/n38e7e13c5652)
 

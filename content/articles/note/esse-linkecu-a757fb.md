@@ -1,5 +1,5 @@
 ---
-title: "ソニカ KF-DET LINKECUフルコン化への道 まとめ スタンドアローン制御 は諦めて(´・ω・｀) ビギーバックで終わらしておくのがお勧め"
+title: "ソニカ KF-DET LINKECUフルコン化まとめ｜スタンドアローンは諦めてビギーバックがお勧め"
 date: 2026-08-15
 summary: "元々の背景KF-DET をエッセへ移植する前段階として、ソニカ側をフルコン化しています。"
 magazine:
@@ -15,6 +15,9 @@ tags:
   - "経過まとめ"
   - "スタンドアローン制御"
   - "は諦める"
+  - "フルコン化"
+  - "ビギーバック"
+  - "まとめ"
 category: "まとめ・振り返り"
 car_model: "エッセ(ESSE)/ソニカ(SONICA)"
 ecu:
@@ -34,5 +37,5 @@ related: []
 
 本文は note.com 側でご覧いただけます。
 
-→ [ソニカ KF-DET LINKECUフルコン化への道 まとめ スタンドアローン制御 は諦めて(´・ω・｀) ビギーバックで終わらしておくのがお勧め（note.com）](https://note.com/labratory_ktech/n/n40e370a757fb)
+→ [ソニカ KF-DET LINKECUフルコン化まとめ｜スタンドアローンは諦めてビギーバックがお勧め（note.com）](https://note.com/labratory_ktech/n/n40e370a757fb)
 

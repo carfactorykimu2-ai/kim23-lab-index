@@ -1,5 +1,5 @@
 ---
-title: "エッセ シートベルト 配線 断線 暫定修理 から、しっかり修理するよ！"
+title: "エッセ シートベルト配線の断線修理｜暫定修理から本修理まで"
 date: 2026-03-30
 summary: "シート交換しようと、シート下のコネクタ外そうとしたら、とんでもないことになってました。"
 magazine:
@@ -14,6 +14,7 @@ tags:
   - "端子"
   - "断線"
   - "暫定修理"
+  - "配線修理"
 category: "部品選定・レビュー"
 car_model: "エッセ(ESSE)"
 ecu: []
@@ -32,5 +33,5 @@ related: []
 
 本文は note.com 側でご覧いただけます。
 
-→ [エッセ シートベルト 配線 断線 暫定修理 から、しっかり修理するよ！（note.com）](https://note.com/labratory_ktech/n/nc3396c1a665f)
+→ [エッセ シートベルト配線の断線修理｜暫定修理から本修理まで（note.com）](https://note.com/labratory_ktech/n/nc3396c1a665f)
 

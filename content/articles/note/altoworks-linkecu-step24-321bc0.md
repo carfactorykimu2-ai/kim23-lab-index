@@ -1,5 +1,5 @@
 ---
-title: "HA22S LINKECU フルコン化 STEP24  エンジンチェックランプ CEライト LINK制御"
+title: "エンジンチェックランプ（CEライト）をLINKECUで制御｜【HA22S STEP24】"
 date: 2025-07-16
 summary: "振り返り前回STEP23関連で、ブーストソレノイドの制御をして、ブーストコントロールができるようになりました。"
 magazine:
@@ -38,5 +38,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [HA22S LINKECU フルコン化 STEP24  エンジンチェックランプ CEライト LINK制御（note.com）](https://note.com/labratory_ktech/n/nb731e7321bc0)
+→ [エンジンチェックランプ（CEライト）をLINKECUで制御｜【HA22S STEP24】（note.com）](https://note.com/labratory_ktech/n/nb731e7321bc0)
 

@@ -1,5 +1,5 @@
 ---
-title: "HA22S LINKECU フルコン化 STEP22 ABV撤去して！"
+title: "ABV撤去のすすめ｜LINKECUフルコン化【HA22S STEP22】"
 date: 2025-06-18
 summary: "振り返り前回STEP21で電動ファンを動かしました。"
 magazine:
@@ -15,6 +15,7 @@ tags:
   - "LINKECUセッティング"
   - "ブースト制御"
   - "ABV"
+  - "ブーストアップ"
 category: "STEP本編（フルコン化手順）"
 step: "STEP22"
 car_model: "アルトワークス(HA22S/HA23S)"
@@ -37,5 +38,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [HA22S LINKECU フルコン化 STEP22 ABV撤去して！（note.com）](https://note.com/labratory_ktech/n/n2414fe6dba8f)
+→ [ABV撤去のすすめ｜LINKECUフルコン化【HA22S STEP22】（note.com）](https://note.com/labratory_ktech/n/n2414fe6dba8f)
 

@@ -1,5 +1,5 @@
 ---
-title: "エッセ KF-VE ソニカ KF-DET LINKECU フルコン化 STEP14-2 エアコンクラッチOUTPUT 置き換え"
+title: "エアコンクラッチ出力をLINKECUに置き換え｜【エッセ・ソニカ STEP14-2】"
 date: 2026-05-04
 summary: "振り返りSTEP14ではエアコンリクエスト信号を入力しました。"
 magazine:
@@ -12,6 +12,8 @@ tags:
   - "フルコン化"
   - "ソニカ"
   - "エアコンクラッチOUTPUT"
+  - "エアコンクラッチ"
+  - "エアコン制御"
 category: "STEP本編（フルコン化手順）"
 step: "STEP14-2"
 car_model: "エッセ(ESSE)/ソニカ(SONICA)"
@@ -35,5 +37,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [エッセ KF-VE ソニカ KF-DET LINKECU フルコン化 STEP14-2 エアコンクラッチOUTPUT 置き換え（note.com）](https://note.com/labratory_ktech/n/n58b0a206e2ae)
+→ [エアコンクラッチ出力をLINKECUに置き換え｜【エッセ・ソニカ STEP14-2】（note.com）](https://note.com/labratory_ktech/n/n58b0a206e2ae)
 

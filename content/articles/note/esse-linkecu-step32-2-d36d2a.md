@@ -1,5 +1,5 @@
 ---
-title: "KF-VE エッセ Esse ソニカ KF-DET LINKECU フルコン化への道 STEP32-2 スタータリレー 制御 置き換え"
+title: "スターターリレー制御をLINKECUに置き換え｜【エッセ・ソニカ STEP32-2】"
 date: 2026-02-06
 summary: "エッセ、ソニカのKFエンジン を LINKECUでフルコン化していきます。"
 magazine:
@@ -15,6 +15,8 @@ tags:
   - "ソニカ"
   - "フルコン化への道"
   - "スタータリレー"
+  - "スターターリレー"
+  - "Aux出力"
 category: "STEP本編（フルコン化手順）"
 step: "STEP32-2"
 car_model: "エッセ(ESSE)/ソニカ(SONICA)"
@@ -37,5 +39,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [KF-VE エッセ Esse ソニカ KF-DET LINKECU フルコン化への道 STEP32-2 スタータリレー 制御 置き換え（note.com）](https://note.com/labratory_ktech/n/n54d25ed36d2a)
+→ [スターターリレー制御をLINKECUに置き換え｜【エッセ・ソニカ STEP32-2】（note.com）](https://note.com/labratory_ktech/n/n54d25ed36d2a)
 

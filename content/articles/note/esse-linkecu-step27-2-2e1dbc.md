@@ -1,5 +1,5 @@
 ---
-title: "エッセKF-VE ソニカ KF-DET LINKECU フルコン化 STEP27-2　 Stepper アイドル制御 ステップ数 設定編"
+title: "ステッパー式アイドル制御のステップ数設定｜LINKECU【エッセ・ソニカ STEP27-2】"
 date: 2026-07-02
 summary: "振り返りSTEP27-1で、Stepper TYPE ISCVの配線と動作確認を行いました。"
 magazine:
@@ -17,6 +17,8 @@ tags:
   - "KFDET"
   - "設定編"
   - "KFVE"
+  - "エッセ"
+  - "ステッパーモーター"
 category: "STEP本編（フルコン化手順）"
 step: "STEP27-2"
 car_model: "エッセ(ESSE)/ソニカ(SONICA)"
@@ -40,5 +42,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [エッセKF-VE ソニカ KF-DET LINKECU フルコン化 STEP27-2　 Stepper アイドル制御 ステップ数 設定編（note.com）](https://note.com/labratory_ktech/n/nbf832f2e1dbc)
+→ [ステッパー式アイドル制御のステップ数設定｜LINKECU【エッセ・ソニカ STEP27-2】（note.com）](https://note.com/labratory_ktech/n/nbf832f2e1dbc)
 

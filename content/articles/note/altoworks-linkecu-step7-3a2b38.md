@@ -1,5 +1,5 @@
 ---
-title: "HA22S フルコン化 STEP7 エンジン設定"
+title: "LINKECUの基本エンジン設定｜フルコン初期設定【HA22S STEP7】"
 date: 2025-04-02
 summary: "おさらいSTEP6ではTrigger設定をして、エンジン回転数を認識させました。"
 magazine:
@@ -15,6 +15,8 @@ tags:
   - "フルコンセッティング"
   - "LINKECUセッティング"
   - "新規格K6A"
+  - "エンジン設定"
+  - "初期設定"
 category: "STEP本編（フルコン化手順）"
 step: "STEP7"
 car_model: "アルトワークス(HA22S/HA23S)"
@@ -37,5 +39,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [HA22S フルコン化 STEP7 エンジン設定（note.com）](https://note.com/labratory_ktech/n/n051d663a2b38)
+→ [LINKECUの基本エンジン設定｜フルコン初期設定【HA22S STEP7】（note.com）](https://note.com/labratory_ktech/n/n051d663a2b38)
 

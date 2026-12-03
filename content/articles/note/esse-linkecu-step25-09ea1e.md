@@ -1,11 +1,14 @@
 ---
-title: "エッセ KF-VE ソニカ KF-DET LINKECU フルコン化 STEP25  ノックコントロール ノック信号 入力編"
+title: "ノックセンサー信号をLINKECUに入力する方法｜エッセ・ソニカ KF型【STEP25】"
 date: 2026-03-03
 summary: "振り返りSTEP24関連で、エンジンチェックランプ制御をLINKECUで乗っ取りました。"
 magazine:
   - "ソニカ KF-DET フルコン化"
   - "エッセ ESSE LINKECU フルコン化 への道"
-tags: []
+tags:
+  - "エッセ"
+  - "ソニカ"
+  - "ノックセンサー"
 category: "STEP本編（フルコン化手順）"
 step: "STEP25"
 car_model: "エッセ(ESSE)/ソニカ(SONICA)"
@@ -28,5 +31,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [エッセ KF-VE ソニカ KF-DET LINKECU フルコン化 STEP25  ノックコントロール ノック信号 入力編（note.com）](https://note.com/labratory_ktech/n/n5a3a4509ea1e)
+→ [ノックセンサー信号をLINKECUに入力する方法｜エッセ・ソニカ KF型【STEP25】（note.com）](https://note.com/labratory_ktech/n/n5a3a4509ea1e)
 

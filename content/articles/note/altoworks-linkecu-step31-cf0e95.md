@@ -1,5 +1,5 @@
 ---
-title: "HA22S LINKECU フルコン スタンドアローン化 STEP31 センサ電源５V出力置き換え"
+title: "センサー用5V電源をLINKECU出力に置き換え｜スタンドアローン化【HA22S STEP31】"
 date: 2025-12-08
 summary: "振り返りSTEP30で出力は、ほぼLINKECUで置き換えました 以降でビギーバックを外していきます。"
 magazine:
@@ -13,6 +13,8 @@ tags:
   - "スタンドアローン化"
   - "信号線"
   - "STEP31"
+  - "センサー電源"
+  - "5V"
 category: "STEP本編（フルコン化手順）"
 step: "STEP31"
 car_model: "アルトワークス(HA22S/HA23S)"
@@ -34,5 +36,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [HA22S LINKECU フルコン スタンドアローン化 STEP31 センサ電源５V出力置き換え（note.com）](https://note.com/labratory_ktech/n/nc7caf9cf0e95)
+→ [センサー用5V電源をLINKECU出力に置き換え｜スタンドアローン化【HA22S STEP31】（note.com）](https://note.com/labratory_ktech/n/nc7caf9cf0e95)
 

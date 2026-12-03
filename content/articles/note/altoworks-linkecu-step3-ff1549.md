@@ -1,5 +1,5 @@
 ---
-title: "HA22S フルコン化 STEP3 スロットル信号入力とアナログ入力エラー設定の観点"
+title: "スロットルセンサー（TPS）の入力とエラー設定｜LINKECU【HA22S STEP3】"
 date: 2025-03-11
 summary: "おさらいSTEP2では電源が入るところまで確認しました。"
 magazine:
@@ -8,10 +8,13 @@ magazine:
 tags:
   - "設定"
   - "配線"
+  - "TPS"
   - "LINKECU"
   - "ECUチューニング"
   - "フルコン化"
   - "スロットル"
+  - "アナログ入力"
+  - "スロットルセンサー"
   - "開度信号"
 category: "STEP本編（フルコン化手順）"
 step: "STEP3"
@@ -35,5 +38,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [HA22S フルコン化 STEP3 スロットル信号入力とアナログ入力エラー設定の観点（note.com）](https://note.com/labratory_ktech/n/n58a1cbff1549)
+→ [スロットルセンサー（TPS）の入力とエラー設定｜LINKECU【HA22S STEP3】（note.com）](https://note.com/labratory_ktech/n/n58a1cbff1549)
 

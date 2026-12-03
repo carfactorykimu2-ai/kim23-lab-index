@@ -1,5 +1,5 @@
 ---
-title: "ソニカ KF-DET ブースト が 上がらない問題 原因はそこでしたか パート②"
+title: "ソニカ KF-DET ブーストが上がらない原因と対処 パート2"
 date: 2026-05-28
 summary: "ブーストトラブルの1つの要因はインタークーラーでした。"
 magazine:
@@ -14,6 +14,8 @@ tags:
   - "ソニカ"
   - "上がらない問題"
   - "原因はそこでしたか"
+  - "ブーストが上がらない"
+  - "ブーストアップ"
 category: "部品選定・レビュー"
 car_model: "ソニカ(SONICA)"
 ecu: []
@@ -32,5 +34,5 @@ related: []
 
 本文は note.com 側でご覧いただけます。
 
-→ [ソニカ KF-DET ブースト が 上がらない問題 原因はそこでしたか パート②（note.com）](https://note.com/labratory_ktech/n/n62113a1e5685)
+→ [ソニカ KF-DET ブーストが上がらない原因と対処 パート2（note.com）](https://note.com/labratory_ktech/n/n62113a1e5685)
 

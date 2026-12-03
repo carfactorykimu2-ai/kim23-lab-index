@@ -1,10 +1,12 @@
 ---
-title: "HA22S LINKECU フルコン化 STEP29-4  インジェクター Injector 出力配線と動作テスト"
+title: "インジェクター出力配線と動作テスト｜LINKECU【HA22S STEP29-4】"
 date: 2025-12-07
 summary: "振り返りMaster Fuelの設定をして、 無効噴射やインジェクター噴射タイミングと始動時、アイドリング付近の燃料噴射量の設定が進められました。"
 magazine:
   - "アルトワークス フルコン化 HA22S事例"
-tags: []
+tags:
+  - "インジェクター"
+  - "動作テスト"
 category: "STEP本編（フルコン化手順）"
 step: "STEP29-4"
 car_model: "アルトワークス(HA22S/HA23S)"
@@ -27,5 +29,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [HA22S LINKECU フルコン化 STEP29-4  インジェクター Injector 出力配線と動作テスト（note.com）](https://note.com/labratory_ktech/n/n35f6fbdc35d8)
+→ [インジェクター出力配線と動作テスト｜LINKECU【HA22S STEP29-4】（note.com）](https://note.com/labratory_ktech/n/n35f6fbdc35d8)
 

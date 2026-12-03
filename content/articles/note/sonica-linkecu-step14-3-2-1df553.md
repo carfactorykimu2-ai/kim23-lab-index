@@ -1,5 +1,5 @@
 ---
-title: "ソニカ KF-DET LINKECU化 Step14－3－2 エアコン制御 エバポレーター温度CAN入力"
+title: "エバポレーター温度をCANから入力｜エアコン制御【ソニカ KF-DET STEP14-3-2】"
 date: 2026-05-13
 summary: "STEP14 記事では、ソニカ KF-DET の A/Cリクエスト信号を CAN から取り込む方法 を紹介しました。"
 magazine:
@@ -12,6 +12,8 @@ tags:
   - "エアコン制御"
   - "LINKECU化"
   - "エバポレーター温度CAN入力"
+  - "エバポレーター温度"
+  - "CAN解析"
 category: "STEP本編（フルコン化手順）"
 step: "STEP14-3-2"
 car_model: "ソニカ(SONICA)"
@@ -34,5 +36,5 @@ STEP14 記事では、ソニカ KF-DET の A/Cリクエスト信号を CAN か�
 
 本文は note.com 側でご覧いただけます。
 
-→ [ソニカ KF-DET LINKECU化 Step14－3－2 エアコン制御 エバポレーター温度CAN入力（note.com）](https://note.com/labratory_ktech/n/n802d2c1df553)
+→ [エバポレーター温度をCANから入力｜エアコン制御【ソニカ KF-DET STEP14-3-2】（note.com）](https://note.com/labratory_ktech/n/n802d2c1df553)
 

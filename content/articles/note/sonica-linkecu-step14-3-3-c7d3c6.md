@@ -1,5 +1,5 @@
 ---
-title: "ソニカ KF-DET LINKECU化 Step14－3－3 エアコン制御 CANエバポレーター温度 AC 制御設定への割り付け"
+title: "CANのエバポレーター温度をエアコン制御に割り付け｜LINKECU【ソニカ KF-DET STEP14-3-3】"
 date: 2026-05-28
 summary: "前回の記事（Step14-3-2）では、 ソニカ KF-DET のエバポレーター温度を CAN から取得し、 CAN AN で温度[℃] に…"
 magazine:
@@ -17,6 +17,7 @@ tags:
   - "CAN入力"
   - "CANエバポレーター温度"
   - "制御設定への割り付け"
+  - "エバポレーター温度"
 category: "STEP本編（フルコン化手順）"
 step: "STEP14-3-3"
 car_model: "ソニカ(SONICA)"
@@ -39,5 +40,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [ソニカ KF-DET LINKECU化 Step14－3－3 エアコン制御 CANエバポレーター温度 AC 制御設定への割り付け（note.com）](https://note.com/labratory_ktech/n/nfe06f2c7d3c6)
+→ [CANのエバポレーター温度をエアコン制御に割り付け｜LINKECU【ソニカ KF-DET STEP14-3-3】（note.com）](https://note.com/labratory_ktech/n/nfe06f2c7d3c6)
 

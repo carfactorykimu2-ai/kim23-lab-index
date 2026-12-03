@@ -1,5 +1,5 @@
 ---
-title: "HA22S LINKECU フルコン化 STEP11 ギヤ認識"
+title: "ギヤ認識（ギヤポジション）の設定方法｜LINKECU【HA22S STEP11】"
 date: 2025-05-23
 summary: "ふりかえりSTEP10で車速信号が入力されました。"
 magazine:
@@ -15,6 +15,7 @@ tags:
   - "ギヤ認識"
   - "タイヤ外径"
   - "GearDetection"
+  - "ギヤポジション"
 category: "STEP本編（フルコン化手順）"
 step: "STEP11"
 car_model: "アルトワークス(HA22S/HA23S)"
@@ -37,5 +38,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [HA22S LINKECU フルコン化 STEP11 ギヤ認識（note.com）](https://note.com/labratory_ktech/n/n072b717d733e)
+→ [ギヤ認識（ギヤポジション）の設定方法｜LINKECU【HA22S STEP11】（note.com）](https://note.com/labratory_ktech/n/n072b717d733e)
 

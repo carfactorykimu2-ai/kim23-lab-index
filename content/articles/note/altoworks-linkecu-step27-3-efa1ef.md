@@ -1,5 +1,5 @@
 ---
-title: "HA22S LINKECU フルコン化 STEP27-3　 Stepper アイドル回転数 始動時吸入量制御"
+title: "始動時の吸入量とアイドル回転数の設定｜ステッパー制御【HA22S STEP27-3】"
 date: 2025-09-20
 summary: "振り返りSTEP27-1 27-2で、Stepper TYPE ISCVの配線と動作確認を行いました。"
 magazine:
@@ -14,6 +14,8 @@ tags:
   - "Stepper"
   - "アイドル回転数"
   - "始動時吸入量制御"
+  - "アイドル制御"
+  - "始動性"
 category: "STEP本編（フルコン化手順）"
 step: "STEP27-3"
 car_model: "アルトワークス(HA22S/HA23S)"
@@ -36,5 +38,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [HA22S LINKECU フルコン化 STEP27-3　 Stepper アイドル回転数 始動時吸入量制御（note.com）](https://note.com/labratory_ktech/n/n019054efa1ef)
+→ [始動時の吸入量とアイドル回転数の設定｜ステッパー制御【HA22S STEP27-3】（note.com）](https://note.com/labratory_ktech/n/n019054efa1ef)
 

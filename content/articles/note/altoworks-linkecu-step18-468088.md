@@ -1,5 +1,5 @@
 ---
-title: "HA22S LINKECU フルコン化 STEP18 Aux出力 タコメータ制御"
+title: "タコメーター制御の設定方法｜LINKECU Aux出力【HA22S STEP18】"
 date: 2025-06-14
 summary: "振り返り前回STEP17ではO2センサ信号を入力し、純正ECUの空燃比制御で14.7付近になっているかどうか把握ができるようになりました。"
 magazine:
@@ -16,6 +16,7 @@ tags:
   - "Aux出力"
   - "タコメータ制御"
   - "タコメータ"
+  - "タコメーター"
 category: "STEP本編（フルコン化手順）"
 step: "STEP18"
 car_model: "アルトワークス(HA22S/HA23S)"
@@ -38,5 +39,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [HA22S LINKECU フルコン化 STEP18 Aux出力 タコメータ制御（note.com）](https://note.com/labratory_ktech/n/nbe600c468088)
+→ [タコメーター制御の設定方法｜LINKECU Aux出力【HA22S STEP18】（note.com）](https://note.com/labratory_ktech/n/nbe600c468088)
 

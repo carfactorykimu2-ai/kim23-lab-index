@@ -1,12 +1,15 @@
 ---
-title: "ソニカ KF-DET LINKECU フルコン化 車両側 CAN信号 確認編"
+title: "ソニカ KF-DET 車両側のCAN信号を確認｜LINKECUフルコン化 CAN解析"
 date: 2025-12-16
 summary: "エンジンの回転TRIGGERの基準合わせをしました。"
 magazine:
   - "ソニカ KF-DET フルコン化"
   - "CAN 設定への道"
   - "ECUmaster PMU ADU関連"
-tags: []
+tags:
+  - "ソニカ"
+  - "CAN"
+  - "CAN解析"
 category: "CAN通信・周辺機器連携"
 car_model: "ソニカ(SONICA)"
 ecu:
@@ -26,5 +29,5 @@ related: []
 
 本文は note.com 側でご覧いただけます。
 
-→ [ソニカ KF-DET LINKECU フルコン化 車両側 CAN信号 確認編（note.com）](https://note.com/labratory_ktech/n/n1abc96102085)
+→ [ソニカ KF-DET 車両側のCAN信号を確認｜LINKECUフルコン化 CAN解析（note.com）](https://note.com/labratory_ktech/n/n1abc96102085)
 

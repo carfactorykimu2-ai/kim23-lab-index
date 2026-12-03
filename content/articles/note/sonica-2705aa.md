@@ -1,12 +1,15 @@
 ---
-title: "ソニカ KF-DET インジェクター流量調査 と 限界馬力予測 同じKF-DETでも違うインジェクター使ってるの！？"
+title: "ソニカ KF-DET インジェクター流量と限界馬力の予測｜同じKF-DETでもインジェクターが違う？"
 date: 2025-12-28
 summary: "エッセフルコン化への道でソニカ、KF－DETを調査中です。"
 magazine:
   - "ソニカ KF-DET フルコン化"
   - "パーツレビュー"
   - "燃料、インジェクター関連 無効噴射時間"
-tags: []
+tags:
+  - "ソニカ"
+  - "インジェクター"
+  - "限界馬力"
 category: "部品選定・レビュー"
 car_model: "ソニカ(SONICA)"
 ecu: []
@@ -25,5 +28,5 @@ related: []
 
 本文は note.com 側でご覧いただけます。
 
-→ [ソニカ KF-DET インジェクター流量調査 と 限界馬力予測 同じKF-DETでも違うインジェクター使ってるの！？（note.com）](https://note.com/labratory_ktech/n/n2d9bbc2705aa)
+→ [ソニカ KF-DET インジェクター流量と限界馬力の予測｜同じKF-DETでもインジェクターが違う？（note.com）](https://note.com/labratory_ktech/n/n2d9bbc2705aa)
 

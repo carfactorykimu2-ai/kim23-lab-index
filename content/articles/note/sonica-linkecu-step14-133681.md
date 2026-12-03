@@ -1,5 +1,5 @@
 ---
-title: "ソニカ KF-DET LINKECU化 Step14 A/Cリクエストインプット 車両CAN解析"
+title: "エアコンリクエスト信号をCANから入力｜車両CAN解析【ソニカ KF-DET STEP14】"
 date: 2026-04-30
 summary: "Esse の AC リクエスト信号入力の記事を紹介しました。"
 magazine:
@@ -16,6 +16,8 @@ tags:
   - "車両CAN解析"
   - "Step14"
   - "ACリクエスト"
+  - "エアコンリクエスト"
+  - "CAN解析"
 category: "STEP本編（フルコン化手順）"
 step: "STEP14"
 car_model: "ソニカ(SONICA)"
@@ -38,5 +40,5 @@ Esse の AC リクエスト信号入力の記事を紹介しました。
 
 本文は note.com 側でご覧いただけます。
 
-→ [ソニカ KF-DET LINKECU化 Step14 A/Cリクエストインプット 車両CAN解析（note.com）](https://note.com/labratory_ktech/n/ndda9a1133681)
+→ [エアコンリクエスト信号をCANから入力｜車両CAN解析【ソニカ KF-DET STEP14】（note.com）](https://note.com/labratory_ktech/n/ndda9a1133681)
 

@@ -1,5 +1,5 @@
 ---
-title: "HA22S LINKECU フルコン化 STEP17 アナログ入力 O2センサー Lambda 信号入力"
+title: "O2センサー（Lambda）信号のアナログ入力設定｜LINKECU【HA22S STEP17】"
 date: 2025-06-13
 summary: "振り返り前回STEP16ではブレーキスイッチ信号を入力しクルーズコントロールや、アイドルアップ制御の準備が進みました。"
 magazine:
@@ -38,5 +38,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [HA22S LINKECU フルコン化 STEP17 アナログ入力 O2センサー Lambda 信号入力（note.com）](https://note.com/labratory_ktech/n/n36e113c86c82)
+→ [O2センサー（Lambda）信号のアナログ入力設定｜LINKECU【HA22S STEP17】（note.com）](https://note.com/labratory_ktech/n/n36e113c86c82)
 

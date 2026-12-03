@@ -1,5 +1,5 @@
 ---
-title: "HA22S LINKECU フルコン化 STEP27-2　 Stepper アイドル制御 ステップ数 設定編"
+title: "ステッパー式アイドル制御のステップ数設定｜LINKECU【HA22S STEP27-2】"
 date: 2025-09-16
 summary: "振り返りSTEP27-1で、Stepper TYPE ISCVの配線と動作確認を行いました。"
 magazine:
@@ -16,6 +16,7 @@ tags:
   - "ISCV"
   - "アイドル制御"
   - "ステップ数設定編"
+  - "ステッパーモーター"
 category: "STEP本編（フルコン化手順）"
 step: "STEP27-2"
 car_model: "アルトワークス(HA22S/HA23S)"
@@ -38,5 +39,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [HA22S LINKECU フルコン化 STEP27-2　 Stepper アイドル制御 ステップ数 設定編（note.com）](https://note.com/labratory_ktech/n/ne5170bfaf76b)
+→ [ステッパー式アイドル制御のステップ数設定｜LINKECU【HA22S STEP27-2】（note.com）](https://note.com/labratory_ktech/n/ne5170bfaf76b)
 

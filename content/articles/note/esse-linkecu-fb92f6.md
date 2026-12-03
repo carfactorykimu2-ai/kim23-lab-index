@@ -1,5 +1,5 @@
 ---
-title: "ソニカ KF-DET ECU コネクタ確認"
+title: "ソニカ KF-DET 純正ECUコネクタの確認｜フルコン化の準備"
 date: 2025-10-13
 summary: "この辺の固定方法はエッセやミラと同じ ECU品番 89560-B2D11 D11_80110.01141 コネクタはエッセと同じですね。"
 magazine:
@@ -14,6 +14,7 @@ tags:
   - "ソニカ"
   - "LINKECUセッティング"
   - "ターボ化"
+  - "純正ECU"
 category: "配線・ピンアサイン資料"
 car_model: "エッセ(ESSE)/ソニカ(SONICA)"
 ecu:
@@ -33,5 +34,5 @@ related: []
 
 本文は note.com 側でご覧いただけます。
 
-→ [ソニカ KF-DET ECU コネクタ確認（note.com）](https://note.com/labratory_ktech/n/n658eb3fb92f6)
+→ [ソニカ KF-DET 純正ECUコネクタの確認｜フルコン化の準備（note.com）](https://note.com/labratory_ktech/n/n658eb3fb92f6)
 

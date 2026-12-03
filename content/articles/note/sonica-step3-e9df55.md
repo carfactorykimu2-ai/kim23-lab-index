@@ -1,10 +1,13 @@
 ---
-title: "KF-DET ソニカ フルコン化への道 STEP3 TPS信号入力"
+title: "スロットルセンサー（TPS）信号の入力｜LINKECU【ソニカ KF-DET STEP3】"
 date: 2025-11-02
 summary: "エッセターボ化に向けて、KE-DET理解のため、ソニカをフルコン化していきます。"
 magazine:
   - "ソニカ KF-DET フルコン化"
-tags: []
+tags:
+  - "ソニカ"
+  - "スロットルセンサー"
+  - "TPS"
 category: "STEP本編（フルコン化手順）"
 step: "STEP3"
 car_model: "ソニカ(SONICA)"
@@ -26,5 +29,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [KF-DET ソニカ フルコン化への道 STEP3 TPS信号入力（note.com）](https://note.com/labratory_ktech/n/ndb8d9fe9df55)
+→ [スロットルセンサー（TPS）信号の入力｜LINKECU【ソニカ KF-DET STEP3】（note.com）](https://note.com/labratory_ktech/n/ndb8d9fe9df55)
 

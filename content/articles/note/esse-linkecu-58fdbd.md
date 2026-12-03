@@ -1,5 +1,5 @@
 ---
-title: "エッセ ESSE 純正ECUピンアサイン エクセルファイル"
+title: "エッセ（ESSE）純正ECUピンアサイン｜フルコン化の準備 Excelファイル付き"
 date: 2025-09-18
 summary: "HA22S後期アルトワークス等のフルコン化作業を紹介しています。"
 magazine:
@@ -14,6 +14,7 @@ tags:
   - "エクセルファイル"
   - "ピンアサイン"
   - "純正ECUピンアサイン"
+  - "純正ECU"
 category: "配線・ピンアサイン資料"
 car_model: "エッセ(ESSE)"
 ecu:
@@ -33,5 +34,5 @@ HA22S後期アルトワークス等のフルコン化作業を紹介していま
 
 本文は note.com 側でご覧いただけます。
 
-→ [エッセ ESSE 純正ECUピンアサイン エクセルファイル（note.com）](https://note.com/labratory_ktech/n/nfd25a258fdbd)
+→ [エッセ（ESSE）純正ECUピンアサイン｜フルコン化の準備 Excelファイル付き（note.com）](https://note.com/labratory_ktech/n/nfd25a258fdbd)
 

@@ -44,7 +44,12 @@ for (const a of articles.sort((p, q) => (p.data.date?.getTime() ?? 0) - (q.data.
 	if (!/^\d+(-\d+)*$/.test(step)) continue;
 	if (!rows.has(step)) {
 		const label = labelByStep.get(step);
-		const fallback = a.data.title.replace(/^.*?STEP\s*[\d\-－]+[\s:：]*/i, '').trim() || a.data.title;
+		// 「テーマ｜LINKECU【HA22S STEP10】」形式のタイトルは｜の前、旧形式は STEP 番号の後ろを行名にする
+		const fallback =
+			(a.data.title.includes('｜')
+				? a.data.title.split('｜')[0]
+				: a.data.title.replace(/^.*?STEP\s*[\d\-－]+[\s:：]*/i, '')
+			).trim() || a.data.title;
 		rows.set(step, {
 			step,
 			title: label?.title ?? fallback,

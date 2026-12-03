@@ -1,5 +1,5 @@
 ---
-title: "HA22S LINKECU フルコン化 STEP23-4  ブーストソレノイドポート化 MACソレノイド配管 注意ポイント"
+title: "ブーストソレノイドのポート化とMACソレノイド配管の注意点｜【HA22S STEP23-4】"
 date: 2026-04-09
 summary: "振り返り前回STEP23-3ではWGアクチュエーターの開弁圧を測定してブースト制御開始点の設定が終わって、オープンループでスロットル開度に応…"
 magazine:
@@ -19,6 +19,9 @@ tags:
   - "ブーストソレノイドポート化"
   - "MACソレノイド配管"
   - "ポートソレノイド"
+  - "ブーストソレノイド"
+  - "MACソレノイド"
+  - "ブースト制御"
 category: "STEP本編（フルコン化手順）"
 step: "STEP23-4"
 car_model: "アルトワークス(HA22S/HA23S)"
@@ -41,5 +44,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [HA22S LINKECU フルコン化 STEP23-4  ブーストソレノイドポート化 MACソレノイド配管 注意ポイント（note.com）](https://note.com/labratory_ktech/n/n0a85ed4c62dd)
+→ [ブーストソレノイドのポート化とMACソレノイド配管の注意点｜【HA22S STEP23-4】（note.com）](https://note.com/labratory_ktech/n/n0a85ed4c62dd)
 

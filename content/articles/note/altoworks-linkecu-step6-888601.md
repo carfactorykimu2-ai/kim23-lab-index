@@ -1,5 +1,5 @@
 ---
-title: "HA22S フルコン化 STEP6 回転数トリガ設定"
+title: "クランク角センサー（回転トリガ）の設定方法｜LINKECU【HA22S STEP6】"
 date: 2025-03-30
 summary: "おさらいSTEP5では温度センサの入力と校正をしました。"
 magazine:
@@ -9,10 +9,12 @@ tags:
   - "配線"
   - "Trigger"
   - "LINKECU"
-  - "K6A"
-  - "フルコンセッティング"
   - "LINKECUセッティング"
+  - "フルコンセッティング"
+  - "K6A"
+  - "トリガー設定"
   - "新規格K6A"
+  - "クランク角センサー"
   - "回転数信号"
 category: "STEP本編（フルコン化手順）"
 step: "STEP6"
@@ -36,5 +38,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [HA22S フルコン化 STEP6 回転数トリガ設定（note.com）](https://note.com/labratory_ktech/n/nb50b3a888601)
+→ [クランク角センサー（回転トリガ）の設定方法｜LINKECU【HA22S STEP6】（note.com）](https://note.com/labratory_ktech/n/nb50b3a888601)
 

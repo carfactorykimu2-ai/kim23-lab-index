@@ -1,11 +1,14 @@
 ---
-title: "ソニカ KF-DET エッセ KF-VE LINKECU フルコン化  STEP19 燃料ポンプリレー制御"
+title: "燃料ポンプリレー制御の設定方法｜LINKECU【エッセ・ソニカ STEP19】"
 date: 2026-02-11
 summary: "エッセ ソニカ を LINKECUでフルコン化していきます。"
 magazine:
   - "ソニカ KF-DET フルコン化"
   - "エッセ ESSE LINKECU フルコン化 への道"
-tags: []
+tags:
+  - "エッセ"
+  - "燃料ポンプリレー"
+  - "Aux出力"
 category: "STEP本編（フルコン化手順）"
 step: "STEP19"
 car_model: "エッセ(ESSE)/ソニカ(SONICA)"
@@ -29,5 +32,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [ソニカ KF-DET エッセ KF-VE LINKECU フルコン化  STEP19 燃料ポンプリレー制御（note.com）](https://note.com/labratory_ktech/n/n75e27cb57fa5)
+→ [燃料ポンプリレー制御の設定方法｜LINKECU【エッセ・ソニカ STEP19】（note.com）](https://note.com/labratory_ktech/n/n75e27cb57fa5)
 

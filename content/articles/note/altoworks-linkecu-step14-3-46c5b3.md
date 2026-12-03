@@ -1,5 +1,5 @@
 ---
-title: "HA22S LINKECU フルコン化 STEP14-3 エアコン制御 エバポレーター温度入力 ビギーバック無 スタンドアローン入力"
+title: "エバポレーター温度センサーのスタンドアローン入力｜エアコン制御【HA22S STEP14-3】"
 date: 2026-05-21
 summary: "振り返り前回STEP14-2 ではHA22Sのエアコンクラッチ出力を置き換えました。"
 magazine:
@@ -13,6 +13,8 @@ tags:
   - "エバポレーター温度入力"
   - "ビギーバック無"
   - "スタンドアローン入力"
+  - "エバポレーター温度"
+  - "スタンドアローン化"
 category: "STEP本編（フルコン化手順）"
 step: "STEP14-3"
 car_model: "アルトワークス(HA22S/HA23S)"
@@ -35,5 +37,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [HA22S LINKECU フルコン化 STEP14-3 エアコン制御 エバポレーター温度入力 ビギーバック無 スタンドアローン入力（note.com）](https://note.com/labratory_ktech/n/n182d1b46c5b3)
+→ [エバポレーター温度センサーのスタンドアローン入力｜エアコン制御【HA22S STEP14-3】（note.com）](https://note.com/labratory_ktech/n/n182d1b46c5b3)
 

@@ -1,5 +1,5 @@
 ---
-title: "KF-DET ソニカ フルコン化への道 STEP1 ビギーバックハーネス購入と不要配線間引き"
+title: "ビギーバックハーネスの購入と不要配線の間引き｜フルコン化【ソニカ KF-DET STEP1】"
 date: 2025-10-30
 summary: "エッセターボ化に向けて、ソニカさんには生贄になってもらいます！ ソニカとKE-DET理解のため、ソニカをフルコン化していきます。"
 magazine:
@@ -12,6 +12,7 @@ tags:
   - "LINKECUセッティング"
   - "ビギーバック"
   - "LINKECU制御"
+  - "ハーネス製作"
 category: "STEP本編（フルコン化手順）"
 step: "STEP1"
 car_model: "ソニカ(SONICA)"
@@ -33,5 +34,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [KF-DET ソニカ フルコン化への道 STEP1 ビギーバックハーネス購入と不要配線間引き（note.com）](https://note.com/labratory_ktech/n/n23757810e565)
+→ [ビギーバックハーネスの購入と不要配線の間引き｜フルコン化【ソニカ KF-DET STEP1】（note.com）](https://note.com/labratory_ktech/n/n23757810e565)
 

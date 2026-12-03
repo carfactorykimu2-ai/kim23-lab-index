@@ -1,5 +1,5 @@
 ---
-title: "ソニカ KF-DET LINKECU化 STEP3-1 4-2 TPS MAP 配線撤去（スタンドアローン化）したら、ATギヤが切り替わらなくなった(´;ω;｀)　追加調査どっちが必須か調べてみた！"
+title: "TPS・MAP配線を撤去したらATが変速しなくなった原因調査｜スタンドアローン化【ソニカ KF-DET STEP3-1・4-2】"
 date: 2026-07-13
 summary: "ソニカを LINKECU 化しており、点火・燃料・ISCV・アイドル補正など、ほぼすべての制御を Link 側へ移行済という前提です。"
 magazine:
@@ -14,6 +14,8 @@ tags:
   - "ソニカ"
   - "LINKECU化"
   - "配線撤去"
+  - "スタンドアローン化"
+  - "AT変速"
 category: "STEP本編（フルコン化手順）"
 step: "STEP3-1"
 car_model: "エッセ(ESSE)/ソニカ(SONICA)"
@@ -37,5 +39,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [ソニカ KF-DET LINKECU化 STEP3-1 4-2 TPS MAP 配線撤去（スタンドアローン化）したら、ATギヤが切り替わらなくなった(´;ω;｀)　追加調査どっちが必須か調べてみた！（note.com）](https://note.com/labratory_ktech/n/n48d75cdf0926)
+→ [TPS・MAP配線を撤去したらATが変速しなくなった原因調査｜スタンドアローン化【ソニカ KF-DET STEP3-1・4-2】（note.com）](https://note.com/labratory_ktech/n/n48d75cdf0926)
 

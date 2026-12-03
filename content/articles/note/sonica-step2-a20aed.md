@@ -1,10 +1,13 @@
 ---
-title: "KF-DET ソニカ フルコン化への道 STEP2 ビギーバック 配線分岐分岐方法と電源ON"
+title: "ビギーバックの配線分岐方法と電源ON｜LINKECU【ソニカ KF-DET STEP2】"
 date: 2025-11-02
 summary: "エッセターボ化に向けて、KE-DET理解のため、ソニカをフルコン化していきます。"
 magazine:
   - "ソニカ KF-DET フルコン化"
-tags: []
+tags:
+  - "ソニカ"
+  - "ビギーバック"
+  - "電源供給"
 category: "STEP本編（フルコン化手順）"
 step: "STEP2"
 car_model: "ソニカ(SONICA)"
@@ -26,5 +29,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [KF-DET ソニカ フルコン化への道 STEP2 ビギーバック 配線分岐分岐方法と電源ON（note.com）](https://note.com/labratory_ktech/n/n264936a20aed)
+→ [ビギーバックの配線分岐方法と電源ON｜LINKECU【ソニカ KF-DET STEP2】（note.com）](https://note.com/labratory_ktech/n/n264936a20aed)
 

@@ -1,5 +1,5 @@
 ---
-title: "HA22S LINKECU フルコン化 STEP14 デジタルインプット エアコンリクエスト信号入力"
+title: "エアコンリクエスト信号のデジタル入力設定｜LINKECU【HA22S STEP14】"
 date: 2025-06-09
 summary: "振り返り前回STEP13ではブロアーファン信号を入力して、アイドルアップの準備ができました。"
 magazine:
@@ -14,6 +14,8 @@ tags:
   - "デジタルインプット"
   - "エアコンリクエスト"
   - "LINKECU制御"
+  - "エアコン制御"
+  - "デジタル入力"
 category: "STEP本編（フルコン化手順）"
 step: "STEP14"
 car_model: "アルトワークス(HA22S/HA23S)"
@@ -36,5 +38,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [HA22S LINKECU フルコン化 STEP14 デジタルインプット エアコンリクエスト信号入力（note.com）](https://note.com/labratory_ktech/n/n23416a4613b9)
+→ [エアコンリクエスト信号のデジタル入力設定｜LINKECU【HA22S STEP14】（note.com）](https://note.com/labratory_ktech/n/n23416a4613b9)
 

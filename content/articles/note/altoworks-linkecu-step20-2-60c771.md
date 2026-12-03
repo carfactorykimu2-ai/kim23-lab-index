@@ -1,5 +1,5 @@
 ---
-title: "HA22S LINKECU フルコン化 STEP20-2ワイドバンド空燃比入力 Intenal Lambda制御編（Fury）"
+title: "ワイドバンド空燃比をLINKECU内蔵Lambdaで制御｜Fury【HA22S STEP20-2】"
 date: 2025-06-15
 summary: "振り返り前回STEP20-1ではLINKECU製 CAN Lambdaの設定方法を紹介しました。"
 magazine:
@@ -16,6 +16,7 @@ tags:
   - "Intenal"
   - "内部Lambda制御"
   - "INTERNALLambda"
+  - "ワイドバンド"
 category: "STEP本編（フルコン化手順）"
 step: "STEP20-2"
 car_model: "アルトワークス(HA22S/HA23S)"
@@ -38,5 +39,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [HA22S LINKECU フルコン化 STEP20-2ワイドバンド空燃比入力 Intenal Lambda制御編（Fury）（note.com）](https://note.com/labratory_ktech/n/n4c98c460c771)
+→ [ワイドバンド空燃比をLINKECU内蔵Lambdaで制御｜Fury【HA22S STEP20-2】（note.com）](https://note.com/labratory_ktech/n/n4c98c460c771)
 

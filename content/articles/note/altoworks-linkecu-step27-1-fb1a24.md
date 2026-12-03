@@ -1,5 +1,5 @@
 ---
-title: "HA22S LINKECU フルコン化 STEP27-1　 Stepper アイドル制御 ISCV 配線 動作確認編"
+title: "ステッパー式アイドル制御（ISCV）の配線と動作確認｜LINKECU【HA22S STEP27-1】"
 date: 2025-09-07
 summary: "振り返りSTEP26で、点火制御をLINKECUで乗っ取りました。"
 magazine:
@@ -15,6 +15,7 @@ tags:
   - "ISCV"
   - "アイドル制御"
   - "動作確認編"
+  - "ステッパーモーター"
 category: "STEP本編（フルコン化手順）"
 step: "STEP27-1"
 car_model: "アルトワークス(HA22S/HA23S)"
@@ -37,5 +38,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [HA22S LINKECU フルコン化 STEP27-1　 Stepper アイドル制御 ISCV 配線 動作確認編（note.com）](https://note.com/labratory_ktech/n/n3a8646fb1a24)
+→ [ステッパー式アイドル制御（ISCV）の配線と動作確認｜LINKECU【HA22S STEP27-1】（note.com）](https://note.com/labratory_ktech/n/n3a8646fb1a24)
 

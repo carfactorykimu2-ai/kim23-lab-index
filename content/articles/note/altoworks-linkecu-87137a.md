@@ -1,5 +1,5 @@
 ---
-title: "HA22S LINKECU フルコン化 スタンドアローン化 純正ECU取り外し　初級編終了のお知らせ！"
+title: "純正ECUを取り外してスタンドアローン化完了｜LINKECU初級編 終了【HA22S】"
 date: 2025-12-11
 summary: "振り返りビギーバック配線をどんどん撤去していきます。"
 magazine:
@@ -15,6 +15,8 @@ tags:
   - "配線取"
   - "純正ECU取り外し"
   - "初級編終了"
+  - "純正ECU"
+  - "スタンドアローンECU"
 category: "まとめ・振り返り"
 car_model: "アルトワークス(HA22S/HA23S)"
 ecu:
@@ -34,5 +36,5 @@ related: []
 
 本文は note.com 側でご覧いただけます。
 
-→ [HA22S LINKECU フルコン化 スタンドアローン化 純正ECU取り外し　初級編終了のお知らせ！（note.com）](https://note.com/labratory_ktech/n/n5b83d987137a)
+→ [純正ECUを取り外してスタンドアローン化完了｜LINKECU初級編 終了【HA22S】（note.com）](https://note.com/labratory_ktech/n/n5b83d987137a)
 

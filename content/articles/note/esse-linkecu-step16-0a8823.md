@@ -1,5 +1,5 @@
 ---
-title: "エッセ KF-VE LINKECU フルコン化 STEP16 デジタルインプット ブレーキスイッチ 信号入力"
+title: "ブレーキスイッチ信号のデジタル入力設定｜LINKECU【エッセ KF-VE STEP16】"
 date: 2026-09-16
 summary: "エッセをLINKECUでフルコン化していきます。今回はブレーキON信号をECUに入力します。"
 magazine:
@@ -14,6 +14,7 @@ tags:
   - "ブレーキスイッチ"
   - "信号入力"
   - "Step16"
+  - "デジタル入力"
 category: "STEP本編（フルコン化手順）"
 step: "STEP16"
 car_model: "エッセ(ESSE)"
@@ -36,5 +37,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [エッセ KF-VE LINKECU フルコン化 STEP16 デジタルインプット ブレーキスイッチ 信号入力（note.com）](https://note.com/labratory_ktech/n/n00ea3a0a8823)
+→ [ブレーキスイッチ信号のデジタル入力設定｜LINKECU【エッセ KF-VE STEP16】（note.com）](https://note.com/labratory_ktech/n/n00ea3a0a8823)
 

@@ -1,5 +1,5 @@
 ---
-title: "HA22S LINKECU フルコン化 STEP29-3  インジェクター 純正ECUパルス幅 インジェクター噴射タイミング調査方法"
+title: "純正ECUの噴射パルス幅と噴射タイミングの調べ方｜インジェクター【HA22S STEP29-3】"
 date: 2025-12-04
 summary: "振り返りインジェクターの特性を設定しました。"
 magazine:
@@ -18,6 +18,8 @@ tags:
   - "HA22S"
   - "純正ECUパルス幅"
   - "インジェクター噴射タイミング調査方法"
+  - "噴射タイミング"
+  - "パルス幅"
 category: "STEP本編（フルコン化手順）"
 step: "STEP29-3"
 car_model: "アルトワークス(HA22S/HA23S)"
@@ -40,5 +42,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [HA22S LINKECU フルコン化 STEP29-3  インジェクター 純正ECUパルス幅 インジェクター噴射タイミング調査方法（note.com）](https://note.com/labratory_ktech/n/nc277b826c27f)
+→ [純正ECUの噴射パルス幅と噴射タイミングの調べ方｜インジェクター【HA22S STEP29-3】（note.com）](https://note.com/labratory_ktech/n/nc277b826c27f)
 

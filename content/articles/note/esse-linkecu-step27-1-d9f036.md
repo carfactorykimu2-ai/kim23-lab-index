@@ -1,5 +1,5 @@
 ---
-title: "エッセ KF-VE ソニカ KF-DET LINKECU フルコン化 STEP27-1　 Stepper アイドル制御 ISCV 配線 動作確認編"
+title: "ステッパー式アイドル制御（ISCV）の配線と動作確認｜LINKECU【エッセ・ソニカ STEP27-1】"
 date: 2026-06-04
 summary: "振り返りエッセをLINKECUでフルコン化していきます。"
 magazine:
@@ -36,5 +36,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [エッセ KF-VE ソニカ KF-DET LINKECU フルコン化 STEP27-1　 Stepper アイドル制御 ISCV 配線 動作確認編（note.com）](https://note.com/labratory_ktech/n/ndfbb21d9f036)
+→ [ステッパー式アイドル制御（ISCV）の配線と動作確認｜LINKECU【エッセ・ソニカ STEP27-1】（note.com）](https://note.com/labratory_ktech/n/ndfbb21d9f036)
 

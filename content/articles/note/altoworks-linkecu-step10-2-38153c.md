@@ -1,5 +1,5 @@
 ---
-title: "HA22S LINKECU フルコン スタンドアローン化 STEP10-2 車速信号線スタンドアロン入力"
+title: "車速信号をスタンドアローン入力に変更｜LINKECU【HA22S STEP10-2】"
 date: 2025-12-08
 summary: "振り返りSTEP31で５V電圧出力をLINKECUで置き換えました 以降でビギーバックを外していきます。"
 magazine:
@@ -13,6 +13,7 @@ tags:
   - "ビギーバック"
   - "スタンドアローン化"
   - "車速信号線スタンドアロン入力"
+  - "車速センサー"
 category: "STEP本編（フルコン化手順）"
 step: "STEP10-2"
 car_model: "アルトワークス(HA22S/HA23S)"
@@ -35,5 +36,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [HA22S LINKECU フルコン スタンドアローン化 STEP10-2 車速信号線スタンドアロン入力（note.com）](https://note.com/labratory_ktech/n/n9c7cac38153c)
+→ [車速信号をスタンドアローン入力に変更｜LINKECU【HA22S STEP10-2】（note.com）](https://note.com/labratory_ktech/n/n9c7cac38153c)
 

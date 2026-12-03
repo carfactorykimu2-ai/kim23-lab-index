@@ -1,5 +1,5 @@
 ---
-title: "HA22S LINKECU フルコン化 STEP5-3 スタンドアローン化 温度入力 プルアップON編"
+title: "温度センサー入力のスタンドアローン化｜プルアップ抵抗ON編【HA22S STEP5-3】"
 date: 2025-12-11
 summary: "振り返りビギーバック配線をどんどん撤去していきます。"
 magazine:
@@ -16,6 +16,8 @@ tags:
   - "スタンドアローン化"
   - "温度入力"
   - "プルアップON編"
+  - "温度センサー"
+  - "プルアップ抵抗"
 category: "STEP本編（フルコン化手順）"
 step: "STEP5-3"
 car_model: "アルトワークス(HA22S/HA23S)"
@@ -38,5 +40,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [HA22S LINKECU フルコン化 STEP5-3 スタンドアローン化 温度入力 プルアップON編（note.com）](https://note.com/labratory_ktech/n/nbcfdc30b2924)
+→ [温度センサー入力のスタンドアローン化｜プルアップ抵抗ON編【HA22S STEP5-3】（note.com）](https://note.com/labratory_ktech/n/nbcfdc30b2924)
 

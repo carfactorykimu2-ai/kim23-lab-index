@@ -1,5 +1,5 @@
 ---
-title: "HA22S LINKECU フルコン化 STEP21 AUX OUT 電動ファン制御"
+title: "電動ファン制御の設定方法｜LINKECU Aux出力【HA22S STEP21-2】"
 date: 2025-06-16
 summary: "振り返り前回STEP20-2ではLINKECU FURYのINTERNAL Lambdaセンサ駆動の配線と設定を紹介しました。"
 magazine:
@@ -18,6 +18,8 @@ tags:
   - "AUXOUT"
   - "ファン制御"
   - "電動ファン制御"
+  - "電動ファン"
+  - "Aux出力"
 category: "STEP本編（フルコン化手順）"
 step: "STEP21"
 car_model: "アルトワークス(HA22S/HA23S)"
@@ -40,5 +42,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [HA22S LINKECU フルコン化 STEP21 AUX OUT 電動ファン制御（note.com）](https://note.com/labratory_ktech/n/neafe19891849)
+→ [電動ファン制御の設定方法｜LINKECU Aux出力【HA22S STEP21-2】（note.com）](https://note.com/labratory_ktech/n/neafe19891849)
 

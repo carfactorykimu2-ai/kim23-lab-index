@@ -1,5 +1,5 @@
 ---
-title: "HA22S LINKECU フルコン化 STEP14-2 エアコンクラッチOUTPUT 置き換え"
+title: "エアコンクラッチ出力をLINKECUに置き換え｜【HA22S STEP14-2】"
 date: 2025-09-27
 summary: "振り返り前回STEP14ではエアコンリクエスト信号を入力しました。"
 magazine:
@@ -17,6 +17,8 @@ tags:
   - "AUXOUT"
   - "新規格K6A"
   - "エアコンクラッチOUTPUT"
+  - "エアコンクラッチ"
+  - "エアコン制御"
 category: "STEP本編（フルコン化手順）"
 step: "STEP14-2"
 car_model: "アルトワークス(HA22S/HA23S)"
@@ -39,5 +41,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [HA22S LINKECU フルコン化 STEP14-2 エアコンクラッチOUTPUT 置き換え（note.com）](https://note.com/labratory_ktech/n/nee94b9551b76)
+→ [エアコンクラッチ出力をLINKECUに置き換え｜【HA22S STEP14-2】（note.com）](https://note.com/labratory_ktech/n/nee94b9551b76)
 

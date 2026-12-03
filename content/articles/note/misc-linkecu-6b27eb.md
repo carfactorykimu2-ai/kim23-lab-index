@@ -1,5 +1,5 @@
 ---
-title: "LINKECU Fury MAXXECU Race ピンアサイン比較"
+title: "LINKECU Fury vs MaxxECU Race 比較｜入出力の数とできることの違い"
 date: 2025-08-17
 summary: "ふりかえりLINKECUとMaxxECU LINKECUのお勧めはFury か Extreme、MaxxECUのお勧めはRACEです。"
 magazine:
@@ -14,6 +14,7 @@ tags:
   - "MaxxECU"
   - "機能比較"
   - "ピンアサイン比較"
+  - "ECU比較"
 category: "配線・ピンアサイン資料"
 car_model: "（共通・車種特定なし）"
 ecu:
@@ -34,5 +35,5 @@ related: []
 
 本文は note.com 側でご覧いただけます。
 
-→ [LINKECU Fury MAXXECU Race ピンアサイン比較（note.com）](https://note.com/labratory_ktech/n/n21c2bc6b27eb)
+→ [LINKECU Fury vs MaxxECU Race 比較｜入出力の数とできることの違い（note.com）](https://note.com/labratory_ktech/n/n21c2bc6b27eb)
 

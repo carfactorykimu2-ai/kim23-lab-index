@@ -1,11 +1,14 @@
 ---
-title: "ソニカ KF-DET LINKECU フルコン化  　STEP10 CAN 信号から 車速入力"
+title: "CAN信号から車速を入力する方法｜LINKECU【ソニカ KF-DET STEP10】"
 date: 2026-02-08
 summary: "ソニカ を LINKECUでフルコン化していきます。"
 magazine:
   - "ソニカ KF-DET フルコン化"
   - "CAN 設定への道"
-tags: []
+tags:
+  - "ソニカ"
+  - "車速"
+  - "CAN解析"
 category: "STEP本編（フルコン化手順）"
 step: "STEP10"
 car_model: "ソニカ(SONICA)"
@@ -28,5 +31,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [ソニカ KF-DET LINKECU フルコン化  　STEP10 CAN 信号から 車速入力（note.com）](https://note.com/labratory_ktech/n/naa8d10e4bb6f)
+→ [CAN信号から車速を入力する方法｜LINKECU【ソニカ KF-DET STEP10】（note.com）](https://note.com/labratory_ktech/n/naa8d10e4bb6f)
 

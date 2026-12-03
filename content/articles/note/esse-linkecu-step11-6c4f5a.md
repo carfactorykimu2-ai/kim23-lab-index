@@ -1,5 +1,5 @@
 ---
-title: "エッセ KF-VE LINKECU フルコン化 STEP11 ギヤ認識"
+title: "ギヤ認識（ギヤポジション）の設定方法｜LINKECU【エッセ KF-VE STEP11】"
 date: 2026-06-18
 summary: "ふりかえりSTEP10で車速信号が入力されました。"
 magazine:
@@ -15,6 +15,7 @@ tags:
   - "デジタルインプット"
   - "ギヤ認識"
   - "車速入力"
+  - "ギヤポジション"
 category: "STEP本編（フルコン化手順）"
 step: "STEP11"
 car_model: "エッセ(ESSE)"
@@ -37,5 +38,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [エッセ KF-VE LINKECU フルコン化 STEP11 ギヤ認識（note.com）](https://note.com/labratory_ktech/n/ndff8976c4f5a)
+→ [ギヤ認識（ギヤポジション）の設定方法｜LINKECU【エッセ KF-VE STEP11】（note.com）](https://note.com/labratory_ktech/n/ndff8976c4f5a)
 

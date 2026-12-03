@@ -1,5 +1,5 @@
 ---
-title: "ソニカ KF-DET プルアップ抵抗 実測結果 水温 吸気温度 エバポレイター温度"
+title: "ソニカ KF-DET 純正ECUのプルアップ抵抗を実測｜水温・吸気温度・エバポレーター温度"
 date: 2026-05-07
 summary: "ダイハツ車の温度センサーって、センサが同じならプルアップ抵抗同じかと思ってたら・・・・・・・ 車種ごとにプルアップ抵抗が違う((((((((…"
 magazine:
@@ -16,6 +16,7 @@ tags:
   - "吸気温度"
   - "プルアップ抵抗"
   - "エバポレイター温度"
+  - "温度センサー"
 category: "センサ・計測データ"
 car_model: "ソニカ(SONICA)"
 ecu: []
@@ -34,5 +35,5 @@ related: []
 
 本文は note.com 側でご覧いただけます。
 
-→ [ソニカ KF-DET プルアップ抵抗 実測結果 水温 吸気温度 エバポレイター温度（note.com）](https://note.com/labratory_ktech/n/n42bd9311ab8a)
+→ [ソニカ KF-DET 純正ECUのプルアップ抵抗を実測｜水温・吸気温度・エバポレーター温度（note.com）](https://note.com/labratory_ktech/n/n42bd9311ab8a)
 

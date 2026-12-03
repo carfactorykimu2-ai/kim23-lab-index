@@ -1,5 +1,5 @@
 ---
-title: "ソニカ KF-DET STEP26-5：点火フェイルセーフ解除（ISCV乗っ取り後の対応）スタンドアローン化へ"
+title: "点火フェイルセーフの解除｜ISCV乗っ取り後の対応【ソニカ KF-DET STEP26-5】"
 date: 2026-07-09
 summary: "前回の記事（STEP27-5）で、 ATのCANシフトポジション → Virtual Aux → Idle Up → ISCV開度アップ と…"
 magazine:
@@ -15,6 +15,7 @@ tags:
   - "KFDET"
   - "KFエンジン"
   - "フルコンECU"
+  - "点火制御"
 category: "STEP本編（フルコン化手順）"
 step: "STEP26-5"
 car_model: "エッセ(ESSE)/ソニカ(SONICA)"
@@ -37,5 +38,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [ソニカ KF-DET STEP26-5：点火フェイルセーフ解除（ISCV乗っ取り後の対応）スタンドアローン化へ（note.com）](https://note.com/labratory_ktech/n/nd2fa090135d2)
+→ [点火フェイルセーフの解除｜ISCV乗っ取り後の対応【ソニカ KF-DET STEP26-5】（note.com）](https://note.com/labratory_ktech/n/nd2fa090135d2)
 

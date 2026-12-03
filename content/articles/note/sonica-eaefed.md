@@ -1,5 +1,5 @@
 ---
-title: "ソニカ KF-DET ブースト上らない 不具合対策 PCVバルブホース交換 トラブル対策 部品交換"
+title: "ソニカ KF-DET ブーストが上がらない不具合対策｜PCVバルブホースの交換"
 date: 2026-06-01
 summary: "ブースト上らない問題、PCVバルブに行くホースが切れてました(´；ω；`) PCVバルブを交換していきます。"
 magazine:
@@ -15,6 +15,8 @@ tags:
   - "不具合対策"
   - "ブースト上らない"
   - "PCVバルブホース交換"
+  - "ブーストが上がらない"
+  - "PCVバルブ"
 category: "部品選定・レビュー"
 car_model: "ソニカ(SONICA)"
 ecu: []
@@ -33,5 +35,5 @@ related: []
 
 本文は note.com 側でご覧いただけます。
 
-→ [ソニカ KF-DET ブースト上らない 不具合対策 PCVバルブホース交換 トラブル対策 部品交換（note.com）](https://note.com/labratory_ktech/n/na159deeaefed)
+→ [ソニカ KF-DET ブーストが上がらない不具合対策｜PCVバルブホースの交換（note.com）](https://note.com/labratory_ktech/n/na159deeaefed)
 

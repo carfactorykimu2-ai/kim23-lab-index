@@ -1,5 +1,5 @@
 ---
-title: "ソニカ KF-DET LINKECU化 STEP27-5 AT の CAN信号 で ISCVアイドルアップ idle control"
+title: "ATのCAN信号でISCVアイドルアップ｜LINKECU アイドル制御【ソニカ KF-DET STEP27-5】"
 date: 2026-07-07
 summary: "CANでATのシフトポジション信号を取得済み ISCVは通常のパーキング状態でアイドル制御ができている状態になっている前提です。"
 magazine:
@@ -13,6 +13,7 @@ tags:
   - "ISCV"
   - "アイドルアップ"
   - "CAN信号"
+  - "CAN解析"
 category: "STEP本編（フルコン化手順）"
 step: "STEP27-5"
 car_model: "ソニカ(SONICA)"
@@ -35,5 +36,5 @@ CANでATのシフトポジション信号を取得済み ISCVは通常のパー�
 
 本文は note.com 側でご覧いただけます。
 
-→ [ソニカ KF-DET LINKECU化 STEP27-5 AT の CAN信号 で ISCVアイドルアップ idle control（note.com）](https://note.com/labratory_ktech/n/ndb04ffebabd7)
+→ [ATのCAN信号でISCVアイドルアップ｜LINKECU アイドル制御【ソニカ KF-DET STEP27-5】（note.com）](https://note.com/labratory_ktech/n/ndb04ffebabd7)
 

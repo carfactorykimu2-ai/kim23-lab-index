@@ -1,10 +1,13 @@
 ---
-title: "KF-DET ソニカ LINKECU フルコン化への道 STEP23-1 WGソレノイド ブースト制御乗っ取り"
+title: "WGソレノイドをLINKECUで制御｜ブースト制御の乗っ取り【ソニカ KF-DET STEP23-1】"
 date: 2025-11-09
 summary: "エッセターボ化に向けて、KE-DET理解のため、ソニカをフルコン化していきます。"
 magazine:
   - "ソニカ KF-DET フルコン化"
-tags: []
+tags:
+  - "ソニカ"
+  - "WGソレノイド"
+  - "ブースト制御"
 category: "STEP本編（フルコン化手順）"
 step: "STEP23-1"
 car_model: "ソニカ(SONICA)"
@@ -27,5 +30,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [KF-DET ソニカ LINKECU フルコン化への道 STEP23-1 WGソレノイド ブースト制御乗っ取り（note.com）](https://note.com/labratory_ktech/n/nae3d5b638c1a)
+→ [WGソレノイドをLINKECUで制御｜ブースト制御の乗っ取り【ソニカ KF-DET STEP23-1】（note.com）](https://note.com/labratory_ktech/n/nae3d5b638c1a)
 

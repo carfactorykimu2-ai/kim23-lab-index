@@ -1,5 +1,5 @@
 ---
-title: "KF-DET ソニカ LINKECU フルコン化への道 STEP4 吸気圧力センサ信号入力 純正ブースト圧調べてみた！"
+title: "MAPセンサー信号の入力と純正ブースト圧の確認｜LINKECU【ソニカ KF-DET STEP4】"
 date: 2025-11-02
 summary: "エッセターボ化に向けて、KE-DET理解のため、ソニカをフルコン化していきます。"
 magazine:
@@ -14,6 +14,8 @@ tags:
   - "LINKセッティング"
   - "KFDET"
   - "MAPセンサ校正"
+  - "MAPセンサー"
+  - "ブースト圧"
 category: "STEP本編（フルコン化手順）"
 step: "STEP4"
 car_model: "ソニカ(SONICA)"
@@ -36,5 +38,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [KF-DET ソニカ LINKECU フルコン化への道 STEP4 吸気圧力センサ信号入力 純正ブースト圧調べてみた！（note.com）](https://note.com/labratory_ktech/n/nad0b59073271)
+→ [MAPセンサー信号の入力と純正ブースト圧の確認｜LINKECU【ソニカ KF-DET STEP4】（note.com）](https://note.com/labratory_ktech/n/nad0b59073271)
 

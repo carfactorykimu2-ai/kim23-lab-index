@@ -1,5 +1,5 @@
 ---
-title: "エッセ Esse KF-DE LINKECU フルコン化 STEP13 デジタルインプット ブロアファン信号入力"
+title: "ブロアファン信号のデジタル入力設定｜LINKECU【エッセ STEP13】"
 date: 2026-05-01
 summary: "エッセをLINKECUでフルコン化していきます。"
 magazine:
@@ -14,6 +14,7 @@ tags:
   - "ブロアファン"
   - "Step13"
   - "ブロアファン信号入力"
+  - "デジタル入力"
 category: "STEP本編（フルコン化手順）"
 step: "STEP13"
 car_model: "エッセ(ESSE)"
@@ -36,5 +37,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [エッセ Esse KF-DE LINKECU フルコン化 STEP13 デジタルインプット ブロアファン信号入力（note.com）](https://note.com/labratory_ktech/n/n09963593f8c0)
+→ [ブロアファン信号のデジタル入力設定｜LINKECU【エッセ STEP13】（note.com）](https://note.com/labratory_ktech/n/n09963593f8c0)
 

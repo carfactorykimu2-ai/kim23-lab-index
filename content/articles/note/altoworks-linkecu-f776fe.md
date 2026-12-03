@@ -1,5 +1,5 @@
 ---
-title: "HA22S K6A アルトワークスフルコン化"
+title: "アルトワークス HA22S（K6A）フルコン化｜LINKECU導入シリーズの概要"
 date: 2025-03-08
 summary: "ECUフルコン化の内容を紹介しようとしていましたが、ベースとなる車両やエンジンを何にしようとかと悩んでいました。"
 magazine:
@@ -11,6 +11,7 @@ tags:
   - "アルトワークス"
   - "HA22S"
   - "K6A"
+  - "フルコン化"
 category: "基礎知識・準備（車種別）"
 car_model: "アルトワークス(HA22S/HA23S)"
 ecu:
@@ -30,5 +31,5 @@ ECUフルコン化の内容を紹介しようとしていましたが、ベー�
 
 本文は note.com 側でご覧いただけます。
 
-→ [HA22S K6A アルトワークスフルコン化（note.com）](https://note.com/labratory_ktech/n/n3eb953f776fe)
+→ [アルトワークス HA22S（K6A）フルコン化｜LINKECU導入シリーズの概要（note.com）](https://note.com/labratory_ktech/n/n3eb953f776fe)
 

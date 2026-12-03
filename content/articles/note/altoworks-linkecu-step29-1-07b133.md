@@ -1,5 +1,5 @@
 ---
-title: "HA22S LINKECU フルコン化 STEP29-1  インジェクター Injector 燃料噴射 LINKECU制御 トラディショナル モード Master fuel 設定の観点"
+title: "LINKECU Master Fuel の決め方｜トラディショナルモードの燃料設定【HA22S STEP29-1】"
 date: 2025-11-14
 summary: "振り返り残りは燃料置き換えと、ECUホールドパワー配線を置き換えるところまで来ました。"
 magazine:
@@ -15,11 +15,14 @@ tags:
   - "トラディショナル"
   - "インジェクター"
   - "HA22S"
-  - "injector"
   - "燃料噴射"
+  - "injector"
   - "LINKECU制御"
   - "STEP29"
   - "設定の観点"
+  - "MasterFuel"
+  - "燃料設定"
+  - "トラディショナルモード"
 category: "STEP本編（フルコン化手順）"
 step: "STEP29-1"
 car_model: "アルトワークス(HA22S/HA23S)"
@@ -42,5 +45,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [HA22S LINKECU フルコン化 STEP29-1  インジェクター Injector 燃料噴射 LINKECU制御 トラディショナル モード Master fuel 設定の観点（note.com）](https://note.com/labratory_ktech/n/n2e29a507b133)
+→ [LINKECU Master Fuel の決め方｜トラディショナルモードの燃料設定【HA22S STEP29-1】（note.com）](https://note.com/labratory_ktech/n/n2e29a507b133)
 

@@ -1,5 +1,5 @@
 ---
-title: "KF-DET ソニカ LINKECU フルコン化 への道 STEP5-1-2 吸気温度センサ（IAT）信号入力 校正"
+title: "吸気温度センサー（IAT）の入力と校正｜LINKECU【ソニカ KF-DET STEP5-1-2】"
 date: 2026-07-21
 summary: "水温センサの校正が終わったので、今回は 吸気温度センサ（IAT） を LINKECU に入力していきます。"
 magazine:
@@ -15,6 +15,8 @@ tags:
   - "IAT"
   - "への道"
   - "LINKセッティング"
+  - "吸気温度センサー"
+  - "センサー校正"
 category: "STEP本編（フルコン化手順）"
 step: "STEP5-1-2"
 car_model: "ソニカ(SONICA)"
@@ -37,5 +39,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [KF-DET ソニカ LINKECU フルコン化 への道 STEP5-1-2 吸気温度センサ（IAT）信号入力 校正（note.com）](https://note.com/labratory_ktech/n/nb2fa775ea433)
+→ [吸気温度センサー（IAT）の入力と校正｜LINKECU【ソニカ KF-DET STEP5-1-2】（note.com）](https://note.com/labratory_ktech/n/nb2fa775ea433)
 

@@ -1,5 +1,5 @@
 ---
-title: "HA22S LINKECU フルコン化 STEP28 エアコンリクエスト デジタルインプット AUX OUT 電動ファン制御ビギーバック配線撤去"
+title: "エアコン・電動ファン制御のビギーバック配線撤去｜LINKECU【HA22S STEP28】"
 date: 2025-11-11
 summary: "振り返り・電動ファン制御 ・A/Cクラッチ制御 ・ISCV制御 を乗っ取っているので、A/C制御をLINKECUに完全置き換えします。"
 magazine:
@@ -16,6 +16,9 @@ tags:
   - "デジタルインプット"
   - "ビギーバック"
   - "エアコンリクエスト"
+  - "エアコン制御"
+  - "電動ファン"
+  - "スタンドアローン化"
 category: "STEP本編（フルコン化手順）"
 step: "STEP28"
 car_model: "アルトワークス(HA22S/HA23S)"
@@ -38,5 +41,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [HA22S LINKECU フルコン化 STEP28 エアコンリクエスト デジタルインプット AUX OUT 電動ファン制御ビギーバック配線撤去（note.com）](https://note.com/labratory_ktech/n/n466d5af7bb4c)
+→ [エアコン・電動ファン制御のビギーバック配線撤去｜LINKECU【HA22S STEP28】（note.com）](https://note.com/labratory_ktech/n/n466d5af7bb4c)
 

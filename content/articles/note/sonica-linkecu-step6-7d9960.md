@@ -1,10 +1,13 @@
 ---
-title: "KF-DET ソニカ LINKECU フルコン化への道 STEP6 回転数トリガ設定"
+title: "クランク角センサー（回転トリガ）の設定方法｜LINKECU【ソニカ KF-DET STEP6】"
 date: 2025-11-04
 summary: "エッセターボ化に向けて、KE-DET理解のため、ソニカをフルコン化していきます。"
 magazine:
   - "ソニカ KF-DET フルコン化"
-tags: []
+tags:
+  - "ソニカ"
+  - "クランク角センサー"
+  - "トリガー設定"
 category: "STEP本編（フルコン化手順）"
 step: "STEP6"
 car_model: "ソニカ(SONICA)"
@@ -27,5 +30,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [KF-DET ソニカ LINKECU フルコン化への道 STEP6 回転数トリガ設定（note.com）](https://note.com/labratory_ktech/n/nee4c897d9960)
+→ [クランク角センサー（回転トリガ）の設定方法｜LINKECU【ソニカ KF-DET STEP6】（note.com）](https://note.com/labratory_ktech/n/nee4c897d9960)
 

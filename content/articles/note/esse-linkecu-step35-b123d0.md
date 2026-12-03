@@ -1,5 +1,5 @@
 ---
-title: "エッセ KF-VE ソニカ KF-DET LINKECU フルコン化 STEP35 AUX OUT パージソレノイド制御 PURGE"
+title: "パージソレノイド制御の設定方法｜LINKECU Aux出力【エッセ・ソニカ STEP35】"
 date: 2026-06-28
 summary: "エッセ や ソニカ を LINKECU FURYでフルコン化していきます。"
 magazine:
@@ -17,6 +17,7 @@ tags:
   - "STEP34"
   - "パージソレノイド制御"
   - "パージソレノイド"
+  - "Aux出力"
 category: "STEP本編（フルコン化手順）"
 step: "STEP35"
 car_model: "エッセ(ESSE)/ソニカ(SONICA)"
@@ -38,5 +39,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [エッセ KF-VE ソニカ KF-DET LINKECU フルコン化 STEP35 AUX OUT パージソレノイド制御 PURGE（note.com）](https://note.com/labratory_ktech/n/n99f766b123d0)
+→ [パージソレノイド制御の設定方法｜LINKECU Aux出力【エッセ・ソニカ STEP35】（note.com）](https://note.com/labratory_ktech/n/n99f766b123d0)
 

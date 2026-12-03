@@ -1,5 +1,5 @@
 ---
-title: "HA22S フルコン化 STEP5 温度センサ校正設定"
+title: "温度センサーの校正設定（水温・吸気温）｜LINKECU【HA22S STEP5】"
 date: 2025-03-29
 summary: "おさらいSTEP4ではスロットルポジションセンサの動作を確認しました。"
 magazine:
@@ -18,6 +18,9 @@ tags:
   - "新規格K6A"
   - "温度センサ校正"
   - "センサ校正"
+  - "温度センサー"
+  - "センサー校正"
+  - "水温センサー"
 category: "STEP本編（フルコン化手順）"
 step: "STEP5"
 car_model: "アルトワークス(HA22S/HA23S)"
@@ -40,5 +43,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [HA22S フルコン化 STEP5 温度センサ校正設定（note.com）](https://note.com/labratory_ktech/n/ne1c5b4e41aba)
+→ [温度センサーの校正設定（水温・吸気温）｜LINKECU【HA22S STEP5】（note.com）](https://note.com/labratory_ktech/n/ne1c5b4e41aba)
 

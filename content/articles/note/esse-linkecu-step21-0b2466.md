@@ -1,5 +1,5 @@
 ---
-title: "エッセ KF-VE ソニカ KF-DET LINKECU フルコン化 STEP21 AUX OUT 電動ファン制御"
+title: "電動ファン制御の設定方法｜LINKECU Aux出力【エッセ・ソニカ STEP21】"
 date: 2026-05-05
 summary: "エッセ や ソニカ を LINKECU FURYでフルコン化していきます。"
 magazine:
@@ -16,6 +16,8 @@ tags:
   - "aux"
   - "Step21"
   - "電動ファン制御"
+  - "電動ファン"
+  - "ファン制御"
 category: "STEP本編（フルコン化手順）"
 step: "STEP21"
 car_model: "エッセ(ESSE)/ソニカ(SONICA)"
@@ -39,5 +41,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [エッセ KF-VE ソニカ KF-DET LINKECU フルコン化 STEP21 AUX OUT 電動ファン制御（note.com）](https://note.com/labratory_ktech/n/n24fb100b2466)
+→ [電動ファン制御の設定方法｜LINKECU Aux出力【エッセ・ソニカ STEP21】（note.com）](https://note.com/labratory_ktech/n/n24fb100b2466)
 

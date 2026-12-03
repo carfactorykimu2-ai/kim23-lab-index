@@ -1,5 +1,5 @@
 ---
-title: "HA22S フルコン化 STEP9 点火基準合わせ"
+title: "フルコンの点火時期 基準合わせのやり方｜LINKECU【HA22S STEP9】"
 date: 2025-05-03
 summary: "振り返りLINKECUから点火コイルにIGNの配線をして、コイルから火花が飛ばせる様になりました。"
 magazine:
@@ -11,8 +11,9 @@ tags:
   - "LINKECU"
   - "フルコン化"
   - "ecuセッティング"
-  - "フルコンセッティング"
   - "LINKECUセッティング"
+  - "フルコンセッティング"
+  - "点火時期"
   - "タイミングライト"
   - "点火基準合わせ"
 category: "STEP本編（フルコン化手順）"
@@ -37,5 +38,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [HA22S フルコン化 STEP9 点火基準合わせ（note.com）](https://note.com/labratory_ktech/n/n0042b76e88d5)
+→ [フルコンの点火時期 基準合わせのやり方｜LINKECU【HA22S STEP9】（note.com）](https://note.com/labratory_ktech/n/n0042b76e88d5)
 
