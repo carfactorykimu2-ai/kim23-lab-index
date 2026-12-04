@@ -1,5 +1,5 @@
 ---
-title: "JB-DET コペン 吸気圧力センサ 品番 89421-97201 特性測定結果 "
+title: "コペン JB-DET 吸気圧力センサー（MAPセンサー）特性｜品番 89421-97201 電圧-圧力データ"
 date: 2025-03-14
 summary: "以下注意事項 測定データは、あるセンサにおいて、n=1のデータによるもの、測定誤差、サンプル誤差などを含んだものです。"
 magazine:
@@ -14,11 +14,13 @@ tags:
   - "圧力センサ"
   - "吸気圧力センサ"
   - "圧力センサ特性"
+  - "MAPセンサー"
+  - "JBDET"
 category: "センサ・計測データ"
 car_model: "コペン(L880K)"
 ecu:
   - "LINKECU"
-price: 2000
+price: 1000
 note_url: "https://note.com/labratory_ktech/n/nd325a66815ae"
 related: []
 ---
@@ -33,5 +35,5 @@ related: []
 
 本文は note.com 側でご覧いただけます。
 
-→ [JB-DET コペン 吸気圧力センサ 品番 89421-97201 特性測定結果 （note.com）](https://note.com/labratory_ktech/n/nd325a66815ae)
+→ [コペン JB-DET 吸気圧力センサー（MAPセンサー）特性｜品番 89421-97201 電圧-圧力データ（note.com）](https://note.com/labratory_ktech/n/nd325a66815ae)
 

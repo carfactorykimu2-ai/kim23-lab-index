@@ -1,5 +1,5 @@
 ---
-title: "Porche 996 Turbo Bosch T-MAP Sensor 0 261 230 042 特性測定結果 "
+title: "ポルシェ 996ターボ Bosch T-MAPセンサー特性｜品番 0 261 230 042 MaxxECU設定用"
 date: 2025-04-08
 summary: "Porche 996 の吸気圧力センサ特性を測る機会があったので、情報を置いておきます。"
 magazine:
@@ -19,10 +19,12 @@ tags:
   - "MAPSENSOR"
   - "Porche996"
   - "MaxxEU"
+  - "TMAP"
+  - "Porsche996"
 category: "センサ・計測データ"
 car_model: "Porsche996"
 ecu: []
-price: 10000
+price: 5000
 note_url: "https://note.com/labratory_ktech/n/nc98c88e0ad62"
 related: []
 ---
@@ -37,5 +39,5 @@ Porche 996 の吸気圧力センサ特性を測る機会があったので、情
 
 本文は note.com 側でご覧いただけます。
 
-→ [Porche 996 Turbo Bosch T-MAP Sensor 0 261 230 042 特性測定結果 （note.com）](https://note.com/labratory_ktech/n/nc98c88e0ad62)
+→ [ポルシェ 996ターボ Bosch T-MAPセンサー特性｜品番 0 261 230 042 MaxxECU設定用（note.com）](https://note.com/labratory_ktech/n/nc98c88e0ad62)
 

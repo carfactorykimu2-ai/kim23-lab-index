@@ -1,5 +1,5 @@
 ---
-title: "AE86 4AG 吸気圧力センサ特性 品番89421-12020"
+title: "AE86 4A-G 吸気圧力センサー（MAPセンサー）特性｜品番 89421-12020 電圧-圧力データ"
 date: 2025-03-03
 summary: "以下注意事項測定データは、あるセンサにおいて、n=1～5のデータによるもの、測定誤差、サンプル誤差などを含んだものです。"
 magazine:
@@ -14,12 +14,13 @@ tags:
   - "MAPセンサ"
   - "吸気圧力センサ"
   - "4AG"
+  - "MAPセンサー"
 category: "センサ・計測データ"
 car_model: "AE86"
 ecu:
   - "LINKECU"
   - "MaxxECU"
-price: 2000
+price: 1000
 note_url: "https://note.com/labratory_ktech/n/n3b3112460ba3"
 related: []
 ---
@@ -34,5 +35,5 @@ related: []
 
 本文は note.com 側でご覧いただけます。
 
-→ [AE86 4AG 吸気圧力センサ特性 品番89421-12020（note.com）](https://note.com/labratory_ktech/n/n3b3112460ba3)
+→ [AE86 4A-G 吸気圧力センサー（MAPセンサー）特性｜品番 89421-12020 電圧-圧力データ（note.com）](https://note.com/labratory_ktech/n/n3b3112460ba3)
 

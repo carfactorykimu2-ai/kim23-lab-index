@@ -1,5 +1,5 @@
 ---
-title: "1JZ 2JZ 等 ターボ用 吸気圧力センサ Denso製 品番 89421-12111 特性測定結果 "
+title: "1JZ・2JZ ターボ 吸気圧力センサー（MAPセンサー）特性｜デンソー 品番 89421-12111"
 date: 2025-03-29
 summary: "エンジンに対して純正とは違う吸気圧力センサが取り付けられている可能性があります。"
 magazine:
@@ -15,11 +15,12 @@ tags:
   - "2JZ"
   - "MAPセンサ"
   - "圧力センサ校正"
+  - "吸気圧力センサー"
 category: "センサ・計測データ"
 car_model: "（共通・車種特定なし）"
 ecu:
   - "LINKECU"
-price: 2000
+price: 1000
 note_url: "https://note.com/labratory_ktech/n/n9b53de660efd"
 related: []
 ---
@@ -34,5 +35,5 @@ related: []
 
 本文は note.com 側でご覧いただけます。
 
-→ [1JZ 2JZ 等 ターボ用 吸気圧力センサ Denso製 品番 89421-12111 特性測定結果 （note.com）](https://note.com/labratory_ktech/n/n9b53de660efd)
+→ [1JZ・2JZ ターボ 吸気圧力センサー（MAPセンサー）特性｜デンソー 品番 89421-12111（note.com）](https://note.com/labratory_ktech/n/n9b53de660efd)
 

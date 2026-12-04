@@ -1,5 +1,5 @@
 ---
-title: "F6A アルトカプチーノ 吸気圧力センサ特性 品番 18590-64D00"
+title: "アルト・カプチーノ F6A 吸気圧力センサー（MAPセンサー）特性｜品番 18590-64D00 電圧-圧力データ"
 date: 2025-03-08
 summary: "以下注意事項 測定データは、あるセンサにおいて、n=1～5のデータによるもの、測定誤差、サンプル誤差などを含んだものです。"
 magazine:
@@ -12,11 +12,13 @@ tags:
   - "ECUチューニング"
   - "F6A"
   - "圧力センサ特性"
+  - "カプチーノ"
+  - "MAPセンサー"
 category: "センサ・計測データ"
 car_model: "カプチーノ(F6A)"
 ecu:
   - "LINKECU"
-price: 3000
+price: 1000
 note_url: "https://note.com/labratory_ktech/n/neaa561e16ea7"
 related: []
 ---
@@ -31,5 +33,5 @@ related: []
 
 本文は note.com 側でご覧いただけます。
 
-→ [F6A アルトカプチーノ 吸気圧力センサ特性 品番 18590-64D00（note.com）](https://note.com/labratory_ktech/n/neaa561e16ea7)
+→ [アルト・カプチーノ F6A 吸気圧力センサー（MAPセンサー）特性｜品番 18590-64D00 電圧-圧力データ（note.com）](https://note.com/labratory_ktech/n/neaa561e16ea7)
 

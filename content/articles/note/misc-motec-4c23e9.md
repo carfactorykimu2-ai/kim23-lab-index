@@ -1,5 +1,5 @@
 ---
-title: "GM MAP SENSOR"
+title: "GM MAPセンサー 1bar・2bar・3bar の特性（電圧-圧力）｜フルコン設定用"
 date: 2025-03-21
 summary: "ECUフルコン化に必要な情報がすべて手に入る場所を作りたいと思い、Noteを書いています。"
 magazine:
@@ -16,6 +16,8 @@ tags:
   - "GM1BAR"
   - "GM2BAR"
   - "GM3BAR"
+  - "MAPセンサー"
+  - "吸気圧力センサー"
 category: "センサ・計測データ"
 car_model: "（共通・車種特定なし）"
 ecu:
@@ -35,5 +37,5 @@ ECUフルコン化に必要な情報がすべて手に入る場所を作りた�
 
 本文は note.com 側でご覧いただけます。
 
-→ [GM MAP SENSOR（note.com）](https://note.com/labratory_ktech/n/n966de44c23e9)
+→ [GM MAPセンサー 1bar・2bar・3bar の特性（電圧-圧力）｜フルコン設定用（note.com）](https://note.com/labratory_ktech/n/n966de44c23e9)
 

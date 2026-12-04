@@ -1,5 +1,5 @@
 ---
-title: "HA23 吸気圧力センサ Denso製 品番　18590-79F00 特性測定結果 "
+title: "アルト HA23 K6A 吸気圧力センサー（MAPセンサー）特性｜デンソー 品番 18590-79F00"
 date: 2025-03-16
 summary: "HA23等は、スロットルボディが流用されている、別の車種のエンジンが使用されている場合があります。"
 magazine:
@@ -15,11 +15,12 @@ tags:
   - "MAPセンサ"
   - "吸気圧力センサ"
   - "HA23"
+  - "MAPセンサー"
 category: "その他"
 car_model: "アルトワークス(HA22S/HA23S)"
 ecu:
   - "LINKECU"
-price: 2000
+price: 1000
 note_url: "https://note.com/labratory_ktech/n/n0c63cbb980ee"
 related: []
 ---
@@ -34,5 +35,5 @@ HA23等は、スロットルボディが流用されている、別の車種の�
 
 本文は note.com 側でご覧いただけます。
 
-→ [HA23 吸気圧力センサ Denso製 品番　18590-79F00 特性測定結果 （note.com）](https://note.com/labratory_ktech/n/n0c63cbb980ee)
+→ [アルト HA23 K6A 吸気圧力センサー（MAPセンサー）特性｜デンソー 品番 18590-79F00（note.com）](https://note.com/labratory_ktech/n/n0c63cbb980ee)
 
