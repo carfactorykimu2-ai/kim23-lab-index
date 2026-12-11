@@ -1,0 +1,365 @@
+---
+import Base from '../../layouts/Base.astro';
+import { cores, slots, presets, canIds } from '../../lib/system';
+
+const base = import.meta.env.BASE_URL;
+const hex = (n: number) => '0x' + n.toString(16).toUpperCase().padStart(3, '0');
+---
+<Base wide title="計測・表示システム 構成ビルダー" description="自作のCAN/GPSロガー（VER0〜VER5）・CANdial・カメラ・CAN I/Oモジュールを、機器を入れ替えながら組み合わせて構成図で確認できるページ。">
+	<h1>計測・表示システム 構成ビルダー</h1>
+	<p class="muted">
+		ECUのデータとGPSを記録・表示するために作ってきた自作機器を、入れ替えて組み合わせられるようにしています。
+		本体と、つなぐ機器を選ぶと構成図が変わります。組み合わせられない機器はグレーになります。
+	</p>
+
+	<div class="sb-presets" aria-label="よく使う構成">
+		<span class="muted">よく使う構成：</span>
+		{presets.map((p, i) => (
+			<button type="button" class="chip sb-preset" data-preset={i}>{p.label}</button>
+		))}
+	</div>
+
+	<div class="sb-layout">
+		<section class="sb-panel" aria-label="機器を選ぶ">
+			<div class="sb-row">
+				<h2 class="sb-h">本体</h2>
+				<div class="sb-cores">
+					{cores.map((c) => (
+						<button type="button" class="sb-core" data-core={c.id} aria-pressed="false" title={`${c.hw}：${c.desc}`}>
+							<span class="sb-core-label">{c.label}{c.status && <span class="sb-badge">{c.status}</span>}</span>
+							<span class="sb-core-short">{c.short}</span>
+						</button>
+					))}
+				</div>
+			</div>
+
+			{slots.map((s) => (
+				<div class="sb-row">
+					<h2 class="sb-h">{s.label}{s.multi && <span class="sb-multi">複数可</span>}</h2>
+					<div class="sb-parts">
+						{s.parts.map((p) => (
+							<button type="button" class="sb-part" data-slot={s.id} data-part={p.id} aria-pressed="false">{p.label}</button>
+						))}
+					</div>
+				</div>
+			))}
+			<p class="sb-hint muted">選んでいるボタンをもう一度押すと外れます。</p>
+		</section>
+
+		<section class="sb-view" aria-label="構成図">
+			<div class="sb-sticky">
+				<div class="sb-diagram" id="sb-diagram"></div>
+				<p class="sb-share muted">この構成のリンク：<a id="sb-link" href="#">#</a></p>
+			</div>
+			<div id="sb-desc" class="sb-desc" aria-live="polite"></div>
+		</section>
+	</div>
+
+	<h2 id="canio">自作CAN I/Oモジュール</h2>
+	<p>
+		ECUのCANに直接つなぐDI/DO拡張モジュールです（XIAO ESP32S3）。ECUMASTER CAN Switch Board と CANchecked MCE18 の形式を切り替えられるので、LINKやMaxxECUの既存の設定でそのまま使えます。
+		ロガーとは別にECU側のCANにぶら下がるので、上のどの本体とも一緒に使えます。
+	</p>
+	<ul>
+		<li>DI：アースに落としてON、DO：リレーをアース側で駆動</li>
+		<li>スマホからBLEで「仮想DI」を8ch送れる（モーメンタリ／トグル／積算）</li>
+		<li>仮想DIのスマホ用アプリ：<a href={`${base}apps/canio-vdi/`}>CAN I/O 仮想DI（Apps）</a></li>
+	</ul>
+
+	<h2 id="canid">使っているCAN ID</h2>
+	<p class="muted">今この構成で使っているIDの一覧です（ECUのCANは1Mbps）。他の機器と同じCANにつなぐときに、IDがかぶらないかの確認用にどうぞ。</p>
+	<div class="sb-table-wrap">
+		<table class="sb-table">
+			<thead>
+				<tr><th>ID（16進）</th><th>ID（10進）</th><th>向き</th><th>内容</th><th>使う機器</th></tr>
+			</thead>
+			<tbody>
+				{canIds.map((r) => (
+					<tr>
+						<td><code>{hex(r.id)}</code></td>
+						<td>{r.id}</td>
+						<td>{r.dir}</td>
+						<td>{r.content}</td>
+						<td>{r.device}</td>
+					</tr>
+				))}
+			</tbody>
+		</table>
+	</div>
+	<p class="muted">CAN I/Oモジュールの 0x640〜 / 0x700〜 は切り替えた形式のほうだけが出ます（MCE18互換のときはDOの指令を0x640で受けます）。</p>
+</Base>
+
+<script>
+	import { cores, slots, presets, type CoreId, type Part, type Slot } from '../../lib/system';
+
+	type SlotId = Slot['id'];
+	const state: { core: CoreId; pick: Record<SlotId, string[]> } = {
+		core: 'ver4',
+		pick: { gps: [], display: [], record: [], camera: [], canio: [] },
+	};
+
+	const partById = new Map<string, { slot: Slot; part: Part }>();
+	slots.forEach((s) => s.parts.forEach((p) => partById.set(p.id, { slot: s, part: p })));
+	const coreById = new Map(cores.map((c) => [c.id, c]));
+
+	const ok = (p: Part, core: CoreId) => p.works.includes(core);
+	const isBuiltin = (p: Part, core: CoreId) => !!p.builtinFor?.includes(core);
+	const linkOf = (p: Part, core: CoreId) => p.linkBy?.[core] ?? p.link ?? '';
+
+	function applyPreset(i: number) {
+		const pr = presets[i];
+		state.core = pr.core;
+		(Object.keys(state.pick) as SlotId[]).forEach((k) => (state.pick[k] = [...(pr.pick[k] ?? [])]));
+		render();
+	}
+
+	function setCore(id: CoreId) {
+		state.core = id;
+		(Object.keys(state.pick) as SlotId[]).forEach((k) => {
+			state.pick[k] = state.pick[k].filter((pid) => ok(partById.get(pid)!.part, id));
+		});
+		render();
+	}
+
+	function togglePart(slotId: SlotId, partId: string) {
+		const slot = slots.find((s) => s.id === slotId)!;
+		if (!partId) state.pick[slotId] = [];
+		else if (slot.multi) {
+			const cur = state.pick[slotId];
+			state.pick[slotId] = cur.includes(partId) ? cur.filter((x) => x !== partId) : [...cur, partId];
+		} else {
+			state.pick[slotId] = state.pick[slotId][0] === partId ? [] : [partId];
+		}
+		render();
+	}
+
+	// ---------- 構成図（SVG） ----------
+	const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+	const W = 820, BW = 200, BH = 56, GAP = 18;
+	const XL = 20, XC = 310, XR = 600;
+
+	function box(x: number, y: number, h: number, cls: string, title: string, sub: string, extra = '') {
+		return `<g class="${cls}"><rect x="${x}" y="${y}" width="${BW}" height="${h}" rx="8"/>` +
+			`<text class="t1" x="${x + BW / 2}" y="${y + (sub || extra ? 22 : h / 2 + 5)}" text-anchor="middle">${esc(title)}</text>` +
+			(sub ? `<text class="t2" x="${x + BW / 2}" y="${y + 42}" text-anchor="middle">${esc(sub)}</text>` : '') +
+			extra + `</g>`;
+	}
+	function edge(x1: number, y1: number, x2: number, y2: number, label: string, dashed = false, labelAt: 'start' | 'end' = 'start', mx = (x1 + x2) / 2, both = false) {
+		const d = `M${x1} ${y1} L${mx} ${y1} L${mx} ${y2} L${x2} ${y2}`;
+		const lx = labelAt === 'start' ? x1 + 8 : x2 - 8;
+		const ly = labelAt === 'start' ? y1 - 6 : y2 - 6;
+		const anchor = labelAt === 'start' ? 'start' : 'end';
+		return `<path class="ln${dashed ? ' dash' : ''}" d="${d}" marker-end="url(#sb-arr)"${both ? ' marker-start="url(#sb-arr)"' : ''}/>` +
+			(label ? `<text class="t3" x="${lx}" y="${ly}" text-anchor="${anchor}">${esc(label)}</text>` : '');
+	}
+
+	function draw(): string {
+		const core = state.core;
+		const c = coreById.get(core)!;
+		const picked = (id: SlotId) => state.pick[id].map((pid) => partById.get(pid)!.part);
+
+		const builtins: string[] = [];
+		const left: { title: string; sub: string; link: string; kind: string; dashed?: boolean; both?: boolean }[] = [];
+		const right: { title: string; sub: string; link: string; kind: string; child?: string }[] = [];
+
+		left.push({ title: 'ECU', sub: 'LINK / MaxxECU など', link: core === 'ver0' ? 'つながない' : 'CAN 1Mbps', kind: 'in', dashed: core === 'ver0', both: core !== 'ver0' });
+		const canio = picked('canio')[0];
+		picked('gps').forEach((p) => (isBuiltin(p, core) ? builtins.push(p.label) : left.push({ title: p.label, sub: '', link: linkOf(p, core), kind: 'in' })));
+		[...picked('display'), ...picked('record')].forEach((p) =>
+			isBuiltin(p, core) ? builtins.push(p.label) : right.push({ title: p.label, sub: '', link: linkOf(p, core), kind: 'out' }));
+		picked('camera').forEach((p) => {
+			right.push({ title: 'UnitV2', sub: '録画を連動', link: linkOf(p, core), kind: 'out', child: p.id === 'unitv2-tab5' ? 'Tab5モニター' : undefined });
+		});
+
+		const coreH = 76 + builtins.length * 22;
+		const colH = (n: number, extra = 0) => n * BH + Math.max(0, n - 1) * GAP + extra;
+		const leftH = colH(left.length) + (canio ? BH + GAP + 10 : 0);
+		const rightH = colH(right.length + right.filter((r) => r.child).length);
+		const H = Math.max(coreH, leftH, rightH, 200) + 40;
+
+		let svg = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(c.label)}の構成図"><defs><marker id="sb-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>`;
+
+		const coreY = (H - coreH) / 2;
+		const coreMid = coreY + coreH / 2;
+		let extra = '';
+		builtins.forEach((b, i) => {
+			const y = coreY + 62 + i * 22;
+			extra += `<rect class="tag" x="${XC + 24}" y="${y}" width="${BW - 48}" height="18" rx="9"/><text class="t4" x="${XC + BW / 2}" y="${y + 13}" text-anchor="middle">内蔵：${esc(b)}</text>`;
+		});
+		svg += box(XC, coreY, coreH, 'b-core', `${c.label}　${c.short}`, c.hw, extra);
+
+		// 左列
+		let y = (H - leftH) / 2;
+		left.forEach((it, i) => {
+			svg += box(XL, y, BH, 'b-in', it.title, it.sub);
+			const ty = coreMid - 14 + i * 14;
+			svg += edge(XL + BW + (it.both ? 2 : 0), y + BH / 2, XC - 2, Math.min(ty, coreY + coreH - 8), it.link, !!it.dashed, 'start', XC - 22 - (left.length - 1 - i) * 12, !!it.both);
+			if (i === 0 && canio) {
+				const cy = y + BH + GAP + 10;
+				svg += `<path class="ln bus" d="M${XL + BW / 2} ${y + BH} L${XL + BW / 2} ${cy - 2}" marker-end="url(#sb-arr)" marker-start="url(#sb-arr)"/>`;
+				svg += `<text class="t3" x="${XL + BW / 2 + 8}" y="${y + BH + (GAP + 10) / 2 + 4}">CAN</text>`;
+				svg += box(XL, cy, BH, 'b-io', 'CAN I/Oモジュール', 'ECUのCANに追加');
+				y = cy;
+			}
+			y += BH + GAP;
+		});
+
+		// 右列
+		y = (H - rightH) / 2;
+		right.forEach((it, i) => {
+			svg += box(XR, y, BH, 'b-out', it.title, it.sub);
+			const sy = coreMid - 14 * (right.length - 1) / 2 + i * 14;
+			const ty = y + BH / 2;
+			const rank = ty < sy ? i : right.length - 1 - i;
+			svg += edge(XC + BW, sy, XR - 2, ty, it.link, false, 'end', XC + BW + 22 + rank * 12);
+			if (it.child) {
+				const cy = y + BH + GAP;
+				svg += `<path class="ln" d="M${XR + BW / 2} ${y + BH} L${XR + BW / 2} ${cy - 2}" marker-end="url(#sb-arr)"/>`;
+				svg += `<text class="t3" x="${XR + BW / 2 + 8}" y="${y + BH + GAP / 2 + 4}">映像のみ</text>`;
+				svg += box(XR, cy, BH, 'b-out', it.child, '見るだけ');
+				y = cy;
+			}
+			y += BH + GAP;
+		});
+
+		if (right.length === 0 && builtins.length === 0) {
+			svg += `<text class="t2" x="${XR + BW / 2}" y="${coreMid}" text-anchor="middle">表示・記録を選んでください</text>`;
+		}
+		return svg + '</svg>';
+	}
+
+	function describe(): string {
+		const c = coreById.get(state.core)!;
+		let html = `<h3>${esc(c.label)}　${esc(c.short)}${c.status ? `<span class="sb-badge">${esc(c.status)}</span>` : ''}</h3><p>${esc(c.desc)}</p>`;
+		const items = (Object.keys(state.pick) as SlotId[]).flatMap((k) => state.pick[k]).map((pid) => partById.get(pid)!);
+		if (items.length) {
+			html += '<dl class="meta">' + items.map(({ slot, part }) => `<dt>${esc(slot.label)}</dt><dd><strong>${esc(part.label)}</strong>　${esc(part.desc)}</dd>`).join('') + '</dl>';
+		}
+		const warn: string[] = [];
+		if (state.pick.display.includes('candial')) warn.push('本体のBLEは同時に1台までなので、CANdialとスマホアプリは切り替えて使います。');
+		if (state.pick.canio.length && state.core === 'ver0') warn.push('VER0はECUとつながないので、CAN I/OはECU側だけで使う形になります。');
+		if (warn.length) html += '<ul class="sb-notes">' + warn.map((w) => `<li>${esc(w)}</li>`).join('') + '</ul>';
+		return html;
+	}
+
+	function toHash() {
+		const parts = (Object.keys(state.pick) as SlotId[]).flatMap((k) => state.pick[k]);
+		return `#${state.core}${parts.length ? '/' + parts.join(',') : ''}`;
+	}
+	function fromHash(): boolean {
+		const m = location.hash.slice(1).split('/');
+		if (!m[0] || !coreById.has(m[0] as CoreId)) return false;
+		state.core = m[0] as CoreId;
+		(Object.keys(state.pick) as SlotId[]).forEach((k) => (state.pick[k] = []));
+		(m[1] ?? '').split(',').filter(Boolean).forEach((pid) => {
+			const hit = partById.get(pid);
+			if (hit && ok(hit.part, state.core)) state.pick[hit.slot.id].push(pid);
+		});
+		return true;
+	}
+
+	function render() {
+		document.querySelectorAll<HTMLButtonElement>('.sb-core').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.core === state.core)));
+		document.querySelectorAll<HTMLButtonElement>('.sb-part').forEach((b) => {
+			const slotId = b.dataset.slot as SlotId;
+			const pid = b.dataset.part!;
+			if (!pid) {
+				b.setAttribute('aria-pressed', String(state.pick[slotId].length === 0));
+				return;
+			}
+			const p = partById.get(pid)!.part;
+			const usable = ok(p, state.core);
+			b.disabled = !usable;
+			b.title = usable ? p.desc : `${coreById.get(state.core)!.label}では使えません`;
+			b.setAttribute('aria-pressed', String(state.pick[slotId].includes(pid)));
+		});
+		document.getElementById('sb-diagram')!.innerHTML = draw();
+		document.getElementById('sb-desc')!.innerHTML = describe();
+		const h = toHash();
+		history.replaceState(null, '', h);
+		const a = document.getElementById('sb-link') as HTMLAnchorElement;
+		a.href = h;
+		a.textContent = location.href;
+	}
+
+	document.querySelectorAll<HTMLButtonElement>('.sb-core').forEach((b) => b.addEventListener('click', () => setCore(b.dataset.core as CoreId)));
+	document.querySelectorAll<HTMLButtonElement>('.sb-part').forEach((b) => b.addEventListener('click', () => togglePart(b.dataset.slot as SlotId, b.dataset.part!)));
+	document.querySelectorAll<HTMLButtonElement>('.sb-preset').forEach((b) => b.addEventListener('click', () => applyPreset(Number(b.dataset.preset))));
+	window.addEventListener('hashchange', () => fromHash() && render());
+
+	if (!fromHash()) applyPreset(0);
+	else render();
+</script>
+
+<style>
+	.sb-presets { display: flex; flex-wrap: wrap; align-items: center; gap: 0.25rem; margin: 1rem 0; }
+	.sb-preset { border: 1px solid var(--border); cursor: pointer; font: inherit; font-size: 0.8rem; }
+	.sb-layout { display: grid; grid-template-columns: minmax(320px, 420px) 1fr; gap: 1.5rem; align-items: start; }
+	.sb-row { display: grid; grid-template-columns: 4.2rem 1fr; gap: 0.5rem; align-items: start; padding: 0.4rem 0; border-bottom: 1px solid var(--border); }
+	.sb-row:last-of-type { border-bottom: none; }
+	.sb-h { font-size: 0.75rem; margin: 0.3rem 0 0; line-height: 1.3; }
+	.sb-multi { display: block; font-weight: normal; font-size: 0.6rem; color: var(--muted); }
+	.sb-cores { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.3rem; }
+	.sb-core {
+		display: flex; flex-direction: column; align-items: flex-start; text-align: left; line-height: 1.3;
+		padding: 0.3rem 0.45rem; border: 1px solid var(--border); border-radius: 8px;
+		background: var(--bg); color: var(--fg); font: inherit; cursor: pointer;
+	}
+	.sb-core-label { font-weight: 700; font-size: 0.75rem; }
+	.sb-core-short { font-size: 0.62rem; color: var(--muted); }
+	.sb-badge, .sb-desc :global(.sb-badge) { display: inline-block; margin-left: 0.3rem; padding: 0 0.4rem; border-radius: 999px; font-size: 0.55rem; font-weight: 600; vertical-align: middle; background: #faeeda; color: #854f0b; }
+	@media (prefers-color-scheme: dark) { .sb-badge, .sb-desc :global(.sb-badge) { background: #633806; color: #fac775; } }
+	.sb-parts { display: flex; flex-wrap: wrap; gap: 0.3rem; }
+	.sb-part {
+		padding: 0.15rem 0.6rem; border: 1px solid var(--border); border-radius: 999px; line-height: 1.5;
+		background: var(--bg); color: var(--fg); font: inherit; font-size: 0.68rem; cursor: pointer;
+	}
+	.sb-core[aria-pressed='true'], .sb-part[aria-pressed='true'] { border-color: var(--accent); background: var(--chip-bg); box-shadow: inset 0 0 0 1px var(--accent); }
+	.sb-core[aria-pressed='true'] .sb-core-short { color: var(--fg); }
+	.sb-part:disabled { opacity: 0.35; cursor: not-allowed; }
+	.sb-hint { font-size: 0.65rem; margin: 0.4rem 0 0; }
+	.sb-sticky { position: sticky; top: 3.4rem; background: var(--bg); z-index: 1; padding-bottom: 0.25rem; }
+	@media (max-width: 900px) {
+		.sb-layout { grid-template-columns: 1fr; }
+		.sb-view { display: contents; }
+		.sb-sticky { position: static; order: -1; min-width: 0; }
+		.sb-desc { order: 1; }
+		.sb-diagram { overflow-x: auto; }
+		.sb-diagram :global(svg) { min-width: 640px; }
+	}
+	.sb-view { min-width: 0; }
+	.sb-diagram { border: 1px solid var(--border); border-radius: 12px; padding: 0.5rem; }
+	.sb-diagram :global(svg) { width: 100%; height: auto; display: block; }
+	.sb-diagram :global(rect) { stroke-width: 1; }
+	.sb-diagram :global(.b-core rect) { fill: #eeedfe; stroke: #534ab7; }
+	.sb-diagram :global(.b-in rect) { fill: #f1f1f1; stroke: #878787; }
+	.sb-diagram :global(.b-out rect) { fill: #e1f5ee; stroke: #0f6e56; }
+	.sb-diagram :global(.b-io rect) { fill: #faece7; stroke: #993c1d; }
+	.sb-diagram :global(.tag) { fill: #ffffff; stroke: #7f77dd; }
+	.sb-diagram :global(.t1) { font-size: 15px; font-weight: 700; fill: #1a1a1a; }
+	.sb-diagram :global(.t2) { font-size: 12px; fill: #555; }
+	.sb-diagram :global(.t3) { font-size: 11px; fill: var(--muted); }
+	.sb-diagram :global(.t4) { font-size: 11px; fill: #3c3489; }
+	.sb-diagram :global(.ln) { fill: none; stroke: var(--muted); stroke-width: 1.3; }
+	.sb-diagram :global(.ln.dash) { stroke-dasharray: 5 4; }
+	.sb-diagram :global(.ln.bus) { stroke: #d85a30; }
+	@media (prefers-color-scheme: dark) {
+		.sb-diagram :global(.b-core rect) { fill: #26215c; stroke: #afa9ec; }
+		.sb-diagram :global(.b-in rect) { fill: #2c2c2c; stroke: #b3b3b3; }
+		.sb-diagram :global(.b-out rect) { fill: #04342c; stroke: #5dcaa5; }
+		.sb-diagram :global(.b-io rect) { fill: #4a1b0c; stroke: #f0997b; }
+		.sb-diagram :global(.tag) { fill: #3c3489; stroke: #afa9ec; }
+		.sb-diagram :global(.t1) { fill: #f0f0f0; }
+		.sb-diagram :global(.t2) { fill: #c8c8c8; }
+		.sb-diagram :global(.t4) { fill: #eeedfe; }
+	}
+	.sb-share { font-size: 0.75rem; margin: 0.4rem 0 0; word-break: break-all; }
+	.sb-desc :global(h3) { margin: 1rem 0 0.25rem; font-size: 1rem; }
+	.sb-desc :global(p) { margin: 0 0 0.5rem; }
+	.sb-desc :global(.sb-notes) { font-size: 0.85rem; color: var(--muted); }
+	.sb-table-wrap { overflow-x: auto; }
+	.sb-table { border-collapse: collapse; width: 100%; font-size: 0.85rem; }
+	.sb-table th, .sb-table td { border-bottom: 1px solid var(--border); padding: 0.4rem 0.6rem; text-align: left; white-space: nowrap; }
+	.sb-table td:nth-child(4) { white-space: normal; }
+	.sb-table th { color: var(--muted); font-weight: 600; }
+</style>
