@@ -10,6 +10,7 @@ const columns = [
 	{ key: 'esse', label: 'エッセ', sub: 'KF-VE', match: (c: string) => c.includes('エッセ') },
 	{ key: 'sonica', label: 'ソニカ', sub: 'KF-DET', match: (c: string) => c.includes('ソニカ') },
 	{ key: 'nb', label: 'ロードスター', sub: 'NB1/NB8', match: (c: string) => c.includes('ロードスター') },
+	{ key: 'nsx', label: 'NSX', sub: 'NA1', match: (c: string) => c.includes('NSX') },
 ];
 const columnOf = (carModel: string) => columns.filter((col) => col.match(carModel)).map((col) => col.key);
 

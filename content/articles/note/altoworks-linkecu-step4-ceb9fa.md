@@ -1,5 +1,5 @@
 ---
-title: "MAPセンサーの接続とキャリブレーション設定｜LINKECU【HA22S STEP4】"
+title: "MAPセンサー の 接続と キャリブレーション設定｜LINKECU【HA22S STEP4】"
 date: 2025-03-16
 summary: "おさらいSTEP3ではスロットルポジションセンサの動作を確認しました。"
 magazine:
@@ -17,9 +17,9 @@ tags:
   - "LINKECUセッティング"
   - "K6A"
   - "圧力センサ"
+  - "MAPセンサー"
   - "MAPセンサ"
   - "吸気圧力センサ"
-  - "MAPセンサー"
 category: "STEP本編（フルコン化手順）"
 step: "STEP4"
 car_model: "アルトワークス(HA22S/HA23S)"
@@ -42,5 +42,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [MAPセンサーの接続とキャリブレーション設定｜LINKECU【HA22S STEP4】（note.com）](https://note.com/labratory_ktech/n/nb5f07fceb9fa)
+→ [MAPセンサー の 接続と キャリブレーション設定｜LINKECU【HA22S STEP4】（note.com）](https://note.com/labratory_ktech/n/nb5f07fceb9fa)
 

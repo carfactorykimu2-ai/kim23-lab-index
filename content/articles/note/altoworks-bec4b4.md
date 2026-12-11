@@ -20,7 +20,7 @@ tags:
 category: "部品選定・レビュー"
 car_model: "アルトワークス(HA22S/HA23S)"
 ecu: []
-price: 100
+price: 200
 note_url: "https://note.com/labratory_ktech/n/nfcfcc3bec4b4"
 related: []
 ---

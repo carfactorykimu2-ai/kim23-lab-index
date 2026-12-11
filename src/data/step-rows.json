@@ -206,27 +206,42 @@
  },
  {
   "step": "25",
-  "title": "ノックコントロール 信号入力",
+  "title": "1ノックセンサー信号の入力",
   "category": "Knock"
  },
  {
   "step": "25-2",
-  "title": "ノック周波数",
+  "title": "2ノック周波数",
+  "category": "Knock"
+ },
+ {
+  "step": "25-2-2",
+  "title": "2-2ノック周波数を実測で確かめる(未公開)",
   "category": "Knock"
  },
  {
   "step": "25-3",
-  "title": "ノック Knock LIMIT(閾値)設定",
+  "title": "3ゲイン調整",
   "category": "Knock"
  },
  {
   "step": "25-4",
-  "title": "ノック リタード設定",
+  "title": "4気筒ごとのレベル補正",
   "category": "Knock"
  },
  {
   "step": "25-5",
-  "title": "ノック Knock 気筒毎 Gain調整 気筒補正",
+  "title": "5ノック規格値 ブースト領域編",
+  "category": "Knock"
+ },
+ {
+  "step": "25-5-2",
+  "title": "5-2ノック規格値 負圧領域編(未公開)",
+  "category": "Knock"
+ },
+ {
+  "step": "25-6",
+  "title": "6ノックリタードの設定とテスト",
   "category": "Knock"
  },
  {

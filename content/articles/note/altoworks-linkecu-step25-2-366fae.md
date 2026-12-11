@@ -1,5 +1,5 @@
 ---
-title: "LINKECU フルコン化 STEP25-2 ノックコントロール ノック周波数"
+title: "ノック周波数の決め方｜ボア径から計算 LINKECU ノック制御②【HA22S STEP25-2】"
 date: 2025-07-25
 summary: "振り返りSTEP25で、ノック信号をLINKECUに入力しました。"
 magazine:
@@ -12,6 +12,8 @@ tags:
   - "ピストン"
   - "LINKECU"
   - "フルコン化"
+  - "アルトワークス"
+  - "K6A"
   - "ノックコントロール"
   - "ノック周波数"
 category: "STEP本編（フルコン化手順）"
@@ -36,5 +38,5 @@ related:
 
 本文は note.com 側でご覧いただけます。
 
-→ [LINKECU フルコン化 STEP25-2 ノックコントロール ノック周波数（note.com）](https://note.com/labratory_ktech/n/ne3b8bb366fae)
+→ [ノック周波数の決め方｜ボア径から計算 LINKECU ノック制御②【HA22S STEP25-2】（note.com）](https://note.com/labratory_ktech/n/ne3b8bb366fae)
 
