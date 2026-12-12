@@ -1,0 +1,210 @@
+---
+import Base from '../../layouts/Base.astro';
+
+const base = import.meta.env.BASE_URL;
+const rpmPresets = [1000, 2000, 4000, 6000, 8000, 10000];
+---
+<Base title="エンジン回転数 → 周波数・周期の計算" description="エンジン回転数（RPM）から、クランク・カムの周波数と周期（サイクルタイム）を計算し、クランク角度とパルスの波形を確認できるツール。">
+	<p><a href={`${base}tools/`}>&larr; Tools</a></p>
+	<h1>エンジン回転数 → 周波数・周期の計算</h1>
+	<p class="muted">
+		エンジン回転数（RPM）を入れると、クランクとカム（4ストロークの点火・噴射サイクル）の周波数と周期を計算します。
+		記事「<a href={`${base}articles/misc-linkecu-499cb9/`}>エンジン回転数と周波数 周期サイクルタイムの関係性</a>」で配布しているエクセル（Cycle time cal.xlsx）と同じ計算式です。
+	</p>
+
+	<div id="cyc">
+
+  <div class="card">
+    <h2>入力</h2>
+    <div class="row"><label>エンジン回転数 [RPM]<small>スライダーでも変えられます</small></label><input id="rpm" type="number" value="6000" min="1" max="30000" step="100"></div>
+    <input id="rpmRange" type="range" min="100" max="12000" step="100" value="6000" aria-label="回転数スライダー">
+    <div class="presets">
+      {rpmPresets.map((r) => (
+        <button class="chip preset" type="button" data-rpm={r}>{r.toLocaleString('ja-JP')}</button>
+      ))}
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>計算結果</h2>
+    <div class="big">
+      <div class="kpi"><div class="k">クランク回転周波数 f = RPM ÷ 60</div><div class="v" id="oF">–<span>Hz</span></div><div class="n">1秒間にクランクが回る回数（RPS）</div></div>
+      <div class="kpi"><div class="k">クランク周期 T = 1 ÷ f（360deg）</div><div class="v" id="oT">–<span>ms</span></div><div class="n" id="oTs"></div></div>
+      <div class="kpi"><div class="k">点火・噴射周波数 = RPM ÷ 120</div><div class="v" id="oFc">–<span>Hz</span></div><div class="n">4ストロークはクランク2回転で1サイクル</div></div>
+      <div class="kpi"><div class="k">カム周期 2T（720deg）</div><div class="v" id="oTc">–<span>ms</span></div><div class="n" id="oTcs"></div></div>
+    </div>
+    <div class="kpi deg"><div class="k">クランク角1度あたりの時間</div><div class="v" id="oDeg">–<span>µs/deg</span></div><div class="n">点火時期やインジェクターの噴射タイミングを時間に直すときに使います</div></div>
+
+    <h3>回転数ごとの早見表 <small class="note">エクセルの「Cycle time Cal」シートと同じ表。いまの回転数の行に色が付きます</small></h3>
+    <div class="tblwrap"><table id="tbl"></table></div>
+  </div>
+
+  <div class="card">
+    <h2>クランク角度とパルスの波形</h2>
+    <p class="note" style="margin:-4px 0 8px">エクセルの「CAL」シートと同じ考え方です。横軸は時間、クランク1回転（360deg）ごとに Crank Pulse（高さ1）、カム1回転（720deg）ごとに CAM Pulse（高さ2）が出ます。点線はクランク角度（0〜720deg）です。</p>
+    <div class="row"><label>表示する時間 [ms]<small>初期値はカム3サイクル分</small></label><input id="tmax" type="number" value="60" min="1" max="2000" step="any"></div>
+    <div class="chartwrap" id="chart"><svg role="img" aria-label="クランク角度とパルスの時間波形"></svg></div>
+    <div class="legend">
+      <span><i class="key k-crank"></i>Crank Pulse（360degごと）</span>
+      <span><i class="key k-cam"></i>CAM Pulse（720degごと）</span>
+      <span><i class="key k-angle"></i>クランク角度（右軸 0〜720deg）</span>
+    </div>
+  </div>
+
+  <div class="card formula">
+    <h2>計算式</h2>
+    <table>
+      <thead><tr><th>項目</th><th>エクセルの式</th><th>意味</th></tr></thead>
+      <tbody>
+        <tr><td>周波数 f [Hz]</td><td><code>=RPM/60</code></td><td>1秒間のクランク回転数（RPS）</td></tr>
+        <tr><td>クランク周期 T [s]</td><td><code>=1/f</code></td><td>クランク1回転（360deg）にかかる時間</td></tr>
+        <tr><td>カム周期 [s]</td><td><code>=T*2</code></td><td>カム1回転（720deg）＝4ストロークの1サイクル</td></tr>
+        <tr><td>Engine Cycle time [ms]</td><td><code>=T*1000</code> ／ <code>=T*2*1000</code></td><td>360deg ／ 720deg をミリ秒で</td></tr>
+        <tr><td>クランク角度 [deg]</td><td><code>=t/T*360</code></td><td>時刻 t までに回った角度</td></tr>
+        <tr><td>Crank Pulse</td><td><code>=IF(OR(AND(0&lt;MOD(角度,360),MOD(角度,360)&lt;2), …),1,0)</code></td><td>1回転ごとの先頭2degだけ1になる目印</td></tr>
+        <tr><td>CAM Pulse</td><td><code>=IF(OR(AND(0&lt;MOD(角度,720),MOD(角度,720)&lt;2), …),2,0)</code></td><td>2回転ごとの先頭2degだけ2になる目印</td></tr>
+      </tbody>
+    </table>
+    <p class="note">例：6000RPM → f＝100Hz、T＝0.01s（10ms）、カム周期＝0.02s（20ms）、点火・噴射は50Hz。</p>
+  </div>
+
+  <details class="card">
+    <summary>計算結果の表（エクセルと同じ 0.1ms 刻み・先頭 300 行）</summary>
+    <p class="note" id="stepNote"></p>
+    <div class="tblwrap rows"><table id="rows"></table></div>
+  </details>
+</div>
+
+	<script is:inline>
+(function(){
+  var $=function(id){return document.getElementById(id);};
+  var f=function(v,d){if(!isFinite(v))return '–';return v.toLocaleString('ja-JP',{minimumFractionDigits:d||0,maximumFractionDigits:d||0});};
+  var g=function(v){if(!isFinite(v))return '–';return String(Number(v.toPrecision(6)));};
+  var TABLE_RPM=[10000,8000,6000,4000,2000,1000,600];
+  var STEP=0.0001;
+  var NS='http://www.w3.org/2000/svg';
+
+  function params(rpm){var fr=rpm/60, T=1/fr; return {f:fr,T:T,Tc:2*T,ms:T*1000,msc:2*T*1000,fc:rpm/120,usdeg:T/360*1e6};}
+  function pulses(ang){
+    var d=((ang%360)+360)%360, e=((ang%720)+720)%720;
+    return {crank:(0<d&&d<2)?1:0, cam:(0<e&&e<2)?2:0, d:d, e:e};
+  }
+
+  function drawChart(rpm,tmaxMs){
+    var p=params(rpm), svg=$('chart').querySelector('svg');
+    var W=Math.max(320,$('chart').clientWidth||640), H=260, m={l:40,r:44,t:12,b:34};
+    var pw=W-m.l-m.r, ph=H-m.t-m.b, tmax=tmaxMs/1000;
+    var x=function(t){return m.l+t/tmax*pw;}, y=function(v){return m.t+ph-v/2.2*ph;}, ya=function(a){return m.t+ph-a/720*ph*(2/2.2);};
+    var s=[];
+    s.push('<rect x="'+m.l+'" y="'+m.t+'" width="'+pw+'" height="'+ph+'" class="frame"/>');
+    // grid & ticks
+    for(var i=0;i<=5;i++){var tt=tmax*i/5, xx=x(tt);s.push('<line x1="'+xx+'" y1="'+m.t+'" x2="'+xx+'" y2="'+(m.t+ph)+'" class="grid"/><text x="'+xx+'" y="'+(H-16)+'" class="tick" text-anchor="middle">'+g(tt*1000)+'</text>');}
+    [0,1,2].forEach(function(v){s.push('<text x="'+(m.l-6)+'" y="'+(y(v)+4)+'" class="tick" text-anchor="end">'+v+'</text>');});
+    [0,360,720].forEach(function(a){s.push('<text x="'+(W-m.r+6)+'" y="'+(ya(a)+4)+'" class="tick">'+a+'</text>');});
+    s.push('<text x="'+(m.l+pw/2)+'" y="'+(H-2)+'" class="tick" text-anchor="middle">time [ms]</text>');
+    // angle sawtooth (0-720)
+    var pts=[], nCam=Math.ceil(tmax/p.Tc)+1;
+    if(nCam<=4000){
+      for(var k=0;k<nCam;k++){var t0=k*p.Tc, t1=Math.min((k+1)*p.Tc,tmax);if(t0>tmax)break;pts.push('M'+x(t0)+' '+ya(0)+'L'+x(t1)+' '+ya((t1-t0)/p.Tc*720));}
+      s.push('<path d="'+pts.join('')+'" class="angle"/>');
+    }
+    // pulses (ideal: crank every T, cam every 2T)
+    var nCr=Math.floor(tmax/p.T);
+    if(nCr<=4000){
+      var pc=[], pm=[];
+      for(var j=0;j<=nCr;j++){var tj=j*p.T, w=Math.max(1.2,x(p.T*2/360)-x(0));pc.push('<rect x="'+x(tj)+'" y="'+y(1)+'" width="'+w+'" height="'+(y(0)-y(1))+'" class="crank"/>');if(j%2===0)pm.push('<rect x="'+x(tj)+'" y="'+y(2)+'" width="'+w+'" height="'+(y(0)-y(2))+'" class="cam"/>');}
+      s.push(pm.join('')+pc.join(''));
+    } else {
+      s.push('<text x="'+(m.l+pw/2)+'" y="'+(m.t+ph/2)+'" class="tick" text-anchor="middle">パルスが多すぎるので、表示する時間を短くしてください</text>');
+    }
+    svg.setAttribute('viewBox','0 0 '+W+' '+H);svg.setAttribute('width',W);svg.setAttribute('height',H);
+    svg.innerHTML=s.join('');
+  }
+
+  function calc(){
+    var rpm=parseFloat($('rpm').value);
+    if(!(rpm>0)){['oF','oT','oFc','oTc','oDeg'].forEach(function(id){$(id).firstChild.nodeValue='–';});return;}
+    var p=params(rpm);
+    $('oF').innerHTML=g(p.f)+'<span>Hz</span>';
+    $('oT').innerHTML=g(p.ms)+'<span>ms</span>'; $('oTs').textContent='＝ '+g(p.T)+' s';
+    $('oFc').innerHTML=g(p.fc)+'<span>Hz</span>';
+    $('oTc').innerHTML=g(p.msc)+'<span>ms</span>'; $('oTcs').textContent='＝ '+g(p.Tc)+' s';
+    $('oDeg').innerHTML=g(p.usdeg)+'<span>µs/deg</span>';
+
+    var list=TABLE_RPM.slice(); if(list.indexOf(Math.round(rpm))<0)list.push(Math.round(rpm)); list.sort(function(a,b){return b-a;});
+    var t='<tr><th>回転数 [RPM]</th><th class="r">f [Hz]<br><small>RPM/60</small></th><th class="r">クランク周期 [s]<br><small>1/f</small></th><th class="r">カム周期 [s]<br><small>2T</small></th><th class="r">360deg [ms]<br><small>T×1000</small></th><th class="r">720deg [ms]<br><small>2T×1000</small></th></tr>';
+    list.forEach(function(r){var q=params(r), cur=(r===Math.round(rpm));
+      t+='<tr class="'+(cur?'hlrow':'')+'"><th>'+f(r)+'</th><td class="r">'+g(q.f)+'</td><td class="r">'+g(q.T)+'</td><td class="r">'+g(q.Tc)+'</td><td class="r">'+g(q.ms)+'</td><td class="r'+(cur?' cur':'')+'">'+g(q.msc)+'</td></tr>';});
+    $('tbl').innerHTML=t;
+
+    var tmax=parseFloat($('tmax').value); if(!(tmax>0))tmax=p.msc*3;
+    drawChart(rpm,tmax);
+
+    // Excel CAL sheet rows (0.1ms step)
+    var degStep=STEP/p.T*360, rows='<tr><th class="r">Time [s]</th><th class="r">クランク角度 [deg]</th><th class="r">MOD 360</th><th class="r">MOD 720</th><th class="r">Crank Pulse</th><th class="r">CAM Pulse</th></tr>';
+    for(var i=0;i<300;i++){var tt=i*STEP, ang=tt/p.T*360, q2=pulses(ang);
+      rows+='<tr'+(q2.crank||q2.cam?' class="hlrow"':'')+'><td class="r">'+g(tt)+'</td><td class="r">'+g(ang)+'</td><td class="r">'+g(q2.d)+'</td><td class="r">'+g(q2.e)+'</td><td class="r">'+q2.crank+'</td><td class="r">'+q2.cam+'</td></tr>';}
+    $('rows').innerHTML=rows;
+    $('stepNote').textContent='0.1msごとにクランクが '+g(degStep)+' deg 進みます。'+(degStep>=2?'2deg以上進むので、エクセルと同じ0.1ms刻みではパルス（先頭2degだけ1・2になる）を取りこぼすことがあります（エクセルでも同じです）。上のグラフは取りこぼしのない理想波形で描いています。':'');
+  }
+
+  function setRpm(v,from){if(from!=='num')$('rpm').value=v;if(from!=='range')$('rpmRange').value=Math.min(12000,Math.max(100,v));$('tmax').value=g(120000/v*3);calc();}
+  $('rpm').addEventListener('input',function(){var v=parseFloat(this.value);if(v>0)setRpm(v,'num');});
+  $('rpmRange').addEventListener('input',function(){setRpm(parseFloat(this.value),'range');});
+  document.querySelectorAll('#cyc .preset').forEach(function(b){b.addEventListener('click',function(){setRpm(parseFloat(b.dataset.rpm));});});
+  $('tmax').addEventListener('input',calc);
+  window.addEventListener('resize',calc);
+  calc();
+})();
+</script>
+</Base>
+
+<style is:global>
+#cyc{
+  --card:var(--bg);--ink:var(--fg);--sub:var(--muted);--line:var(--border);--field:var(--chip-bg);--acc:var(--accent);
+  --cur:rgba(31,111,235,.16);--crank:#1f6feb;--cam:#cf222e;
+  line-height:1.65;font-size:1rem;
+}
+@media (prefers-color-scheme:dark){#cyc{--cur:rgba(88,166,255,.22);--crank:#58a6ff;--cam:#f85149;}}
+#cyc *{box-sizing:border-box}
+#cyc h2{font-size:1.15em;margin:0 0 12px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+#cyc h3{font-size:.95em;margin:16px 0 6px;color:var(--sub)}
+#cyc .card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin-top:14px}
+#cyc summary{cursor:pointer;font-weight:600}
+#cyc .row{display:grid;grid-template-columns:1fr 150px;align-items:center;gap:8px;margin:7px 0}
+#cyc .row small{display:block;color:var(--sub);font-size:.84em;line-height:1.35;margin-top:2px}
+#cyc input[type=number]{width:100%;padding:7px 9px;font-size:1em;border:1px solid var(--line);border-radius:6px;background:var(--field);color:var(--ink);font-family:inherit;text-align:right}
+#cyc input[type=range]{width:100%;margin:4px 0}
+#cyc input:focus{outline:2px solid var(--acc);outline-offset:-1px}
+#cyc .presets{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+#cyc .big{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px;margin-bottom:12px}
+#cyc .kpi{border:1px solid var(--line);border-radius:10px;padding:12px 14px;background:var(--field)}
+#cyc .kpi .k{font-size:.9em;color:var(--sub)}
+#cyc .kpi .v{font-size:1.9em;font-weight:700;font-variant-numeric:tabular-nums}
+#cyc .kpi .v span{font-size:.5em;font-weight:500;margin-left:4px}
+#cyc .kpi .n{font-size:.86em;color:var(--sub)}
+#cyc .tblwrap{overflow-x:auto}
+#cyc .tblwrap.rows{max-height:420px;overflow-y:auto}
+#cyc table{width:100%;border-collapse:collapse;font-size:.92em;font-variant-numeric:tabular-nums}
+#cyc th,#cyc td{padding:5px 8px;border-bottom:1px solid var(--line);text-align:left;font-weight:400}
+#cyc th{color:var(--sub);white-space:nowrap}
+#cyc th small{font-size:.8em}
+#cyc th.r,#cyc td.r{text-align:right}
+#cyc tr.hlrow{background:var(--cur)}
+#cyc td.cur{font-weight:700;outline:2px solid var(--acc);outline-offset:-2px}
+#cyc .chartwrap{width:100%;overflow:hidden;margin-top:8px}
+#cyc .chartwrap svg{display:block;max-width:100%;height:auto}
+#cyc .frame{fill:none;stroke:var(--line)}
+#cyc .grid{stroke:var(--line);stroke-dasharray:2 3}
+#cyc .tick{fill:var(--sub);font-size:11px;font-variant-numeric:tabular-nums}
+#cyc .crank{fill:var(--crank)}
+#cyc .cam{fill:var(--cam)}
+#cyc .angle{fill:none;stroke:var(--sub);stroke-width:1.2;stroke-dasharray:4 3}
+#cyc .legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:.86em;color:var(--sub);margin-top:6px}
+#cyc .key{display:inline-block;width:14px;height:10px;margin-right:5px;vertical-align:middle;border-radius:2px}
+#cyc .k-crank{background:var(--crank)}#cyc .k-cam{background:var(--cam)}
+#cyc .k-angle{border-top:2px dashed var(--sub);height:0;border-radius:0}
+#cyc .formula code{background:var(--field);border:1px solid var(--line);border-radius:4px;padding:1px 5px;font-size:.88em}
+#cyc .note{color:var(--sub);font-size:.86em;font-weight:400}
+@media (max-width:480px){#cyc .row{grid-template-columns:1fr 120px}#cyc .kpi .v{font-size:1.6em}}
+</style>

@@ -17,6 +17,12 @@ export const tools: Tool[] = [
 		articles: ['misc-624e06'],
 	},
 	{
+		slug: 'cycle',
+		title: 'エンジン回転数 → 周波数・周期の計算',
+		description: 'エンジン回転数（RPM）から、クランク・カムの周波数と周期（サイクルタイム）、1degあたりの時間を計算し、クランク角度とパルスの波形を確認するツール。',
+		articles: ['misc-linkecu-499cb9'],
+	},
+	{
 		slug: 'pullup',
 		title: 'プルアップ抵抗 逆算ツール',
 		description: '既知の抵抗とECU入力電圧からプルアップ抵抗を、プルアップ抵抗と入力電圧からセンサ抵抗を計算するツール。',
