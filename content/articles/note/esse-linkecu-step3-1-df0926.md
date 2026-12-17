@@ -17,8 +17,8 @@ tags:
   - "スタンドアローン化"
   - "AT変速"
 category: "STEP本編（フルコン化手順）"
-step: "STEP3-1"
-car_model: "エッセ(ESSE)/ソニカ(SONICA)"
+step: "STEP3-2"
+car_model: "ソニカ(SONICA)"
 ecu:
   - "LINKECU"
 price: 0
