@@ -10,18 +10,22 @@ tags:
   - "アイドリング"
   - "LINKECU"
   - "フルコン化"
+  - "アルトワークス"
   - "HA22S"
+  - "K6A"
+  - "ISCV"
   - "Stepper"
+  - "始動性"
+  - "アイドル制御"
+  - "ステッパーモーター"
   - "アイドル回転数"
   - "始動時吸入量制御"
-  - "アイドル制御"
-  - "始動性"
 category: "STEP本編（フルコン化手順）"
 step: "STEP27-3"
 car_model: "アルトワークス(HA22S/HA23S)"
 ecu:
   - "LINKECU"
-price: 100
+price: 300
 note_url: "https://note.com/labratory_ktech/n/n019054efa1ef"
 related:
   - "altoworks-linkecu-step27-2-faf76b"

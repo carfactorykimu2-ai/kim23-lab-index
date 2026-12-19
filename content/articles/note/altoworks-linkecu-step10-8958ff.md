@@ -11,11 +11,11 @@ tags:
   - "LINKECU"
   - "フルコンセッティング"
   - "デジタルインプット"
-  - "デジタル信号"
-  - "車速"
   - "デジタル入力"
-  - "車速信号"
+  - "車速"
+  - "デジタル信号"
   - "車速センサー"
+  - "車速信号"
   - "SPEED入力"
   - "SPEEDINPUT"
 category: "STEP本編（フルコン化手順）"
@@ -23,9 +23,10 @@ step: "STEP10"
 car_model: "アルトワークス(HA22S/HA23S)"
 ecu:
   - "LINKECU"
-price: 100
+price: 300
 note_url: "https://note.com/labratory_ktech/n/na48afe8958ff"
 related:
+  - "altoworks-linkecu-step10-0-aecfac"
   - "altoworks-linkecu-step10-2-38153c"
   - "altoworks-linkecu-step9-6e88d5"
 ---

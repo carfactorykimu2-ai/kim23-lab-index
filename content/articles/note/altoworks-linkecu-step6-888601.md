@@ -1,7 +1,7 @@
 ---
-title: "クランク角センサー（回転トリガ）の設定方法｜LINKECU【HA22S STEP6】"
+title: "回転信号（カム角センサー）の入力とTrigger設定｜LINKECU【HA22S STEP6】"
 date: 2025-03-30
-summary: "おさらいSTEP5では温度センサの入力と校正をしました。"
+summary: "カム角センサーの回転信号をLINKECUに入力し、Pull-up・EdgeなどTrigger設定をする。"
 magazine:
   - "アルトワークス フルコン化 HA22S事例"
   - "ECUフルコン化への道"
@@ -10,18 +10,18 @@ tags:
   - "Trigger"
   - "LINKECU"
   - "LINKECUセッティング"
-  - "フルコンセッティング"
   - "K6A"
+  - "フルコンセッティング"
   - "トリガー設定"
-  - "新規格K6A"
   - "クランク角センサー"
+  - "新規格K6A"
   - "回転数信号"
 category: "STEP本編（フルコン化手順）"
 step: "STEP6"
 car_model: "アルトワークス(HA22S/HA23S)"
 ecu:
   - "LINKECU"
-price: 100
+price: 300
 note_url: "https://note.com/labratory_ktech/n/nb50b3a888601"
 related:
   - "altoworks-linkecu-step5-3-0b2924"
@@ -32,11 +32,11 @@ related:
 
 ## 概要
 
-おさらいSTEP5では温度センサの入力と校正をしました。
+カム角センサーの回転信号をLINKECUに入力し、Pull-up・EdgeなどTrigger設定をする。
 
 ## 全文を読む
 
 本文は note.com 側でご覧いただけます。
 
-→ [クランク角センサー（回転トリガ）の設定方法｜LINKECU【HA22S STEP6】（note.com）](https://note.com/labratory_ktech/n/nb50b3a888601)
+→ [回転信号（カム角センサー）の入力とTrigger設定｜LINKECU【HA22S STEP6】（note.com）](https://note.com/labratory_ktech/n/nb50b3a888601)
 

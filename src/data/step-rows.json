@@ -56,7 +56,7 @@
  },
  {
   "step": "6",
-  "title": "回転数トリガ設定",
+  "title": "回転信号入力とTrigger設定",
   "category": "デジタルIN"
  },
  {
