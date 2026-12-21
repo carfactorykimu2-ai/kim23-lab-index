@@ -5,7 +5,7 @@ import { cores, slots, presets, canIds } from '../../lib/system';
 const base = import.meta.env.BASE_URL;
 const hex = (n: number) => '0x' + n.toString(16).toUpperCase().padStart(3, '0');
 ---
-<Base wide title="計測・表示システム 構成ビルダー" description="自作のCAN/GPSロガー（VER0〜VER5）・CANdial・カメラ・CAN I/Oモジュールを、機器を入れ替えながら組み合わせて構成図で確認できるページ。">
+<Base wide title="計測・表示システム 構成ビルダー" description="自作のCAN/GPSロガー（VER0〜VER5）・K23 Dial Monitor（M5Stack Dial）・カメラ・CAN I/Oモジュールを、機器を入れ替えながら組み合わせて構成図で確認できるページ。">
 	<h1>計測・表示システム 構成ビルダー</h1>
 	<p class="muted">
 		ECUのデータとGPSを記録・表示するために作ってきた自作機器を、入れ替えて組み合わせられるようにしています。
@@ -308,7 +308,7 @@ const hex = (n: number) => '0x' + n.toString(16).toUpperCase().padStart(3, '0');
 			html += '<dl class="meta">' + items.map(({ slot, part }) => `<dt>${esc(slot.label)}</dt><dd><strong>${esc(part.label)}</strong>　${esc(part.desc)}</dd>`).join('') + '</dl>';
 		}
 		const warn: string[] = [];
-		if (state.pick.display.includes('candial')) warn.push('本体のBLEは同時に1台までなので、CANdialとスマホアプリは切り替えて使います。');
+		if (state.pick.display.includes('candial')) warn.push('本体のBLEは同時に1台までなので、K23 Dial Monitorとスマホアプリは切り替えて使います。');
 		if (state.pick.canio.length && state.core === 'ver0') warn.push('VER0はECUとつながないので、CAN I/OはECU側だけで使う形になります。');
 		if (warn.length) html += '<ul class="sb-notes">' + warn.map((w) => `<li>${esc(w)}</li>`).join('') + '</ul>';
 		return html;
