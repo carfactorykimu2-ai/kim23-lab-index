@@ -21,6 +21,7 @@ export async function edit(k){
   const real=await new Promise(r=>{const q=new Image();q.onload=()=>r(q.naturalWidth+'x'+q.naturalHeight);q.onerror=()=>r('ERR');q.src=i.src.split('?')[0]});
   if(dm&&real!==dm)return 'DIM '+id+' '+real+' expected '+dm;
   const bl=await (await fetch('https://raw.githubusercontent.com/carfactorykimu2-ai/kim23-lab-index/note-img/rep/r'+id+'.png')).blob();
+  const pe=f.previousElementSibling,ne=f.nextElementSibling,emp=e=>!!e&&e.tagName=='P'&&!e.textContent.trim()&&!e.querySelector('img');const pe0=emp(pe),ne0=emp(ne);
   const before=new Set([...pm.querySelectorAll('figure')].map(x=>x.id||x.getAttribute('name')));
   pm.focus();const s=getSelection(),r=document.createRange();r.selectNode(f);s.removeAllRanges();s.addRange(r);await W(300);
   const dt=new DataTransfer();dt.items.add(new File([bl],'fig'+id+'.png',{type:'image/png'}));
@@ -32,8 +33,10 @@ export async function edit(k){
   const cur=()=>[...pm.querySelectorAll('figure')].find(x=>base(x.querySelector('img')?.src)===nb);
   const n2=cur();if(!n2)return 'LOST '+id;
   const fc=n2.querySelector('figcaption');if(fc){pm.focus();const r3=document.createRange();r3.selectNodeContents(fc);s.removeAllRanges();s.addRange(r3);await W(250);document.execCommand('insertText',false,cp);await W(300)}
+  const kill=async e=>{const q=e.previousElementSibling;if(!q||!/^(P|UL|OL)$/.test(q.tagName))return;pm.focus();const r4=document.createRange();r4.selectNodeContents(e);r4.collapse(true);s.removeAllRanges();s.addRange(r4);await W(250);document.execCommand('delete');await W(300)};
+  if(!pe0&&emp(cur().previousElementSibling))await kill(cur().previousElementSibling);
   const ks=[...pm.children];const pos=ks.indexOf(cur());
-  log.push([id,nb,cur()?.querySelector('figcaption')?.textContent===cp,(ks[pos-1]?.textContent||'').slice(-14),(ks[pos+1]?.textContent||'').slice(0,14),ks[pos+1]?.tagName]);
+  log.push([id,nb,cur()?.querySelector('figcaption')?.textContent===cp,(ks[pos-1]?.textContent||'').slice(-14),(ks[pos+1]?.textContent||'').slice(0,14),ks[pos+1]?.tagName,pe0,emp(ks[pos-1]),ne0,emp(ks[pos+1])]);
  }
  const t1=[...pm.children].filter(e=>e.tagName!='FIGURE').map(e=>e.textContent).join('|');
  const st={k,price:o.price,im:im.length,all:txt(o.body),free:txt(oi.body),fi:imgs(oi.body).length,same:t0.replace(/\|+/g,'|')===t1.replace(/\|+/g,'|'),n1:pm.querySelectorAll('figure img').length,news:log.map(x=>x[1]),h:o.name,tags:(o.hashtag_notes||[]).map(x=>x.hashtag?.name)};
