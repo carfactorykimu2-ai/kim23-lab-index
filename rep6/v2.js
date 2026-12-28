@@ -85,3 +85,17 @@ F[rp]=te.encode('<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n'+new 
 F['docProps/core.xml']=te.encode(td.decode(F['docProps/core.xml']).replace(/(<dc:creator>)[^<]*/,'$1Kim23').replace(/(<cp:lastModifiedBy>)[^<]*/,'$1Kim23'));
 F['xl/workbook.xml']=te.encode(td.decode(F['xl/workbook.xml']).replace(/<mc:AlternateContent[^>]*>(?:(?!<\/mc:AlternateContent>)[\s\S])*absPath[\s\S]*?<\/mc:AlternateContent>/,''));
 const ns=['[Content_Types].xml',...Object.keys(F).filter(n=>n!='[Content_Types].xml')];const bl=await zip(ns.map(n=>[n,F[n]]));return {fn,size,got:bl.size,bl}}
+
+export async function add(k,T){await until(()=>document.querySelector('.ProseMirror figure'),15000);await W(1500);J[k]=[];const b=await build(k);if(b.got!==b.size)return ['SIZE',b.got];const e=await edit(k);if(e.same!==true)return e;
+const pm=document.querySelector('.ProseMirror'),l=getSelection();if(/ver2\.xlsx/.test(pm.textContent))return 'ALREADY';
+const orig=()=>pm.lastElementChild;const em=x=>x&&x.tagName==='P'&&!x.textContent.trim();
+for(let t=0;t<4;t++){const c=[...pm.children];if(em(c[c.length-2])&&em(c[c.length-3]))break;pm.focus();const r=document.createRange();r.selectNode(orig());l.removeAllRanges();l.addRange(r);await W(400);pm.dispatchEvent(new KeyboardEvent('keydown',{key:'Enter',code:'Enter',keyCode:13,bubbles:true,cancelable:true}));await W(700)}
+let c=[...pm.children],n=c.length;const shape=c.slice(-4).map(x=>x.tagName);if(shape.join()!=='PAYWALL-LINE,P,P,FIGURE'||!em(c[n-2])||!em(c[n-3]))return ['SHAPE',shape];
+const cur=p=>{pm.focus();const q=document.createRange();q.selectNodeContents(p);q.collapse(true);l.removeAllRanges();l.addRange(q)};
+cur(c[n-2]);await W(700);[...document.querySelectorAll('button')].find(x=>/メニューを開く/.test(x.getAttribute('aria-label')||'')).click();await W(800);
+const oc=HTMLInputElement.prototype.click;let f=null;HTMLInputElement.prototype.click=function(){if(this.type==='file'){f=this;return}return oc.call(this)};[...document.querySelectorAll('button')].find(x=>x.textContent.trim()==='ファイル').click();await W(900);HTMLInputElement.prototype.click=oc;f=f||document.querySelector('input[type=file]');if(!f)return 'NOFI';
+const d=new DataTransfer();d.items.add(new File([b.bl],b.fn,{type:b.bl.type}));f.files=d.files;f.dispatchEvent(new Event('change',{bubbles:true}));if(!await until(()=>pm.textContent.includes('ver2.xlsx'),15000))return 'NOATT';await W(1500);
+const i=[...pm.children].findIndex(x=>x.tagName==='PAYWALL-LINE');cur(pm.children[i+1]);await W(400);document.execCommand('insertText',false,T);await W(1500);
+const tail=[...pm.children].slice(i).map(x=>x.tagName+':'+x.textContent.trim().slice(0,26));if(!/^P:/.test(tail[1])||!tail[1].includes(T.slice(0,8))||!/ver2/.test(tail[tail.length-2])||!/^FIGURE/.test(tail[tail.length-1]))return ['TAIL',tail];
+const sk='rp_'+k,st=JSON.parse(localStorage.getItem(sk)),a0=st.all,t=T.replace(/\s+/g,'');st.all=st.free+t+a0.slice(st.free.length);localStorage.setItem(sk,JSON.stringify(st));return {tail,a0len:a0.length,rest:a0.slice(st.free.length)}}
+export async function done(k,T,rest){const r=await pub(k);await W(2500);const st=JSON.parse(localStorage.getItem('rp_'+k));const o=await api(k),f=await api(k,'omit');const now=txt(o.body).slice(st.free.length).replace(T.replace(/\s+/g,''),'');localStorage.removeItem('rp_'+k);return [r,{pub:o.status,price:o.price,freeSame:txt(f.body)===st.free,origKept:now.endsWith(rest),added:now.slice(0,now.length-rest.length),atts:(o.body.match(/attachments\/download/g)||[]).length,leak:/ver2/.test(f.body)}]}
