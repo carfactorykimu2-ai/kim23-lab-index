@@ -43,15 +43,25 @@ export async function edit(k){
  localStorage.setItem('rp_'+k,JSON.stringify(st));
  return {same:st.same,imgs:[st.im,st.n1],price:o.price,log};
 }
+export function line(st){
+ const l=[...document.querySelectorAll('button')].find(b=>b.textContent.trim()==='このラインより先を有料にする');if(!l)return {ok:false,why:'NOLINE'};
+ const cl=x=>x.replace(/ラインをこの場所に変更|このラインより先を有料にする/g,'').replace(/\s+/g,'');
+ const root=document.body;const g=(a,b)=>{const r=document.createRange();a(r);b(r);const d=document.createElement('div');d.append(r.cloneContents());d.querySelectorAll('figcaption,button,script,style').forEach(e=>e.remove());return cl(d.textContent)};
+ const pre=g(r=>r.setStart(root,0),r=>r.setEndBefore(l)),post=g(r=>r.setStartAfter(l),r=>r.setEnd(root,root.childNodes.length));
+ const a=st.free.slice(-12),b=st.all.slice(st.free.length).slice(0,12);
+ return {ok:pre.endsWith(a)&&post.startsWith(b),pre:pre.slice(-25),post:post.slice(0,25),a,b};
+}
 export async function pub(k,go=true){
  const st=JSON.parse(localStorage.getItem('rp_'+k));if(!st.same||st.im!==st.n1)return 'STOP mismatch';
  const b=await until(()=>btn('公開に進む'));b.click();
  await until(()=>/publish/.test(location.href),12000);await W(1500);
  const info={u:location.href,b:[...document.querySelectorAll('button')].map(x=>x.textContent.trim()).filter(Boolean),pv:[...document.querySelectorAll('input')].map(x=>[x.type,x.id,x.value,x.checked]).slice(0,30)};
  if(!go)return info;
- if(st.price>0){const a=await until(()=>btn('有料エリア設定'),8000);if(!a)return ['NOAREA',info];a.click();await W(2000)}
+ if(st.price>0){const a=await until(()=>btn('有料エリア設定'),8000);if(!a)return ['NOAREA',info];a.click();await W(1500);await until(()=>btn('更新する'));const q=line(st);if(!q.ok)return {STOPLINE:q}}
  const u=await until(()=>btn('更新する'),10000);if(!u)return ['NOUPD',[...document.querySelectorAll('button')].map(x=>x.textContent.trim()).filter(Boolean).slice(0,12)];
- u.click();let ask=0;
+ return fin(k,st,u);
+}
+export async function fin(k,st,u){st=st||JSON.parse(localStorage.getItem('rp_'+k));u=u||btn('更新する');u.click();let ask=0;
  const e=Date.now()+15000;while(Date.now()<e){const n=btn('いいえ');if(n){n.click();ask++;await W(800)}
   const o=await api(k);if(st.news.every(x=>o.body.includes(x)))break;await W(900)}
  return {ask,...await check(k)};
