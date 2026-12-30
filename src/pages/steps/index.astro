@@ -2,6 +2,7 @@
 import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import stepRows from '../../data/step-rows.json';
+import plannedSteps from '../../data/planned-steps.json';
 
 const base = import.meta.env.BASE_URL;
 
@@ -32,11 +33,11 @@ const compareSteps = (a: string, b: string) => {
 };
 
 type Cell = { id: string; title: string; href: string; external: boolean };
-type Row = { step: string; title: string; category: string; cells: Record<string, Cell[]> };
+type Row = { step: string; title: string; category: string; planned?: boolean; cells: Record<string, Cell[]> };
 
 const articles = (await getCollection('articles')).filter((a) => a.data.step && columnOf(a.data.car_model ?? '').length);
 const rows = new Map<string, Row>();
-const labelByStep = new Map(stepRows.map((r) => [r.step, r]));
+const labelByStep = new Map([...plannedSteps, ...stepRows].map((r) => [r.step, r]));
 
 for (const a of articles.sort((p, q) => (p.data.date?.getTime() ?? 0) - (q.data.date?.getTime() ?? 0))) {
 	const keys = columnOf(a.data.car_model ?? '');
@@ -68,6 +69,16 @@ for (const a of articles.sort((p, q) => (p.data.date?.getTime() ?? 0) - (q.data.
 	for (const key of keys) rows.get(step)!.cells[key].push(cell);
 }
 
+// 番号だけ決まっている予定のSTEP。記事が公開されると、上の処理で作られた行が優先される
+for (const p of plannedSteps) {
+	if (rows.has(p.step)) continue;
+	rows.set(p.step, {
+		...p,
+		planned: true,
+		cells: Object.fromEntries(columns.map((c) => [c.key, [] as Cell[]])),
+	});
+}
+
 const sorted = [...rows.values()].sort((a, b) => compareSteps(a.step, b.step));
 const categories = [...new Set(sorted.map((r) => r.category).filter(Boolean))];
 ---
@@ -75,7 +86,7 @@ const categories = [...new Set(sorted.map((r) => r.category).filter(Boolean))];
 	<h1>STEP表</h1>
 	<p class="muted">
 		STEP番号順の早見表です。〇を押すと note の記事が開きます（{sorted.length}行 / {articles.length}記事）。
-		記事がないところは空欄です。
+		記事がないところは空欄です。「予定」は番号だけ決まっていて、記事はまだ公開していません。
 	</p>
 
 	<p class="filters">
@@ -111,7 +122,7 @@ const categories = [...new Set(sorted.map((r) => r.category).filter(Boolean))];
 				{sorted.map((row) => (
 					<tr data-cat={row.category} data-cars={columns.filter((c) => row.cells[c.key].length).map((c) => c.key).join(' ')}>
 						<th class="step" scope="row">{row.step}</th>
-						<td class="title">{row.title}</td>
+						<td class="title">{row.title}{row.planned && <span class="planned">予定</span>}</td>
 						<td class="cat">{row.category}</td>
 						{columns.map((c) => (
 							<td class="mark" data-car={c.key}>
@@ -143,6 +154,7 @@ const categories = [...new Set(sorted.map((r) => r.category).filter(Boolean))];
 	th.step { position: sticky; left: 0; z-index: 2; min-width: 3.6rem; text-align: center; background: var(--chip-bg); }
 	thead th.step { z-index: 4; }
 	td.title { min-width: 20rem; }
+	.planned { margin-left: 0.5rem; padding: 0.05rem 0.4rem; border: 1px solid var(--border); border-radius: 4px; color: var(--muted); font-size: 0.75rem; white-space: nowrap; }
 	td.cat, th.cat { color: var(--muted); white-space: nowrap; font-size: 0.78rem; }
 	td.mark { text-align: center; white-space: nowrap; min-width: 5rem; }
 	td.mark a { text-decoration: none; font-weight: 700; padding: 0 0.15rem; }
