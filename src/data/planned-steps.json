@@ -1,0 +1,6 @@
+[
+ { "step": "38", "title": "燃圧センサー", "category": "アナログ IN" },
+ { "step": "39", "title": "燃料温度センサー", "category": "アナログ IN温度" },
+ { "step": "41", "title": "油圧センサー", "category": "アナログ IN" },
+ { "step": "42", "title": "油温センサー", "category": "アナログ IN温度" }
+]

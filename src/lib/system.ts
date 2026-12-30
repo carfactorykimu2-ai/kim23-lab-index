@@ -118,7 +118,7 @@ export const slots: Slot[] = [
 			},
 			{
 				id: 'candial',
-				label: 'CANdial',
+				label: 'K23 Dial Monitor',
 				desc: 'M5Stack Dial のメーター兼操作パネル。スマホアプリと同じBLEで表示するので、アプリが使える本体ならどれでも使える。回してページ切替、押してDI操作。',
 				works: ['ver1', 'ver2', 'ver3', 'ver4', 'ver5'],
 				link: 'BLE',
@@ -249,7 +249,7 @@ export interface CanIdRow {
 export const canIds: CanIdRow[] = [
 	{ id: 0x3e8, dir: 'ECU → ロガー', content: 'エンジンデータ（LINK Generic Dash）', device: 'VER1〜VER5' },
 	{ id: 0x3fc, dir: 'ECU → ロガー', content: '解析用の設定値（目標λ・ノックしきい値）', device: 'VER1〜VER4' },
-	{ id: 0x3ff, dir: 'ロガー → ECU', content: 'DI1〜8（アプリ・CANdial・画面から操作）', device: 'VER2〜VER5' },
+	{ id: 0x3ff, dir: 'ロガー → ECU', content: 'DI1〜8（アプリ・K23 Dial Monitor・画面から操作）', device: 'VER2〜VER5' },
 	{ id: 0x3fd, dir: '→ ECU', content: 'GPS 位置', device: 'VER2（Core2）' },
 	{ id: 0x3fe, dir: '→ ECU', content: 'GPS 速度・高度など', device: 'VER2（Core2）' },
 	{ id: 0x640, dir: 'I/O → ECU', content: 'アナログ入力・DI・DO状態（0x640〜0x642）', device: 'CAN I/O（ECUMASTER互換）' },
