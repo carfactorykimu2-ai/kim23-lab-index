@@ -111,7 +111,7 @@ export const ecus: Ecu[] = [
 		sources: [{ label: 'G5 Voodoo Pro', url: 'https://linkecu.com/products/g5-voodoo-pro-2' }],
 	},
 	{
-		id: 'maxxstreet', maker: 'MaxxECU', name: 'STREET',
+		id: 'maxxstreet', maker: 'MaxxECU', name: 'GEN1 STREET',
 		cells: {
 			inj: c(6, '6', 'ハイインピーダンス専用'), ign: c(6), out: c(4), dbw: none(),
 			ana: c(7, '7', '追加の電圧2・温度2＋スロットル、水温、吸気温の専用3'), dig: c(2), trg: c(2), knk: none(),
@@ -120,7 +120,7 @@ export const ecus: Ecu[] = [
 		sources: [{ label: 'MaxxECU STREET', url: 'https://maxxecu.com/products/street' }, maxxCompare],
 	},
 	{
-		id: 'maxxrace', maker: 'MaxxECU', name: 'RACE',
+		id: 'maxxrace', maker: 'MaxxECU', name: 'GEN1 RACE',
 		cells: {
 			inj: c(8), ign: c(8), out: c(15, '15', '汎用11（うち2本は12V出力）＋モーター用4。1本は空燃比計のヒーターと共用'),
 			dbw: c(2, '2', 'モーター用4本を2本ずつ使う'),
@@ -134,6 +134,15 @@ export const ecus: Ecu[] = [
 		],
 	},
 	{
+		id: 'maxxpro', maker: 'MaxxECU', name: 'GEN1 PRO',
+		cells: {
+			inj: c(16), ign: c(12), out: c(30, '30', 'モーター用4を含む'), dbw: c(2),
+			ana: c(22, '22', '追加の電圧16＋温度6。基本センサー用は数に入れていない'), dig: c(10), trg: c(2), knk: c(2),
+			egt: c(12), can: c(2), lam: c(2), wl: text('Bluetooth'), log: text('8MB'), size: text('252×180×40'),
+		},
+		sources: [{ label: 'MaxxECU PRO', url: 'https://maxxecu.com/products/pro' }, maxxCompare],
+	},
+	{
 		id: 'maxxgen2race', maker: 'MaxxECU', name: 'GEN2 RACE',
 		cells: {
 			inj: c(16), ign: c(12), out: c(16, '16', 'GND側8＋12V側4＋モーター用4'), dbw: c(2, '2', 'モーター用4本を2本ずつ使う'),
@@ -141,15 +150,6 @@ export const ecus: Ecu[] = [
 			egt: c(8), can: c(2), lam: c(2), wl: text('Bluetooth'), log: text('16GB'), size: text('240×138×35'),
 		},
 		sources: [{ label: 'MaxxECU GEN2 RACE', url: 'https://maxxecu.com/products/gen2race' }, maxxCompare],
-	},
-	{
-		id: 'maxxpro', maker: 'MaxxECU', name: 'PRO',
-		cells: {
-			inj: c(16), ign: c(12), out: c(30, '30', 'モーター用4を含む'), dbw: c(2),
-			ana: c(22, '22', '追加の電圧16＋温度6。基本センサー用は数に入れていない'), dig: c(10), trg: c(2), knk: c(2),
-			egt: c(12), can: c(2), lam: c(2), wl: text('Bluetooth'), log: text('8MB'), size: text('252×180×40'),
-		},
-		sources: [{ label: 'MaxxECU PRO', url: 'https://maxxecu.com/products/pro' }, maxxCompare],
 	},
 	{
 		id: 'elite2500', maker: 'Haltech', name: 'Elite 2500',
