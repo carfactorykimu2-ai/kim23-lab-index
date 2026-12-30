@@ -11,6 +11,12 @@ export interface Tool {
 
 export const tools: Tool[] = [
 	{
+		slug: 'ecucompare',
+		title: 'ECU比較ツール',
+		description: 'LINK、MaxxECU、Haltech、MoTeC、EMTRON、ECUMASTERの代表的なワイヤーインECUを選んで、入出力の数と機能を並べて比較するツール。',
+		articles: ['misc-linkecu-6b27eb', 'misc-linkecu-275a47', 'misc-linkecu-6aecda', 'esse-maxxecu-260646'],
+	},
+	{
 		slug: 'pwm',
 		title: 'PWMシミュレータ',
 		description: 'PWM周波数とDutyを入力して、周期・ON時間の計算と時間波形を確認するツール。',

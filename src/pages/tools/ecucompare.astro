@@ -1,0 +1,176 @@
+---
+import Base from '../../layouts/Base.astro';
+import { CHECKED, ecus } from '../../lib/ecus';
+
+const base = import.meta.env.BASE_URL;
+const makers = [...new Set(ecus.map((e) => e.maker))];
+const slots = [
+	{ label: '1台目', def: 'fury' },
+	{ label: '2台目', def: 'maxxrace' },
+	{ label: '3台目（なくてもOK）', def: '' },
+];
+---
+<Base title="ECU比較ツール" description="LINK、MaxxECU、Haltech、MoTeC、EMTRON、ECUMASTERの代表的なワイヤーインECUを選んで、入出力の数と機能を並べて比較するツール。">
+	<p><a href={`${base}tools/`}>&larr; Tools</a></p>
+	<h1>ECU比較ツール</h1>
+	<p class="muted">ECUを選ぶと、入出力の数と機能を並べて比較します。車種専用品を除いた、代表的なワイヤーイン（配線を引き直すタイプ）だけを載せています。</p>
+
+	<div id="ecx">
+		<div class="picks">
+			{slots.map((s, i) => (
+				<label>
+					<span>{s.label}</span>
+					<select data-slot={i} autocomplete="off">
+						{i === 2 && <option value="">選ばない</option>}
+						{makers.map((m) => (
+							<optgroup label={m}>
+								{ecus.filter((e) => e.maker === m).map((e) => (
+									<option value={e.id} selected={e.id === s.def}>{m} {e.name}</option>
+								))}
+							</optgroup>
+						))}
+					</select>
+				</label>
+			))}
+		</div>
+		<label class="only"><input type="checkbox" id="ecx-diff" autocomplete="off" /> 違う項目だけ表示</label>
+
+		<div id="ecx-sum" aria-live="polite"></div>
+		<div class="scroll"><table id="ecx-tbl"></table></div>
+		<p class="muted small"><b class="top">青い太字</b>は、選んだ中で一番数が多いものです。数が多いほど良いECUという意味ではありません。</p>
+
+		<h2>見るときの注意</h2>
+		<ul>
+			<li>メーカーごとに数え方が違います。共用の端子は、両方に使うとその分だけ減ります。小さい文字の補足も見てください。</li>
+			<li>余った噴射・点火出力を、リレーなどの出力に回せる機種もあります。その分は「その他の出力」に足していません。</li>
+			<li>「記載なし」は、確認した資料に書かれていなかった項目です。非対応と決まったわけではありません。</li>
+			<li>トリガーの対応、ソフトの使いやすさ、価格は比較に入れていません。買う前に、最新の仕様をメーカーか販売店で確認してください。</li>
+		</ul>
+
+		<h2>選んだECUの出典</h2>
+		<p class="muted small">{CHECKED} に確認した資料です。</p>
+		<ul id="ecx-src"></ul>
+
+		<h2>あわせて読む</h2>
+		<ul>
+			<li><a href={`${base}articles/misc-linkecu-6b27eb/`}>LINKECU Fury vs MaxxECU Race 比較</a></li>
+			<li><a href={`${base}articles/misc-linkecu-275a47/`}>LINKECU MAXXECU どの機種選べばいいの？</a></li>
+			<li><a href={`${base}articles/misc-linkecu-6aecda/`}>フルコン勉強にお勧めのECUは？</a></li>
+		</ul>
+	</div>
+</Base>
+
+<script>
+	import { ecus, rows, type Ecu } from '../../lib/ecus';
+
+	const root = document.getElementById('ecx')!;
+	const selects = [...root.querySelectorAll<HTMLSelectElement>('select')];
+	const diff = document.getElementById('ecx-diff') as HTMLInputElement;
+	const byId = new Map(ecus.map((e) => [e.id, e]));
+
+	function el(tag: string, text = '', cls = '') {
+		const n = document.createElement(tag);
+		if (text) n.textContent = text;
+		if (cls) n.className = cls;
+		return n;
+	}
+	const full = (e: Ecu) => `${e.maker} ${e.name}`;
+
+	// ?ecu=fury,maxxrace で、選んだ状態のままリンクできる
+	const wanted = new URLSearchParams(location.search).get('ecu')?.split(',').filter((id) => byId.has(id)) ?? [];
+	if (wanted.length >= 2) selects.forEach((s, i) => (s.value = wanted[i] ?? ''));
+
+	function render() {
+		const picked = [...new Set(selects.map((s) => s.value).filter(Boolean))].map((id) => byId.get(id)!);
+		const table = document.getElementById('ecx-tbl')!;
+		const sum = document.getElementById('ecx-sum')!;
+		const src = document.getElementById('ecx-src')!;
+		const most = new Map<string, string[]>(picked.map((e) => [e.id, []]));
+
+		const head = el('tr');
+		head.append(el('th', '項目'));
+		picked.forEach((e) => {
+			const th = el('th');
+			th.append(el('small', e.maker), el('span', e.name));
+			head.append(th);
+		});
+		const thead = el('thead');
+		thead.append(head);
+		const tbody = el('tbody');
+
+		for (const r of rows) {
+			const cells = picked.map((e) => e.cells[r.key]);
+			const shown = cells.map((c) => c.t ?? String(c.n));
+			const same = new Set(shown).size === 1;
+			const comparable = cells.every((c) => c.n !== null);
+			const max = comparable && !same ? Math.max(...cells.map((c) => c.n!)) : null;
+			if (max !== null) {
+				const tops = picked.filter((_, i) => cells[i].n === max);
+				if (tops.length === 1) most.get(tops[0].id)!.push(r.label);
+			}
+			if (diff.checked && same) continue;
+			const tr = el('tr');
+			const th = el('th', r.label);
+			if (r.help) th.append(el('small', r.help));
+			tr.append(th);
+			cells.forEach((c, i) => {
+				const td = el('td');
+				td.append(el('span', shown[i], max !== null && c.n === max ? 'top' : ''));
+				if (c.s) td.append(el('small', c.s));
+				tr.append(td);
+			});
+			tbody.append(tr);
+		}
+		table.replaceChildren(thead, tbody);
+
+		sum.replaceChildren();
+		if (picked.length < 2) sum.append(el('p', '違うECUを2台以上選んでください。'));
+		else
+			picked.forEach((e) => {
+				const p = el('p');
+				p.append(el('b', `${full(e)} が一番多い項目：`), most.get(e.id)!.join('、') || 'なし');
+				sum.append(p);
+			});
+
+		src.replaceChildren(
+			...picked.map((e) => {
+				const li = el('li', `${full(e)}：`);
+				e.sources.forEach((s, i) => {
+					const a = el('a', s.label) as HTMLAnchorElement;
+					a.href = s.url;
+					a.target = '_blank';
+					a.rel = 'noopener';
+					if (i) li.append('、');
+					li.append(a);
+				});
+				return li;
+			}),
+		);
+		history.replaceState(null, '', `?ecu=${picked.map((e) => e.id).join(',')}${location.hash}`);
+	}
+
+	selects.forEach((s) => s.addEventListener('change', render));
+	diff.addEventListener('change', render);
+	render();
+</script>
+
+<style is:global>
+	#ecx .picks { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 0.6rem 1rem; }
+	#ecx .picks span { display: block; font-size: 0.8rem; color: var(--muted); }
+	#ecx select { width: 100%; padding: 0.45rem; font: inherit; font-size: 0.95rem; color: var(--fg); background: var(--chip-bg); border: 1px solid var(--border); border-radius: 6px; }
+	#ecx .only { display: inline-block; margin: 0.9rem 0; font-size: 0.9rem; }
+	#ecx-sum { padding: 0.6rem 0.9rem; background: var(--chip-bg); border-radius: 8px; font-size: 0.9rem; }
+	#ecx-sum p { margin: 0.2rem 0; }
+	#ecx .scroll { overflow-x: auto; margin-top: 1rem; }
+	#ecx table { width: 100%; border-collapse: collapse; table-layout: fixed; }
+	#ecx th, #ecx td { padding: 0.5rem 0.6rem; border-bottom: 1px solid var(--border); text-align: left; vertical-align: top; line-height: 1.45; overflow-wrap: anywhere; }
+	#ecx tbody th { font-size: 0.88rem; font-weight: 600; }
+	#ecx thead th { border-bottom-width: 2px; }
+	#ecx thead small, #ecx th small, #ecx td small { display: block; font-size: 0.72rem; font-weight: 400; color: var(--muted); }
+	#ecx .top { color: var(--accent); font-weight: 700; }
+	#ecx .small { font-size: 0.82rem; }
+	@media (max-width: 600px) {
+		#ecx th, #ecx td { padding: 0.45rem 0.35rem; font-size: 0.85rem; }
+		#ecx tbody th { font-size: 0.78rem; }
+	}
+</style>
