@@ -13,7 +13,7 @@ const slots = [
 <Base title="ECU比較ツール" description="LINK、MaxxECU、Haltech、MoTeC、EMTRON、ECUMASTERの代表的なワイヤーインECUを選んで、入出力の数と機能を並べて比較するツール。">
 	<p><a href={`${base}tools/`}>&larr; Tools</a></p>
 	<h1>ECU比較ツール</h1>
-	<p class="muted">ECUを選ぶと、入出力の数と機能を並べて比較します。車種専用品を除いた、代表的なワイヤーイン（配線を引き直すタイプ）だけを載せています。</p>
+	<p class="muted">ECUを選ぶと、対応する機能と入出力の数を並べて比較します。車種専用品を除いた、代表的なワイヤーイン（配線を引き直すタイプ）だけを載せています。</p>
 
 	<div id="ecx">
 		<div class="picks">
@@ -37,14 +37,16 @@ const slots = [
 
 		<div id="ecx-sum" aria-live="polite"></div>
 		<div class="scroll"><table id="ecx-tbl"></table></div>
+		<p class="muted small"><b class="mk o">○</b> 対応　<b class="mk t">△</b> 別売品や条件つき　<b class="mk x">×</b> 非対応　<b class="mk u">−</b> 資料に記載なし</p>
 		<p class="muted small"><b class="top">青い太字</b>は、選んだ中で一番数が多いものです。数が多いほど良いECUという意味ではありません。</p>
 
 		<h2>見るときの注意</h2>
 		<ul>
 			<li>メーカーごとに数え方が違います。共用の端子は、両方に使うとその分だけ減ります。小さい文字の補足も見てください。</li>
-			<li>余った噴射・点火出力を、リレーなどの出力に回せる機種もあります。その分は「その他の出力」に足していません。</li>
+			<li>余った噴射・点火出力を、リレーなどの出力に回せる機種もあります。その分は「その他の出力」に足していません。
+				使えるかどうかは「対応する機能」の表で分かります。</li>
 			<li>MaxxECUの公式の商品名は、GEN2だけに「GEN2」が付きます。何も付かない従来モデルは、ここでは「GEN1」と書いています。</li>
-			<li>「記載なし」は、確認した資料に書かれていなかった項目です。非対応と決まったわけではありません。</li>
+			<li>「−」と「記載なし」は、確認した資料に書かれていなかった項目です。非対応と決まったわけではありません。</li>
 			<li>トリガーの対応、ソフトの使いやすさ、価格は比較に入れていません。買う前に、最新の仕様をメーカーか販売店で確認してください。</li>
 		</ul>
 
@@ -62,7 +64,7 @@ const slots = [
 </Base>
 
 <script>
-	import { ecus, rows, type Ecu } from '../../lib/ecus';
+	import { ecus, markOf, rows, type Cell, type Ecu, type Mark } from '../../lib/ecus';
 
 	const root = document.getElementById('ecx')!;
 	const selects = [...root.querySelectorAll<HTMLSelectElement>('select')];
@@ -75,6 +77,8 @@ const slots = [
 		if (cls) n.className = cls;
 		return n;
 	}
+	const SIGN: Record<Mark, string> = { o: '○', t: '△', x: '×', u: '−' };
+	const SAY: Record<Mark, string> = { o: '対応', t: '条件つき', x: '非対応', u: '記載なし' };
 	const full = (e: Ecu) => `${e.maker} ${e.name}`;
 
 	// ?ecu=fury,maxxrace で、選んだ状態のままリンクできる
@@ -87,6 +91,7 @@ const slots = [
 		const sum = document.getElementById('ecx-sum')!;
 		const src = document.getElementById('ecx-src')!;
 		const most = new Map<string, string[]>(picked.map((e) => [e.id, []]));
+		const only = new Map<string, string[]>(picked.map((e) => [e.id, []]));
 
 		const head = el('tr');
 		head.append(el('th', '項目'));
@@ -99,24 +104,45 @@ const slots = [
 		thead.append(head);
 		const tbody = el('tbody');
 
+		let section = '';
 		for (const r of rows) {
-			const cells = picked.map((e) => e.cells[r.key]);
-			const shown = cells.map((c) => c.t ?? String(c.n));
+			const feat = 'feat' in r;
+			const cells: Cell[] = picked.map((e) => e.cells[r.key]);
+			const marks = cells.map(markOf);
+			const shown = cells.map((c, i) => (feat ? marks[i] + (c.n ?? '') : (c.t ?? String(c.n))));
 			const same = new Set(shown).size === 1;
 			const comparable = cells.every((c) => c.n !== null);
 			const max = comparable && !same ? Math.max(...cells.map((c) => c.n!)) : null;
-			if (max !== null) {
+			const has = picked.filter((_, i) => marks[i] === 'o');
+			// 「だけが対応」は、ほかが全部 × とはっきりしているときだけ書く
+			if (feat && has.length === 1 && marks.filter((m) => m === 'x').length === picked.length - 1) only.get(has[0].id)!.push(r.label);
+			else if (max !== null) {
 				const tops = picked.filter((_, i) => cells[i].n === max);
 				if (tops.length === 1) most.get(tops[0].id)!.push(r.label);
 			}
 			if (diff.checked && same) continue;
+			const name = feat ? '対応する機能' : '入出力の数など';
+			if (name !== section) {
+				section = name;
+				const h = el('th', name) as HTMLTableCellElement;
+				h.colSpan = picked.length + 1;
+				const sr = el('tr', '', 'sec');
+				sr.append(h);
+				tbody.append(sr);
+			}
 			const tr = el('tr');
 			const th = el('th', r.label);
 			if (r.help) th.append(el('small', r.help));
 			tr.append(th);
 			cells.forEach((c, i) => {
 				const td = el('td');
-				td.append(el('span', shown[i], max !== null && c.n === max ? 'top' : ''));
+				if (feat) {
+					const mk = el('span', SIGN[marks[i]], `mk ${marks[i]}`);
+					mk.setAttribute('role', 'img');
+					mk.setAttribute('aria-label', SAY[marks[i]]);
+					td.append(mk);
+					if (c.n) td.append(el('span', ` ${c.n}${r.unit}`));
+				} else td.append(el('span', shown[i], max !== null && c.n === max ? 'top' : ''));
 				if (c.s) td.append(el('small', c.s));
 				tr.append(td);
 			});
@@ -129,7 +155,13 @@ const slots = [
 		else
 			picked.forEach((e) => {
 				const p = el('p');
-				p.append(el('b', `${full(e)} が一番多い項目：`), most.get(e.id)!.join('、') || 'なし');
+				p.append(el('b', full(e)));
+				const list = [
+					['これだけが対応', only.get(e.id)!],
+					['数が一番多い', most.get(e.id)!],
+				] as const;
+				for (const [k, v] of list) if (v.length) p.append(el('br'), `${k}：${v.join('、')}`);
+				if (list.every(([, v]) => !v.length)) p.append(el('br'), '単独で一番の項目はありません');
 				sum.append(p);
 			});
 
@@ -161,7 +193,7 @@ const slots = [
 	#ecx select { width: 100%; padding: 0.45rem; font: inherit; font-size: 0.95rem; color: var(--fg); background: var(--chip-bg); border: 1px solid var(--border); border-radius: 6px; }
 	#ecx .only { display: inline-block; margin: 0.9rem 0; font-size: 0.9rem; }
 	#ecx-sum { padding: 0.6rem 0.9rem; background: var(--chip-bg); border-radius: 8px; font-size: 0.9rem; }
-	#ecx-sum p { margin: 0.2rem 0; }
+	#ecx-sum p { margin: 0.4rem 0; }
 	#ecx .scroll { overflow-x: auto; margin-top: 1rem; }
 	#ecx table { width: 100%; border-collapse: collapse; table-layout: fixed; }
 	#ecx th, #ecx td { padding: 0.5rem 0.6rem; border-bottom: 1px solid var(--border); text-align: left; vertical-align: top; line-height: 1.45; overflow-wrap: anywhere; }
@@ -169,9 +201,21 @@ const slots = [
 	#ecx thead th { border-bottom-width: 2px; }
 	#ecx thead small, #ecx th small, #ecx td small { display: block; font-size: 0.72rem; font-weight: 400; color: var(--muted); }
 	#ecx .top { color: var(--accent); font-weight: 700; }
+	#ecx tr.sec th { padding-top: 1.1rem; font-size: 0.95rem; color: var(--accent); border-bottom-width: 2px; }
+	#ecx .mk { font-weight: 700; font-size: 1.1em; }
+	#ecx .mk.o { color: #1a7f37; }
+	#ecx .mk.t { color: #b26b00; }
+	#ecx .mk.x { color: #cf222e; }
+	#ecx .mk.u { color: var(--muted); }
+	@media (prefers-color-scheme: dark) {
+		#ecx .mk.o { color: #3fb950; }
+		#ecx .mk.t { color: #d29922; }
+		#ecx .mk.x { color: #f85149; }
+	}
 	#ecx .small { font-size: 0.82rem; }
 	@media (max-width: 600px) {
 		#ecx th, #ecx td { padding: 0.45rem 0.35rem; font-size: 0.85rem; }
-		#ecx tbody th { font-size: 0.78rem; }
+		#ecx tbody th { font-size: 0.76rem; }
+		#ecx thead th { font-size: 0.74rem; }
 	}
 </style>

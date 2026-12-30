@@ -13,7 +13,7 @@ export const tools: Tool[] = [
 	{
 		slug: 'ecucompare',
 		title: 'ECU比較ツール',
-		description: 'LINK、MaxxECU、Haltech、MoTeC、EMTRON、ECUMASTERの代表的なワイヤーインECUを選んで、入出力の数と機能を並べて比較するツール。',
+		description: 'LINK、MaxxECU、Haltech、MoTeC、EMTRON、ECUMASTERの代表的なワイヤーインECUを選んで、対応する機能と入出力の数を並べて比較するツール。',
 		articles: ['misc-linkecu-6b27eb', 'misc-linkecu-275a47', 'misc-linkecu-6aecda', 'esse-maxxecu-260646'],
 	},
 	{
