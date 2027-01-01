@@ -11,19 +11,19 @@ tags:
   - "センサ"
   - "フルコン"
   - "LINKECU"
+  - "温度センサー"
   - "プルアップ"
   - "HA22S"
   - "スタンドアローン化"
+  - "プルアップ抵抗"
   - "温度入力"
   - "プルアップON編"
-  - "温度センサー"
-  - "プルアップ抵抗"
 category: "STEP本編（フルコン化手順）"
 step: "STEP5-3"
 car_model: "アルトワークス(HA22S/HA23S)"
 ecu:
   - "LINKECU"
-price: 100
+price: 300
 note_url: "https://note.com/labratory_ktech/n/nbcfdc30b2924"
 related:
   - "altoworks-linkecu-step6-888601"

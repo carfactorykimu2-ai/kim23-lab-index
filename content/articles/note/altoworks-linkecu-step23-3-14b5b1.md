@@ -9,20 +9,23 @@ tags:
   - "設定"
   - "アクセル"
   - "ブースト"
+  - "LINKECU"
+  - "アルトワークス"
   - "HA22S"
   - "ワークス"
-  - "K6A"
   - "オープンループ"
+  - "K6A"
   - "ブースト制御"
   - "ブーストコントロール"
   - "WGDuty"
   - "WGコントロール"
+  - "HT06"
 category: "STEP本編（フルコン化手順）"
 step: "STEP23-3"
 car_model: "アルトワークス(HA22S/HA23S)"
 ecu:
   - "LINKECU"
-price: 100
+price: 300
 note_url: "https://note.com/labratory_ktech/n/n699e4b14b5b1"
 related:
   - "altoworks-linkecu-step23-2-602c2f"
